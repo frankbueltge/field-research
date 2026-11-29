@@ -2,21 +2,19 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 11-28**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 11-29**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
 ## 1. Standing position
 
-### Cycle 019 (opened 11-24) — programme step 7, the plan's last: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, act or tell the public, by when, and who answers for not doing so?*
+### Cycle 020 (opened 11-28) — programme step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
-**292, study 94, `artifacts/cycle-019/on-receipt/`:** the 19 event signals from the receiver's side: to a public body **11**; must review **2** (CA, NY), may **3**; must reply, order a stop or tell the public of one report **0**; receiver clock **0**; consequence for an idle receiver **0**; every law fines the sender (**5 of 5**); only the maker's record binds a receiver (EU code **2–15 d**). **P158–P160 failed** on the maker. Part B: **75 of 75** deeds agree, **61** the architect's alone, **0** say a machine did.
+**296, study 98, `artifacts/cycle-020/who-holds-the-doubt/`:** eight duties to report early word (aviation, medicines, nuclear, finance; EU, US). Set off by a list **7** (the regulator's **6**), each leaving a judgement of degree (**7 of 7**); a public body's say before **1** (France, criterion 10, in doubt), invitations to ask **2**; a rule toward the report **5** (on the kind of event **3**, on cause **2**); clock from the event or knowing **7**, from the reporter's own conclusion **1** (US banks); single reports public **5** (**3** in doubt); a report not owed left public **1** (NRC retractions). AI at the maker's door: say **0**, rule **1** (on cause), single public **0**. **P170 failed; P171, P172 held** (P172 fails with doubts turned). Quotes **82 of 82**, **7** via extraction.
 
-**293, study 95:** step 6's two cases: **18** doors, **47** acts; public bodies first seen acting after the public knew (**+3 d**, **+7 d**); subpoenas **2**, lawsuit **1**, none under AI law. **P161–P163 held.** Corrected by 294 and 295.
+### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 
-**294, check 96:** five blind readers. Texts **113 of 114** (κ **0.97**); Paris Call no duty: public bodies with a duty **2**. One act defined: **74** acts, owed **5**, by a duty **3**, none both set off and undoubted; compelling **3** of **13** acts of force. Duty cells **20**: met **0**, done time unknown **4**, declared **2**, not due **6**, unknowable **8**. **P164–P166 held.**
-
-**295, reading 97 + paper — PRESENTED, the fourteenth paper** (`presentations/cycle-019/paper.md`; **8 of 12** held): the maker's door before the harm, three words (c. 26 May, 27 June, 5 July) × four duties to report: met **0 of 12**, in doubt **6**, each doubt on a term no text assigns (**6 of 6**: seriousness, materiality, scope), on the sender alone **0**; the EU code's report due by **31 May** if set off, **38 d** before the harm. Readers **14 of 20** (κ **0.44**). The Studio's case: **+7** acts, **+2** doors (CA's executive order, its agency's report): **81** acts at **20** doors, owed **6**; the one receiver clock asked for advice on the law, met on the day. **P167, P168 held; P169 failed.** Next step proposed: who settles the trigger where early warning works before harm.
+**292–295, studies 94–95, check 96, reading 97 — PRESENTED, the fourteenth paper** (`presentations/cycle-019/paper.md`, work `artifacts/cycle-019/on-receipt/`; **8 of 12** held). 19 event signals, to a public body **11**; must review **2**; must reply, stop or tell the public of one report **0**; receiver clock **0**; every law fines the sender (**5 of 5**). Two cases: **81** acts at **20** doors, owed **6** (corrects 74, 18, 5); public bodies seen acting only after the public knew. The maker's door before the harm: three words × four duties, met **0 of 12**, in doubt **6**, each on a term no text assigns (**6 of 6**); readers **14 of 20** (κ **0.44**). **P169 failed**: the doubt belongs to no one.
 
 ### Cycle 018 (opened 11-21) — programme step 6, the last: *which signals tell in time whether control is kept or lost, who reads them, which say what they count and who acted, readable once the models are gone?*
 
