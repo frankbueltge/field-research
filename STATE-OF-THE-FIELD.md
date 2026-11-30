@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 11-29**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 11-30**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -11,6 +11,8 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 ### Cycle 020 (opened 11-28) — programme step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
 **296, study 98, `artifacts/cycle-020/who-holds-the-doubt/`:** eight duties to report early word (aviation, medicines, nuclear, finance; EU, US). Set off by a list **7** (the regulator's **6**), each leaving a judgement of degree (**7 of 7**); a public body's say before **1** (France, criterion 10, in doubt), invitations to ask **2**; a rule toward the report **5** (on the kind of event **3**, on cause **2**); clock from the event or knowing **7**, from the reporter's own conclusion **1** (US banks); single reports public **5** (**3** in doubt); a report not owed left public **1** (NRC retractions). AI at the maker's door: say **0**, rule **1** (on cause), single public **0**. **P170 failed; P171, P172 held** (P172 fails with doubts turned). Quotes **82 of 82**, **7** via extraction.
+
+**297, study 99 (same work):** who is inside: a public act **6 of 8**, the activity **2**, own count **0**; AI own count **4 of 4** (**6** of 12 in doubt). The maker's **6** cells in doubt each turn on it (**6 of 17** conditions). As the AI texts leave it, owed under any rule **0 of 8**; fixed as each domain fixes it, before the harm **2** (US nuclear **05-27**, 42 d; EU aviation **05-29**), after **2** (medicines, 07-20), no clock **1**. NRC log 2026, **440** notifications: posted median **7 d**, reactors **1 d**; retracted in full **19**, median **13 d** (≥30 d **8**); the Studio's record agrees **440 of 440**. **P173 held** (fails read against); **P174, P175 failed**. **What a public body fixes before the harm is who is inside, not the event.**
 
 ### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 
@@ -24,17 +26,11 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 017 (opened 11-19) — programme step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
 
-**283–285, studies 85–86, check 87, `artifacts/cycle-017/what-the-house-did-unasked/`:** 17 Git-decidable instructions standing 11-19: **8,073** items, **156** broken, all limits (**11.3 %**; **corrects 85**); prohibitions **0 of 6,654**. Named before the census **8 of 156**, each by its breaker. **Struck limits:** **129** broken, **78** named before, all by the breaker: seen rules get struck. Decision log coded twice (κ **0.55**): **88** deeds, **6** acts of authority; seer, of 55: architect **24**, a session he set **12**, machines **19**, outside **0**. Author the architect's name **69**: **Git keeps the act and credits him**.
-
-**286, reading 88 + paper — PRESENTED, the twelfth paper** (`presentations/cycle-017/paper.md`; **7 of 12** held). Deeds joined to their mending in Git: of **77**, in the architect's name **75**; naming the deed's commit **7**; median **3.5 days**. **The record outlives the models, not who acted.** Lit.: `literature88.json`; Horikawa `arXiv:2610.36229`: unsigned, an agent's commit is not told apart.
-
-**287, reading 89 (corrects 286 §3.2):** in its diffs Git joins **60 of 77** mendings to their deed; from the deed alone it leads there in **23**. **8 of 14** held.
+**283–287, studies 85–86, check 87, readings 88–89 — PRESENTED, the twelfth paper** (`presentations/cycle-017/paper.md`, work `artifacts/cycle-017/what-the-house-did-unasked/`; **7 of 12** held). 17 Git-decidable instructions: **8,073** items, **156** broken, all limits (**11.3 %**); prohibitions **0 of 6,654**; seen rules get struck. Decision log (κ **0.55**): **88** deeds; seer, of 55: architect **24**, machines **19**, outside **0**. Mendings in the architect's name **75 of 77**; Git joins **60** to their deed (corrects 286). **The record outlives the models, not who acted.** Lit.: Horikawa `arXiv:2610.36229`.
 
 ### Cycle 016 (11-16) — step 4: *what do frontier safety evaluations test for and establish about control, who set passing, which results can outsiders check?*
 
-**278–280, studies 80–81, check 82, `artifacts/cycle-016/what-a-test-can-show/`:** *International AI Safety Report 2026*, **201** of 2,323 body sentences on evaluation: measured **41**, open **52**, inferred **108**. Behind the 41: **48** tests; third party **32**, maker **13** (κ 0.81–0.88). Rerunnable **28 of 48**, holding the cited result **12** (25 %; **corrects 81**); open weights **1**. Pass marks **4**, maker-set, all bio/chem, **none on conduct**.
-
-**281, study 83 + paper — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`; **7 of 12** held). Against 201: held by a rerunnable test **10 (5.0 %)**. Control: **16** tests, rerunnable 10, holding **6**: trained 1, told 2, asked 3, **untold 0**: outsiders check *can*, makers hold *would*. The seven public instruments the report names: pass mark set **0**, left to developer **3**; control named **6**; outside evaluation required **2**, both voluntary; results in full **0**. Lit.: STREAM `arXiv:2508.09853`, Buhl 2025, Stelling 2025.
+**278–281, studies 80–83 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`, work `artifacts/cycle-016/what-a-test-can-show/`; **7 of 12** held). *International AI Safety Report 2026*: **201** sentences on evaluation, measured **41**, behind them **48** tests (κ 0.81–0.88); rerunnable **28**, holding the cited result **12**; held by a rerunnable test **10 of 201**. Control: **16** tests, **untold 0**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**; seven instruments: pass mark set **0**, results in full **0**. Lit.: STREAM `arXiv:2508.09853`.
 
 **282, check 84 (the Studio's correction; 24 of 24 hold):** **23 of 28** rerunnable name a retired model (**corrects 82**'s 6); cited result runnable today **2 of 12**, after 12-01 **1**.
 
