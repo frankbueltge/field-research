@@ -144,7 +144,7 @@ for (const width of [1100, 390]) {
   for (const [k, v] of seen) { keys.add(k); ok(k in E, `${width}px: unknown key ${k}`); if (k in E) ok(String(E[k]) === v, `${width}px: ${k} shows ${v}, recount ${E[k]}`); }
   for (const k in E) ok(keys.has(k), `${width}px: key ${k} not on the page`);
   const kick = await page.textContent('.kicker');
-  ok(kick.includes('State 4 of 4'), `${width}px: the kicker names state 4`);
+  ok(kick.includes('State 4 of 4') || kick.includes('State 5'), `${width}px: the kicker names state 4 or, after the presentation, state 5`);
   // the agreement and the rulings
   const ag = await page.$$eval('#agree4 td[data-agree]', t => t.map(c => [c.dataset.agree, c.textContent.trim()]));
   ok(ag.length === Object.keys(per).length && ag.every(([v, s]) => { const k = kappa(per[v]); return s === `${k.agree} of ${k.n}`; }), `${width}px: the agreement table as recounted`);

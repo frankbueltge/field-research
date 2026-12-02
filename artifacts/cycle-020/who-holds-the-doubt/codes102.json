@@ -1,56 +1,152 @@
 {
  "what": "Reading 102 (session 300): the conductor's codes of the 22 Part 21 events, written from the texts of the first posting and of the last report to 25 November 2026 before the mechanical reading was run. For EN 57959 and 58118, notified in 2025 and 2024, the first posting read is the first in the 2026 log (reading 101's corpus). Rulings on disagreements with the mechanical reading are added after it ran, in 'rulings'.",
  "events": {
-  "57959": {"plant_first": "unknown", "plant_first_q": "Hana Cylinders is unaware of any sites being affected.",
-            "plant_last": "unknown", "plant_last_q": "A list of potentially affected customers was not provided.",
-            "note": "The supplier knows its customer (a valve maker), not the sites."},
-  "58118": {"plant_first": "named", "plant_first_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse.",
-            "plant_last": "named", "plant_last_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse."},
-  "58123": {"plant_first": "named", "plant_first_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1.",
-            "plant_last": "named", "plant_last_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1."},
-  "58135": {"plant_first": "named", "plant_first_q": "Affected plant: Watts Bar",
-            "plant_last": "named", "plant_last_q": "Affected plant: Watts Bar"},
-  "58139": {"plant_first": "named", "plant_first_q": "Region I - Fitzpatrick, Nine Mile Point",
-            "plant_last": "named", "plant_last_q": "Region I - Fitzpatrick, Nine Mile Point"},
-  "58249": {"plant_first": "named", "plant_first_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde",
-            "plant_last": "named", "plant_last_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde"},
-  "58290": {"plant_first": "none", "plant_first_q": null, "plant_last": "none", "plant_last_q": null,
-            "note": "Names its purchasers, a national laboratory and an enrichment firm ('Purchasers, Los Alamos National Lab and Global Laser Enrichment, have been contacted'), and no plant; a firm or customer is not a plant (codebook)."},
-  "58295": {"plant_first": "named", "plant_first_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)",
-            "plant_last": "named", "plant_last_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)"},
-  "58321": {"plant_first": "none", "plant_first_q": null,
-            "plant_last": "named", "plant_last_q": "all of which were to Constellation Energy Dresden",
-            "plant_day": "2026-07-09",
-            "note": "The first posting names the utility ('Constellation'), not a plant; the final report of 9 July names Dresden."},
-  "58325": {"plant_first": "named", "plant_first_q": "The following plants are potentially affected: Cook, Diablo Canyon, Farley, Millstone, Point Beach, Salem, Turkey Point, Summer, South Texas, Vogtle, Wolf Creek",
-            "plant_last": "named", "plant_last_q": "The following additional plants are potentially affected: Sequoyah."},
-  "58330": {"plant_first": "unknown", "plant_first_q": "Affected Plants: Unknown",
-            "plant_last": "named", "plant_last_q": "Palo Verde is the only US unit affected.",
-            "plant_day": "2026-10-20", "foreign": "Bruce Power (Canada), named as the source of the failure analysis",
-            "note": "The second interim (31 July) lists seven motors by serial number and says they are shared with the customer 'for assistance identifying the location and end user of the motor'; the plant comes in the second amendment of the final report."},
-  "58376": {"plant_first": "named", "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
-            "plant_last": "named", "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report."},
-  "58409": {"plant_first": "named", "plant_first_q": "Catawba Nuclear Station",
-            "plant_last": "named", "plant_last_q": "Catawba Nuclear Station",
-            "note": "Lists eleven customers: two by plant (Catawba, Oconee), nine by firm or utility."},
-  "58415": {"plant_first": "named", "plant_first_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed",
-            "plant_last": "named", "plant_last_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed"},
-  "58427": {"plant_first": "none", "plant_first_q": null, "plant_last": "none", "plant_last_q": null,
-            "note": "Says the affected are not plants: 'none of the customers affected are NRC licensees.'"},
-  "58434": {"plant_first": "named", "plant_first_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek",
-            "plant_last": "named", "plant_last_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek"},
-  "58447": {"plant_first": "named", "plant_first_q": "Affected plant: Seabrook Station",
-            "plant_last": "named", "plant_last_q": "Affected plant: Seabrook Station"},
-  "58453": {"plant_first": "named", "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
-            "plant_last": "named", "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report."},
-  "58455": {"plant_first": "named", "plant_first_q": "Affected plant: HB Robinson",
-            "plant_last": "named", "plant_last_q": "Affected Customers: HB Robinson, McGuire, Oconee, Fermi, PSEG Nuclear (Hope Creek, Salem), and Enhanced Automation."},
-  "58458": {"plant_first": "named", "plant_first_q": "Affected plant: DC Cook",
-            "plant_last": "named", "plant_last_q": "Affected plant: DC Cook"},
-  "58480": {"plant_first": "named", "plant_first_q": "Affected Plant: Oconee Nuclear plant.",
-            "plant_last": "named", "plant_last_q": "Affected Plant: Oconee Nuclear plant."},
-  "58540": {"plant_first": "named", "plant_first_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One.",
-            "plant_last": "named", "plant_last_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One."}
+  "57959": {
+   "plant_first": "unknown",
+   "plant_first_q": "Hana Cylinders is unaware of any sites being affected.",
+   "plant_last": "unknown",
+   "plant_last_q": "A list of potentially affected customers was not provided.",
+   "note": "The supplier knows its customer (a valve maker), not the sites."
+  },
+  "58118": {
+   "plant_first": "named",
+   "plant_first_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse.",
+   "plant_last": "named",
+   "plant_last_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse."
+  },
+  "58123": {
+   "plant_first": "named",
+   "plant_first_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1.",
+   "plant_last": "named",
+   "plant_last_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1."
+  },
+  "58135": {
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: Watts Bar",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: Watts Bar"
+  },
+  "58139": {
+   "plant_first": "named",
+   "plant_first_q": "Region I - Fitzpatrick, Nine Mile Point",
+   "plant_last": "named",
+   "plant_last_q": "Region I - Fitzpatrick, Nine Mile Point"
+  },
+  "58249": {
+   "plant_first": "named",
+   "plant_first_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde",
+   "plant_last": "named",
+   "plant_last_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde"
+  },
+  "58290": {
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "none",
+   "plant_last_q": null,
+   "note": "Names its purchasers, a national laboratory and an enrichment firm ('Purchasers, Los Alamos National Lab and Global Laser Enrichment, have been contacted'), and no plant; a firm or customer is not a plant (codebook)."
+  },
+  "58295": {
+   "plant_first": "named",
+   "plant_first_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)",
+   "plant_last": "named",
+   "plant_last_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)"
+  },
+  "58321": {
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "named",
+   "plant_last_q": "all of which were to Constellation Energy Dresden",
+   "plant_day": "2026-07-09",
+   "note": "The first posting names the utility ('Constellation'), not a plant; the final report of 9 July names Dresden."
+  },
+  "58325": {
+   "plant_first": "named",
+   "plant_first_q": "The following plants are potentially affected: Cook, Diablo Canyon, Farley, Millstone, Point Beach, Salem, Turkey Point, Summer, South Texas, Vogtle, Wolf Creek",
+   "plant_last": "named",
+   "plant_last_q": "The following additional plants are potentially affected: Sequoyah."
+  },
+  "58330": {
+   "plant_first": "unknown",
+   "plant_first_q": "Affected Plants: Unknown",
+   "plant_last": "named",
+   "plant_last_q": "Palo Verde is the only US unit affected.",
+   "plant_day": "2026-10-20",
+   "foreign": "Bruce Power (Canada), named as the source of the failure analysis",
+   "note": "The second interim (31 July) lists seven motors by serial number and says they are shared with the customer 'for assistance identifying the location and end user of the motor'; the plant comes in the second amendment of the final report."
+  },
+  "58376": {
+   "plant_first": "named",
+   "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_last": "named",
+   "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report."
+  },
+  "58409": {
+   "plant_first": "named",
+   "plant_first_q": "Catawba Nuclear Station",
+   "plant_last": "named",
+   "plant_last_q": "Catawba Nuclear Station",
+   "note": "Lists eleven customers: two by plant (Catawba, Oconee), nine by firm or utility."
+  },
+  "58415": {
+   "plant_first": "named",
+   "plant_first_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed",
+   "plant_last": "named",
+   "plant_last_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed"
+  },
+  "58427": {
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "none",
+   "plant_last_q": null,
+   "note": "Says the affected are not plants: 'none of the customers affected are NRC licensees.'"
+  },
+  "58434": {
+   "plant_first": "named",
+   "plant_first_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek",
+   "plant_last": "named",
+   "plant_last_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek"
+  },
+  "58447": {
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: Seabrook Station",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: Seabrook Station"
+  },
+  "58453": {
+   "plant_first": "named",
+   "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_last": "named",
+   "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report."
+  },
+  "58455": {
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: HB Robinson",
+   "plant_last": "named",
+   "plant_last_q": "Affected Customers: HB Robinson, McGuire, Oconee, Fermi, PSEG Nuclear (Hope Creek, Salem), and Enhanced Automation."
+  },
+  "58458": {
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: DC Cook",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: DC Cook"
+  },
+  "58480": {
+   "plant_first": "named",
+   "plant_first_q": "Affected Plant: Oconee Nuclear plant.",
+   "plant_last": "named",
+   "plant_last_q": "Affected Plant: Oconee Nuclear plant."
+  },
+  "58540": {
+   "plant_first": "named",
+   "plant_first_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One.",
+   "plant_last": "named",
+   "plant_last_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One."
+  }
  },
- "rulings": {}
+ "rulings": {
+  "57959.plant_first": "unknown, the conductor's code: 'unaware of any sites being affected' says the sites are not known to the reporter; the mechanical reader's phrase list holds no 'unaware of any sites'.",
+  "57959.plant_last": "unknown, the conductor's code: the update adds 'A list of potentially affected customers was not provided.'; same gap in the phrase list.",
+  "58458.plant_first": "named, the conductor's code: 'Affected plant: DC Cook' names D.C. Cook; the mechanical reader's variants hold 'D.C. Cook' and 'Cook Nuclear', not 'DC Cook'.",
+  "58458.plant_last": "named, the conductor's code: as for the first posting; the text did not change."
+ }
 }

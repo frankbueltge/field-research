@@ -1,0 +1,711 @@
+{
+ "what": "Results of reading 102 (session 300): where the doubt sits. The conductor's codes (codes102.json) and the mechanical reading against the NRC's list of power reactor units.",
+ "reactor_list": {
+  "url": "https://www.nrc.gov/reactors/operating/list-power-reactor-units.html",
+  "sha256": "c20b056e71371d751714c8894734b96a34fff228d9176aa6344c088da90796db",
+  "sites": 55,
+  "fetched": "2026-12-01"
+ },
+ "events": 22,
+ "supplier": {
+  "n": 17,
+  "named_first": 12,
+  "named_last": 14,
+  "unknown_first": 2
+ },
+ "licensee": {
+  "n": 5,
+  "named_first": 5,
+  "named_last": 5
+ },
+ "open": {
+  "n": 4,
+  "named_first": 3,
+  "named_last": 4
+ },
+ "named_later": [
+  {
+   "n": 58321,
+   "plant_day": "2026-07-09",
+   "days": 23,
+   "after_close": null
+  },
+  {
+   "n": 58330,
+   "plant_day": "2026-10-20",
+   "days": 116,
+   "after_close": "yes"
+  }
+ ],
+ "agreement": {
+  "plant_first": {
+   "agree": 20,
+   "n": 22,
+   "kappa": 0.77
+  },
+  "plant_last": {
+   "agree": 20,
+   "n": 22,
+   "kappa": 0.67
+  }
+ },
+ "disagreements": [
+  {
+   "n": 57959,
+   "var": "plant_first",
+   "conductor": "unknown",
+   "mechanical": "none",
+   "ruling": "unknown, the conductor's code: 'unaware of any sites being affected' says the sites are not known to the reporter; the mechanical reader's phrase list holds no 'unaware of any sites'."
+  },
+  {
+   "n": 57959,
+   "var": "plant_last",
+   "conductor": "unknown",
+   "mechanical": "none",
+   "ruling": "unknown, the conductor's code: the update adds 'A list of potentially affected customers was not provided.'; same gap in the phrase list."
+  },
+  {
+   "n": 58458,
+   "var": "plant_first",
+   "conductor": "named",
+   "mechanical": "none",
+   "ruling": "named, the conductor's code: 'Affected plant: DC Cook' names D.C. Cook; the mechanical reader's variants hold 'D.C. Cook' and 'Cook Nuclear', not 'DC Cook'."
+  },
+  {
+   "n": 58458,
+   "var": "plant_last",
+   "conductor": "named",
+   "mechanical": "none",
+   "ruling": "named, the conductor's code: as for the first posting; the text did not change."
+  }
+ ],
+ "rows": [
+  {
+   "n": 57959,
+   "rep_org": "Hanna Cylinders",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2025-09-30",
+   "first_day": "20260428",
+   "last_day": "20260430",
+   "plant_first": "unknown",
+   "plant_first_q": "Hana Cylinders is unaware of any sites being affected.",
+   "plant_last": "unknown",
+   "plant_last_q": "A list of potentially affected customers was not provided.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "The supplier knows its customer (a valve maker), not the sites.",
+   "mech_first": "none",
+   "mech_first_sites": [],
+   "mech_last": "none",
+   "mech_last_sites": []
+  },
+  {
+   "n": 58118,
+   "rep_org": "RSCC dba Marmon",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2024-07-25",
+   "first_day": "20260508",
+   "last_day": "20260910",
+   "plant_first": "named",
+   "plant_first_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse.",
+   "plant_last": "named",
+   "plant_last_q": "Affected plants: Wolf Creek, Dresden, LaSalle, Limerick, Peach Bottom, Arkansas Nuclear One, Waterford, Susquehanna, and Davis Besse.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Arkansas Nuclear",
+    "Dresden",
+    "La Salle",
+    "Limerick",
+    "Peach Bottom",
+    "Susquehanna",
+    "Waterford",
+    "Wolf Creek"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Arkansas Nuclear",
+    "Dresden",
+    "La Salle",
+    "Limerick",
+    "Peach Bottom",
+    "Susquehanna",
+    "Waterford",
+    "Wolf Creek"
+   ]
+  },
+  {
+   "n": 58123,
+   "rep_org": "Sequoyah Nuclear Plant",
+   "reporter": "licensee",
+   "open_evaluation": false,
+   "nd": "2026-01-21",
+   "first_day": "20260123",
+   "last_day": "20260123",
+   "plant_first": "named",
+   "plant_first_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1.",
+   "plant_last": "named",
+   "plant_last_q": "The only plant known to be affected at the time of the report is Sequoyah Unit 1.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Sequoyah"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Sequoyah"
+   ]
+  },
+  {
+   "n": 58135,
+   "rep_org": "Paragon Energy Solutions",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-01-28",
+   "first_day": "20260129",
+   "last_day": "20260226",
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: Watts Bar",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: Watts Bar",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Watts Bar"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Watts Bar"
+   ]
+  },
+  {
+   "n": 58139,
+   "rep_org": "Engine Systems, Inc",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-01-30",
+   "first_day": "20260202",
+   "last_day": "20260202",
+   "plant_first": "named",
+   "plant_first_q": "Region I - Fitzpatrick, Nine Mile Point",
+   "plant_last": "named",
+   "plant_last_q": "Region I - Fitzpatrick, Nine Mile Point",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Brunswick",
+    "Dresden",
+    "Grand Gulf",
+    "Nine Mile Point",
+    "Perry",
+    "Quad Cities",
+    "Sequoyah",
+    "Turkey Point",
+    "Watts Bar"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Brunswick",
+    "Dresden",
+    "Grand Gulf",
+    "Nine Mile Point",
+    "Perry",
+    "Quad Cities",
+    "Sequoyah",
+    "Turkey Point",
+    "Watts Bar"
+   ]
+  },
+  {
+   "n": 58249,
+   "rep_org": "Emerson Process Management, Fisher",
+   "reporter": "supplier",
+   "open_evaluation": true,
+   "nd": "2026-04-21",
+   "first_day": "20260422",
+   "last_day": "20260518",
+   "plant_first": "named",
+   "plant_first_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde",
+   "plant_last": "named",
+   "plant_last_q": "Plants that have purchase orders for the potential degraded material include the following: Salem, Brunswick, Sequoyah, Catawba, and Palo Verde",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Brunswick",
+    "Catawba",
+    "Palo Verde",
+    "Salem",
+    "Sequoyah"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Brunswick",
+    "Catawba",
+    "Palo Verde",
+    "Salem",
+    "Sequoyah"
+   ],
+   "close_update": "2026-05-15",
+   "after_close": null
+  },
+  {
+   "n": 58290,
+   "rep_org": "NucFil (d/b/a NFT)",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-05-22",
+   "first_day": "20260526",
+   "last_day": "20260623",
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "none",
+   "plant_last_q": null,
+   "plant_day": null,
+   "foreign": null,
+   "note": "Names its purchasers, a national laboratory and an enrichment firm ('Purchasers, Los Alamos National Lab and Global Laser Enrichment, have been contacted'), and no plant; a firm or customer is not a plant (codebook).",
+   "mech_first": "none",
+   "mech_first_sites": [],
+   "mech_last": "none",
+   "mech_last_sites": []
+  },
+  {
+   "n": 58295,
+   "rep_org": "Southern Nuclear Operating Company",
+   "reporter": "licensee",
+   "open_evaluation": false,
+   "nd": "2026-05-29",
+   "first_day": "20260601",
+   "last_day": "20260601",
+   "plant_first": "named",
+   "plant_first_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)",
+   "plant_last": "named",
+   "plant_last_q": "spent fuel pool transfer canal seals utilized at Edwin I. Hatch Nuclear Plant (HNP)",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Hatch"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Hatch"
+   ]
+  },
+  {
+   "n": 58321,
+   "rep_org": "Curtiss Wright Flow Control Co.",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-06-16",
+   "first_day": "20260617",
+   "last_day": "20260710",
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "named",
+   "plant_last_q": "all of which were to Constellation Energy Dresden",
+   "plant_day": "2026-07-09",
+   "foreign": null,
+   "note": "The first posting names the utility ('Constellation'), not a plant; the final report of 9 July names Dresden.",
+   "mech_first": "none",
+   "mech_first_sites": [],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Dresden"
+   ],
+   "plant_days_after_notification": 23,
+   "plant_posted": "2026-07-10"
+  },
+  {
+   "n": 58325,
+   "rep_org": "Westinghouse Electric Company",
+   "reporter": "supplier",
+   "open_evaluation": true,
+   "nd": "2026-06-19",
+   "first_day": "20260622",
+   "last_day": "20261001",
+   "plant_first": "named",
+   "plant_first_q": "The following plants are potentially affected: Cook, Diablo Canyon, Farley, Millstone, Point Beach, Salem, Turkey Point, Summer, South Texas, Vogtle, Wolf Creek",
+   "plant_last": "named",
+   "plant_last_q": "The following additional plants are potentially affected: Sequoyah.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Diablo Canyon",
+    "Farley",
+    "Millstone",
+    "Point Beach",
+    "Salem",
+    "South Texas",
+    "Summer",
+    "Turkey Point",
+    "Vogtle",
+    "Wolf Creek"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Diablo Canyon",
+    "Farley",
+    "Millstone",
+    "Point Beach",
+    "Salem",
+    "Sequoyah",
+    "South Texas",
+    "Summer",
+    "Turkey Point",
+    "Vogtle",
+    "Wolf Creek"
+   ],
+   "close_update": "2026-09-30",
+   "after_close": null
+  },
+  {
+   "n": 58330,
+   "rep_org": "ABB Motors and Mechanical",
+   "reporter": "supplier",
+   "open_evaluation": true,
+   "nd": "2026-06-26",
+   "first_day": "20260629",
+   "last_day": "20261021",
+   "plant_first": "unknown",
+   "plant_first_q": "Affected Plants: Unknown",
+   "plant_last": "named",
+   "plant_last_q": "Palo Verde is the only US unit affected.",
+   "plant_day": "2026-10-20",
+   "foreign": "Bruce Power (Canada), named as the source of the failure analysis",
+   "note": "The second interim (31 July) lists seven motors by serial number and says they are shared with the customer 'for assistance identifying the location and end user of the motor'; the plant comes in the second amendment of the final report.",
+   "mech_first": "unknown",
+   "mech_first_sites": [],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Palo Verde"
+   ],
+   "plant_days_after_notification": 116,
+   "plant_posted": "2026-10-21",
+   "close_update": "2026-08-14",
+   "after_close": "yes"
+  },
+  {
+   "n": 58376,
+   "rep_org": "Cook Nuclear Plant",
+   "reporter": "licensee",
+   "open_evaluation": false,
+   "nd": "2026-07-23",
+   "first_day": "20260724",
+   "last_day": "20260727",
+   "plant_first": "named",
+   "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_last": "named",
+   "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "D.C. Cook"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "D.C. Cook"
+   ]
+  },
+  {
+   "n": 58409,
+   "rep_org": "ABB Inc",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-08-13",
+   "first_day": "20260814",
+   "last_day": "20261119",
+   "plant_first": "named",
+   "plant_first_q": "Catawba Nuclear Station",
+   "plant_last": "named",
+   "plant_last_q": "Catawba Nuclear Station",
+   "plant_day": null,
+   "foreign": null,
+   "note": "Lists eleven customers: two by plant (Catawba, Oconee), nine by firm or utility.",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Catawba",
+    "Oconee"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Catawba",
+    "Oconee",
+    "Susquehanna"
+   ]
+  },
+  {
+   "n": 58415,
+   "rep_org": "Vogtle",
+   "reporter": "licensee",
+   "open_evaluation": false,
+   "nd": "2026-08-21",
+   "first_day": "20260824",
+   "last_day": "20260824",
+   "plant_first": "named",
+   "plant_first_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed",
+   "plant_last": "named",
+   "plant_last_q": "if an affected relay intended for use at the Vogtle Electric Generating Plant (Vogtle) were installed",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Vogtle"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Vogtle"
+   ]
+  },
+  {
+   "n": 58427,
+   "rep_org": "AAF International",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-08-28",
+   "first_day": "20260831",
+   "last_day": "20260831",
+   "plant_first": "none",
+   "plant_first_q": null,
+   "plant_last": "none",
+   "plant_last_q": null,
+   "plant_day": null,
+   "foreign": null,
+   "note": "Says the affected are not plants: 'none of the customers affected are NRC licensees.'",
+   "mech_first": "none",
+   "mech_first_sites": [],
+   "mech_last": "none",
+   "mech_last_sites": []
+  },
+  {
+   "n": 58434,
+   "rep_org": "Westinghouse Electric Company",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-09-02",
+   "first_day": "20260903",
+   "last_day": "20260917",
+   "plant_first": "named",
+   "plant_first_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek",
+   "plant_last": "named",
+   "plant_last_q": "Potentially affected plants: Braidwood, Byron, Callaway, Catawba, Clinton, Columbia, Comanche Peak, Palo Verde, Seabrook, Sequoya, South Texas, Vogtle, and Wolf Creek",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Braidwood",
+    "Byron",
+    "Callaway",
+    "Catawba",
+    "Clinton",
+    "Columbia Generating Station",
+    "Comanche Peak",
+    "Palo Verde",
+    "Seabrook",
+    "South Texas",
+    "Vogtle",
+    "Wolf Creek"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Braidwood",
+    "Byron",
+    "Callaway",
+    "Catawba",
+    "Clinton",
+    "Columbia Generating Station",
+    "Comanche Peak",
+    "Palo Verde",
+    "Seabrook",
+    "South Texas",
+    "Vogtle",
+    "Wolf Creek"
+   ]
+  },
+  {
+   "n": 58447,
+   "rep_org": "ABB Inc",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-09-11",
+   "first_day": "20260918",
+   "last_day": "20260921",
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: Seabrook Station",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: Seabrook Station",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Seabrook"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Seabrook"
+   ]
+  },
+  {
+   "n": 58453,
+   "rep_org": "Cook",
+   "reporter": "licensee",
+   "open_evaluation": false,
+   "nd": "2026-09-17",
+   "first_day": "20260918",
+   "last_day": "20260921",
+   "plant_first": "named",
+   "plant_first_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_last": "named",
+   "plant_last_q": "Cook Nuclear Plant is the only facility known to be affected at the time of this report.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "D.C. Cook"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "D.C. Cook"
+   ]
+  },
+  {
+   "n": 58455,
+   "rep_org": "Curtiss Wright Flow Control Co.",
+   "reporter": "supplier",
+   "open_evaluation": true,
+   "nd": "2026-09-18",
+   "first_day": "20260921",
+   "last_day": "20261124",
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: HB Robinson",
+   "plant_last": "named",
+   "plant_last_q": "Affected Customers: HB Robinson, McGuire, Oconee, Fermi, PSEG Nuclear (Hope Creek, Salem), and Enhanced Automation.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Robinson"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Fermi",
+    "Hope Creek",
+    "McGuire",
+    "Oconee",
+    "Robinson",
+    "Salem"
+   ],
+   "close_update": "2026-11-23",
+   "after_close": null
+  },
+  {
+   "n": 58458,
+   "rep_org": "Paragon",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-09-18",
+   "first_day": "20260921",
+   "last_day": "20261016",
+   "plant_first": "named",
+   "plant_first_q": "Affected plant: DC Cook",
+   "plant_last": "named",
+   "plant_last_q": "Affected plant: DC Cook",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "none",
+   "mech_first_sites": [],
+   "mech_last": "none",
+   "mech_last_sites": []
+  },
+  {
+   "n": 58480,
+   "rep_org": "ABB Inc",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-10-06",
+   "first_day": "20261007",
+   "last_day": "20261008",
+   "plant_first": "named",
+   "plant_first_q": "Affected Plant: Oconee Nuclear plant.",
+   "plant_last": "named",
+   "plant_last_q": "Affected Plant: Oconee Nuclear plant.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Oconee"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Oconee"
+   ]
+  },
+  {
+   "n": 58540,
+   "rep_org": "Curtiss Wright Steam Air Solutions",
+   "reporter": "supplier",
+   "open_evaluation": false,
+   "nd": "2026-11-18",
+   "first_day": "20261119",
+   "last_day": "20261120",
+   "plant_first": "named",
+   "plant_first_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One.",
+   "plant_last": "named",
+   "plant_last_q": "Affected Plants: Wolf Creek, Farley, Clinton, Point Beach, Cooper, Hatch, Harris, Watts Bar, Sequoyah, and Arkansas Nuclear One.",
+   "plant_day": null,
+   "foreign": null,
+   "note": "",
+   "mech_first": "named",
+   "mech_first_sites": [
+    "Arkansas Nuclear",
+    "Clinton",
+    "Cooper",
+    "Farley",
+    "Hatch",
+    "Point Beach",
+    "Sequoyah",
+    "Watts Bar",
+    "Wolf Creek"
+   ],
+   "mech_last": "named",
+   "mech_last_sites": [
+    "Arkansas Nuclear",
+    "Clinton",
+    "Cooper",
+    "Farley",
+    "Hatch",
+    "Point Beach",
+    "Sequoyah",
+    "Watts Bar",
+    "Wolf Creek"
+   ]
+  }
+ ],
+ "predictions": {
+  "P182": "failed",
+  "P183": "failed"
+ }
+}

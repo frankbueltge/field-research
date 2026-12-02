@@ -121,6 +121,7 @@ def mech(cache, list_html):
     r101 = json.load(open(os.path.join(HERE, "results101.json")))
     rep = {int(k): v["reporter"] for k, v in r101["final"].items()}
     interim = {e["n"]: e for e in r101["interim"]}
+    r101_days = {x["n"]: x["days"] for x in json.load(open(os.path.join(HERE, "reading101.json")))["rows"]}
     for e in interim:
         rep.setdefault(e, interim[e]["reporter"])
     rows, a_first, b_first, a_last, b_last = [], [], [], [], []
@@ -129,7 +130,8 @@ def mech(cache, list_html):
         c = codes["events"][k]
         mf, sf = mech_one(t["first"], site_list)
         ml, sl = mech_one(t["last"], site_list)
-        row = {"n": n, "reporter": rep.get(n), "open_evaluation": n in interim, "nd": t["nd"],
+        m = re.search(r"Rep Org:\s*(.+)", t["last"])
+        row = {"n": n, "rep_org": m.group(1).strip() if m else None, "reporter": rep.get(n), "open_evaluation": n in interim, "nd": t["nd"],
                "first_day": t["first_day"], "last_day": t["last_day"],
                "plant_first": c["plant_first"], "plant_first_q": c.get("plant_first_q"),
                "plant_last": c["plant_last"], "plant_last_q": c.get("plant_last_q"),
@@ -137,6 +139,8 @@ def mech(cache, list_html):
                "mech_first": mf, "mech_first_sites": sf, "mech_last": ml, "mech_last_sites": sl}
         if row["plant_day"]:
             row["plant_days_after_notification"] = days_between(t["nd"], row["plant_day"])
+            seen = [d for d in r101_days[n] if d >= row["plant_day"].replace("-", "")]
+            row["plant_posted"] = seen[0][:4] + "-" + seen[0][4:6] + "-" + seen[0][6:] if seen else None
         if n in interim:
             close = interim[n].get("outcome_update") or interim[n].get("closed_update")
             row["close_update"] = close
@@ -179,6 +183,15 @@ def mech(cache, list_html):
     p183 = res["open"]["named_first"] <= 1
     res["predictions"] = {"P182": "held" if p182 else "failed", "P183": "held" if p183 else "failed"}
     json.dump(res, open(os.path.join(HERE, "results102.json"), "w"), indent=1, ensure_ascii=False)
+    page = {k: res[k] for k in ("events", "supplier", "licensee", "open", "named_later", "agreement", "disagreements",
+                                "predictions", "reactor_list")}
+    page["rows"] = [{k: r.get(k) for k in ("n", "rep_org", "reporter", "open_evaluation", "nd", "first_day", "plant_first",
+                                           "plant_first_q", "plant_last", "plant_last_q", "plant_day", "plant_posted",
+                                           "plant_days_after_notification", "after_close", "close_update", "foreign",
+                                           "note", "mech_first", "mech_last")} for r in rows]
+    page["closed_posted"] = {str(e["n"]): e.get("closed_posted") or e.get("outcome_posted") for e in r101["interim"]}
+    with open(os.path.join(HERE, "data102.js"), "w") as f:
+        f.write("window.R102=" + json.dumps(page, ensure_ascii=False) + ";\n")
     print(json.dumps({k: res[k] for k in ("supplier", "licensee", "open", "named_later", "agreement", "predictions")},
                      indent=1))
     for d in res["disagreements"]:
