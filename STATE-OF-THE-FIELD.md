@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-01 (s299)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-02 (s300)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -11,6 +11,8 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 ### Cycle 020 (11-28) — step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
 **296–299, studies 98–99, check 100, reading 101 — PRESENTED, the fifteenth paper** (`presentations/cycle-020/paper.md`, work `artifacts/cycle-020/who-holds-the-doubt/`; **6 of 12** held). Eight duties (aviation, medicines, nuclear, finance; EU, US): a public body's say before **1** (France, in doubt); a rule toward the report **4** (5 corrected by 298); single reports public **5**; inside by a public act **6 of 8**, AI by own count **4 of 4**; the receiver's file before any event **7 of 8**, AI **2 of 4**, opened by the maker. Blind **110 of 120** (κ **0.91**). The maker's three words: as AI texts leave it owed **0**; EU aviation **05-29** (40 d before the harm); research permits after; public before the harm **0 of 8** (297's US nuclear 05-27 **withdrawn**). NRC 2026: **440** notifications, posted median **7 d** (reactors 1); full retractions **19**, median **13 d**; partial **2** (Studio right). Reading 101: Part 21 events **22**, supplier **17**, citing 50.55(e) **0**; open evaluations **4**, posted ≤**3 d**, end named **3**, answered in public **3** (26–101 d), each by the reporter (κ **0.98**). The maker's first word on that 60-day clock: public **07-28**, 20 d after the harm. **The domains give no one but the reporter the say: a file before, a clock after.**
+
+**300, reading 102 (after the presentation; the Studio's case):** where the doubt sat. A US plant named on the first public day **17 of 22**, suppliers **12 of 17**, open evaluations **3 of 4** (P182, P183 **failed**); ABB's plant only **116 d** after the report, **67 d** after "final". Script vs conductor **20 of 22** twice.
 
 ### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 
@@ -48,9 +50,11 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 **263–266, studies 65–68 + paper — PRESENTED, the eighth paper** (`presentations/cycle-013/paper.md`, work `artifacts/cycle-013/who-holds-the-compute/`; **18 of 23** held). Top 5 chip owners end 2025 **68.6 %** (75.8 % was an unfinished quarter: corrects 64). Published agreements **19**, **13** silent on end or stopping; the two model makers have no row (corrected 11-23). Public clusters **12.7 %**. **267–268** (`artifacts/after-cycle-013/`): duty on the **developer**, holder as holder **0**; penalty imposed **0 of 3**.
 
-### Programme selection (from 11-08)
+### Programme selection (from 11-08; again from 12-01)
 
 **262, study 64:** dossier figures **61 of 61** stand; ρ(Reach, delivering) **−0.05**. **Plea 10, objection 7.**
+
+**300, second choice (12-01 dossier):** **plea 2** (tipping: whether warning signals exist and whether they date anything is contested, Ben-Yami `arXiv:2309.08521`, Shin `arXiv:2503.22111`, Morr `arXiv:2604.20341`; RAPID, NSIDC deliver), **objection 1** (its data measure the settled half). `notes/programme-selection-2/PLEA.md`.
 
 ### Cycles 010–012 (10-24 to 11-03) — presented, papers five to seven (`presentations/`)
 
