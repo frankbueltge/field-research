@@ -1,0 +1,323 @@
+{
+ "what": "Reading 103 (session 302): the conductor's codes, written after the script's comparison of every posting and before its rule codes were joined (five of them were seen in a trial run on part of the pages; see the journal). 'events': every notification with words already posted taken out or replaced (19 of 363, so no sample was drawn), coded under CODEBOOK103.md, with one passage before and after from the daily reports (NRC, US public record). 'plants': the 22 Part 21 events of reading 102 at every posting, coded from each posting's text; every intermediate posting carries the plant lines of the posting before it, with updates appended.",
+ "events": {
+  "57959": {
+   "what": [
+    "d"
+   ],
+   "from": "20260428",
+   "to": "20260429",
+   "before": "This additional lot will be returned to the licensee for evaluation.",
+   "after": null,
+   "note": "The supplier's update of 27 April (a second lot of the same valves; 'A list of potentially affected customers was not provided.'), posted on 28 April, is missing from the posting of 29 April and stands again on 30 April."
+  },
+  "58119": {
+   "what": [
+    "d"
+   ],
+   "from": "20260123",
+   "to": "20260126",
+   "before": "The RSO stated that this event is being reported in accordance with 10 CFR 20.2201 paragraph (a)(1)(i)",
+   "after": null,
+   "note": "The account was rewritten: the estimate at the time of loss (218.7 mCi), the time the source left in the trash and the sentence naming the rule it was reported under were taken out."
+  },
+  "58148": {
+   "what": [
+    "a"
+   ],
+   "from": "20260206",
+   "to": "20260213",
+   "before": "[high-pressure",
+   "after": "[high pressure",
+   "note": "A hyphen; a partial retraction appended."
+  },
+  "58150": {
+   "what": [
+    "d"
+   ],
+   "from": "20260205",
+   "to": "20260206",
+   "before": "On January 1, 2026, Cook Nuclear Plant completed a Part 21 evaluation",
+   "after": "On January 26, 2026, Cook Nuclear Plant completed a Part 21 evaluation",
+   "note": "The day the plant completed its defect evaluation moved by 25 days."
+  },
+  "58182": {
+   "what": [
+    "d"
+   ],
+   "from": "20260309",
+   "to": "20260310",
+   "before": "On February 25, 2026, at 1033 CST, the Department received a DOT 10656 permit issued from Tennessee to Arkansas for National Salvage and Service.",
+   "after": null,
+   "note": "The first paragraph of the state's account (a shipping permit received 25 February, the salvage firm called on 24 February) was taken out."
+  },
+  "58330": {
+   "what": [
+    "b"
+   ],
+   "from": "20261019",
+   "to": "20261021",
+   "before": "89160683-010-002",
+   "after": "B9160683-010-002",
+   "note": "Two motor serial numbers corrected inside the update of 31 July (21 October); on 17 August the same update's sender, 'ABB Motors and Mechanical (ABB)', became 'ABB'. The Atelier's and the Studio's case."
+  },
+  "58332": {
+   "what": [
+    "c"
+   ],
+   "from": "20260706",
+   "to": "20260820",
+   "before": "The following information was provided by the licensee via phone and email:",
+   "after": "The following information was provided by the Texas Department of State Health Services (the Agency) via phone and email:",
+   "note": "Who gave the word: the licensee became the state agency, six weeks after the first posting."
+  },
+  "58361": {
+   "what": [
+    "a"
+   ],
+   "from": "20260723",
+   "to": "20260820",
+   "before": "(the Department)",
+   "after": "(the Agency)",
+   "note": "The state agency's short name."
+  },
+  "58408": {
+   "what": [
+    "a"
+   ],
+   "from": "20260814",
+   "to": "20260817",
+   "before": "Unit 2 is not affected.",
+   "after": "Unit 2 was not affected.",
+   "note": "Case, a gloss ('mode 3 [hot standby]') and a tense."
+  },
+  "58409": {
+   "what": [
+    "a"
+   ],
+   "from": "20260817",
+   "to": "20261110",
+   "before": "NON COMPLIANT",
+   "after": "NON-COMPLIANT",
+   "note": "A hyphen."
+  },
+  "58422": {
+   "what": [
+    "b"
+   ],
+   "from": "20260903",
+   "to": "20260910",
+   "before": "Alabama incident: 26-13",
+   "after": "Alabama incident: 26-013",
+   "note": "The state's incident number."
+  },
+  "58441": {
+   "what": [
+    "d",
+    "a"
+   ],
+   "from": "20260917",
+   "to": "20260918",
+   "before": "notified RHB of a potential reportable event that had occurred approximately 27 hours earlier.",
+   "after": null,
+   "note": "The sentence saying when the hospital told the state, about 27 hours after the event, was taken out; on 21 September 'RSO' was written out."
+  },
+  "58442": {
+   "what": [
+    "a"
+   ],
+   "from": "20260917",
+   "to": "20260918",
+   "before": "(SN",
+   "after": "(S/N",
+   "note": "Case and abbreviations."
+  },
+  "58443": {
+   "what": [
+    "a"
+   ],
+   "from": "20260917",
+   "to": "20260918",
+   "before": "Only 40 percent of prescribed the 53.8 mCi dose",
+   "after": "Only 40 percent of the prescribed 53.8 mCi dose",
+   "note": "Word order."
+  },
+  "58445": {
+   "what": [
+    "d"
+   ],
+   "from": "20260917",
+   "to": "20260918",
+   "before": "at a fabrication shop in Midland at approximately 1315 CDT",
+   "after": "at a fabrication shop at approximately 1315 CDT",
+   "note": "The place of the event was taken out."
+  },
+  "58446": {
+   "what": [
+    "a"
+   ],
+   "from": "20260918",
+   "to": "20260921",
+   "before": "--Thermo",
+   "after": "-- Thermo",
+   "note": "Spacing."
+  },
+  "58462": {
+   "what": [
+    "d",
+    "a"
+   ],
+   "from": "20260930",
+   "to": "20261001",
+   "before": "(29.5 mCi of I-131)",
+   "after": "(29.4 mCi of I-131)",
+   "note": "The dose given in the first account changed to the written report's figure, with no mark; on 30 September 'RSO' was written out."
+  },
+  "58486": {
+   "what": [
+    "d"
+   ],
+   "from": "20261015",
+   "to": "20261016",
+   "before": "THIS MATERIAL EVENT CONTAINS A 'Less than Cat 3' LEVEL OF RADIOACTIVE MATERIAL",
+   "after": null,
+   "note": "The log's own statement of the material's danger category was taken out (a ruling: a category is a determination)."
+  },
+  "58540": {
+   "what": [
+    "a"
+   ],
+   "from": "20261119",
+   "to": "20261120",
+   "before": "SR31actuators",
+   "after": "SR31 actuators",
+   "note": "A space."
+  }
+ },
+ "plants": {
+  "57959": {
+   "20260428": "unknown",
+   "20260429": "unknown",
+   "20260430": "unknown"
+  },
+  "58118": {
+   "20260508": "named",
+   "20260608": "named",
+   "20260814": "named",
+   "20260910": "named"
+  },
+  "58123": {
+   "20260123": "named"
+  },
+  "58135": {
+   "20260129": "named",
+   "20260130": "named",
+   "20260226": "named"
+  },
+  "58139": {
+   "20260202": "named"
+  },
+  "58249": {
+   "20260422": "named",
+   "20260423": "named",
+   "20260518": "named"
+  },
+  "58290": {
+   "20260526": "none",
+   "20260623": "none"
+  },
+  "58295": {
+   "20260601": "named"
+  },
+  "58321": {
+   "20260617": "none",
+   "20260618": "none",
+   "20260710": "named"
+  },
+  "58325": {
+   "20260622": "named",
+   "20261001": "named"
+  },
+  "58330": {
+   "20260629": "unknown",
+   "20260803": "unknown",
+   "20260817": "unknown",
+   "20261019": "unknown",
+   "20261021": "named"
+  },
+  "58376": {
+   "20260724": "named",
+   "20260727": "named"
+  },
+  "58409": {
+   "20260814": "named",
+   "20260817": "named",
+   "20261110": "named",
+   "20261119": "named"
+  },
+  "58415": {
+   "20260824": "named"
+  },
+  "58427": {
+   "20260831": "none"
+  },
+  "58434": {
+   "20260903": "named",
+   "20260904": "named",
+   "20260917": "named"
+  },
+  "58447": {
+   "20260918": "named",
+   "20260921": "named"
+  },
+  "58453": {
+   "20260918": "named",
+   "20260921": "named"
+  },
+  "58455": {
+   "20260921": "named",
+   "20261124": "named"
+  },
+  "58458": {
+   "20260921": "named",
+   "20261016": "named"
+  },
+  "58480": {
+   "20261007": "named",
+   "20261008": "named"
+  },
+  "58540": {
+   "20261119": "named",
+   "20261120": "named"
+  }
+ },
+ "atelier": {
+  "url": "https://raw.githubusercontent.com/frankbueltge/ulysses/8c15ebdab33db3fc5b1a969aadd110e5bba6d064/artifacts/cycle-020/cannot-be-ruled-out/data/after.json",
+  "sha256": "59237816b10066413845db175e1ffed4c8d98f2a643f557676b0b91348aa2717",
+  "path": "/tmp/claude-0/-home-user/8fcdd09c-e5e2-5b4e-bfcc-c8957b1a882f/scratchpad/atelier/after.json"
+ },
+ "rulings": [
+  {
+   "id": "moved",
+   "text": "A passage taken out at one place and put in word for word at another place of the same later posting counts as moved, not taken out. Made after a first rule (the passage anywhere in the later posting) read a sender's name taken out of ABB's update of 31 July as moved, because the same words stand in the first report; under the narrower rule no pair is moved."
+  },
+  {
+   "id": "attribution",
+   "text": "The text's own attribution ('provided by the licensee') is read under (c), as an update's attribution is: it says from whom the word came (EN 58332)."
+  },
+  {
+   "id": "category",
+   "text": "The log's banner stating a material's danger category is a determination, so taking it out is (d) (EN 58486). It is the regulator's own line, not the reporter's."
+  }
+ ],
+ "marked": {
+  "what": "Added after the codebook, and so not a test: for every pair whose later posting took words out or replaced them, does anything put in at that posting say that earlier words were changed? The conductor read each pair's inserted words; the script looks for 'should be', 'correct', 'revis', 'amend', 'error', 'typo' or 'instead of' outside the phrase 'corrective action'.",
+  "pairs": [
+   [
+    "58330",
+    "20261021",
+    "The update of 20 October: 'The last two unit serial numbers in the original report should be:'"
+   ]
+  ]
+ }
+}

@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-02 (s300)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-03 (s302)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -12,7 +12,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 **296–299, studies 98–99, check 100, reading 101 — PRESENTED, the fifteenth paper** (`presentations/cycle-020/paper.md`, work `artifacts/cycle-020/who-holds-the-doubt/`; **6 of 12** held). Eight duties (aviation, medicines, nuclear, finance; EU, US): a public body's say before **1** (France, in doubt); a rule toward the report **4** (5 corrected by 298); single reports public **5**; inside by a public act **6 of 8**, AI by own count **4 of 4**; the receiver's file before any event **7 of 8**, AI **2 of 4**, opened by the maker. Blind **110 of 120** (κ **0.91**). The maker's three words: as AI texts leave it owed **0**; EU aviation **05-29** (40 d before the harm); research permits after; public before the harm **0 of 8** (297's US nuclear 05-27 **withdrawn**). NRC 2026: **440** notifications, posted median **7 d** (reactors 1); full retractions **19**, median **13 d**; partial **2** (Studio right). Reading 101: Part 21 events **22**, supplier **17**, citing 50.55(e) **0**; open evaluations **4**, posted ≤**3 d**, end named **3**, answered in public **3** (26–101 d), each by the reporter (κ **0.98**). The maker's first word on that 60-day clock: public **07-28**, 20 d after the harm. **The domains give no one but the reporter the say: a file before, a clock after.**
 
-**300, reading 102 (after the presentation; the Studio's case):** where the doubt sat. A US plant named on the first public day **17 of 22**, suppliers **12 of 17**, open evaluations **3 of 4** (P182, P183 **failed**); ABB's plant only **116 d** after the report, **67 d** after "final". Script vs conductor **20 of 22** twice.
+**300, reading 102 (the Studio's case):** a US plant named on the first public day **17 of 22**, suppliers **12 of 17**, open evaluations **3 of 4** (P182, P183 **failed**); ABB's plant only **116 d** after the report, **67 d** after "final". Script vs conductor **20 of 22** twice.
+
+**302, reading 103 (the Atelier's offer):** words already posted later taken out or replaced in **19 of 363** notifications posted twice or more (P184 held); substance **8** (P186 failed), marked **1 of 22**; reading 102 holds at every posting.
 
 ### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 

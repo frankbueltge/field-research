@@ -94,7 +94,7 @@ for (const width of [1100, 390]) {
   const keys = new Set();
   for (const [k, v] of seen) { keys.add(k); ok(k in E, `${width}px: unknown key ${k}`); if (k in E) ok(String(E[k]) === v, `${width}px: ${k} shows ${v}, recount ${E[k]}`); }
   for (const k in E) ok(keys.has(k), `${width}px: key ${k} not on the page`);
-  ok((await page.textContent('.kicker')).includes('State 5'), `${width}px: the kicker names state 5`);
+  { const kk = await page.textContent('.kicker'); ok(kk.includes('State 5') || kk.includes('State 6'), `${width}px: the kicker names state 5 or, after reading 103, state 6`); }
   const rows = await page.$$eval('#where5 .row', gs => gs.map(g => g.dataset.n));
   ok(rows.length === 22 && IDS.every(e => rows.includes(e)), `${width}px: ${rows.length} rows drawn`);
   const marks = await page.$eval('#where5', s => ({ placed: s.querySelectorAll('circle.placed').length, final: s.querySelectorAll('circle.final').length,

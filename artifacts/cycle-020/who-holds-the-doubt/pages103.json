@@ -1,0 +1,1865 @@
+{
+ "what": "Reading 103: every daily Event Notification Report of 2026 the NRC's index listed on 2026-12-03, fetched directly that day, one request at a time. Texts not carried.",
+ "index": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026",
+ "index_sha256": "fb06854402a4f310a162d383657061ba52300c7c5e094a3912e664120c736d87",
+ "fetched": "2026-12-03",
+ "pages": [
+  {
+   "day": "20260102",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260102en",
+   "sha256": "5ab5e55b1e47199a32c15462ab69c73658ff7bfe1b8bd7b3719d8df788563de7",
+   "bytes": 105062,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260105",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260105en",
+   "sha256": "9feac04f5823e5474b69515f2ad2ac22629fa884bd69dc2d20671952c2ec3dfd",
+   "bytes": 101475,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260106",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260106en",
+   "sha256": "5c1bacbc21b4ce5f01052ef69cd6de95202d44e3c90a5888e118981dd0c62f39",
+   "bytes": 107970,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260107",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260107en",
+   "sha256": "a535a135465fec9509a1e7629e5fbcd69e10c5566c503bb5dad1b50f3f05ce79",
+   "bytes": 114300,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260108",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260108en",
+   "sha256": "23651ae45492c70cf5d4e1f7dc5f5b912961cda3b3a9fe2d0c5f9dea49712eb7",
+   "bytes": 107554,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260109",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260109en",
+   "sha256": "9fa2303455540bd9706e39c3e5308be5bf30b334d39f656dbd506a4e02746936",
+   "bytes": 108949,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260112",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260112en",
+   "sha256": "eb6f1cc5d4856700dda15f705623eab74137c458270a129cfe4215e0c400b876",
+   "bytes": 104326,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260113",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260113en",
+   "sha256": "c742015e61fa3bf1e67566d0d7e2259900eb46011df9f78198bd5c1ad6fcac92",
+   "bytes": 107617,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260114",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260114en",
+   "sha256": "e8c3357d141d22848c993cb6c2c8f990f2812ad063b1b09f5d6281f467c1eca2",
+   "bytes": 107617,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260115",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260115en",
+   "sha256": "5e891b9911a979474d1303b6ad831d950eb3c6d475d8f7c401247089c41eea4d",
+   "bytes": 108728,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260116",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260116en",
+   "sha256": "af305b0a08b2ef9b77ee4410ff87669ad91be2b37625a43ab39b154caf0a9f44",
+   "bytes": 106859,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260120",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260120en",
+   "sha256": "369ce74d174658530260b48e77439a2b4010292c0beae1e1b8020f31e106d24a",
+   "bytes": 114562,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260121",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260121en",
+   "sha256": "98dc301dbfd8e2491501e03631c78c4c4e7c0caf687d3473987e1d511d441105",
+   "bytes": 108319,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260123",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260123en",
+   "sha256": "b1d7729fd307eb9ccde8be5171ec5b8b3b12772717eceddf72226bf5c6fc48a9",
+   "bytes": 120130,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260126",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260126en",
+   "sha256": "800d4a047766bfdb140386d836235ef32bb941afde48eae7e33dafe551686864",
+   "bytes": 111111,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260127",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260127en",
+   "sha256": "5690e37528b1507f4518bcf44bd327a8cbc2ace92e61c35a6350a68c34926b38",
+   "bytes": 105311,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260128",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260128en",
+   "sha256": "34d4e7fc88a307ec0a5f4e00e3616ba53b20b7ca3c60dc4289949b65fdb7e291",
+   "bytes": 108188,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260129",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260129en",
+   "sha256": "27cb8cc8bfea7c707fcab381668d9c974aaec210fa8192be42c1e309e213c646",
+   "bytes": 110742,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260130",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260130en",
+   "sha256": "0961b2b69580cf6328e880ec00e799894916ac775b8f7c9a6ced32785d579f08",
+   "bytes": 106651,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260202",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260202en",
+   "sha256": "7ee241948cf9217fbe30449a06f2b025ec8239d9200e8abc2ea4ae11e9e58ef6",
+   "bytes": 122556,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260203",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260203en",
+   "sha256": "656a3971924613b8ef33b2eb7bc7282f0a9ed56061c018b4b91e57f40bcc2fc4",
+   "bytes": 119772,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260204",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260204en",
+   "sha256": "825bdc6520b0dcc5155fee50c6f10fa5d123c2cba95c50a98e7e76ff9d75446f",
+   "bytes": 117040,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260205",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260205en",
+   "sha256": "cd6e850d28b0672e90f23e72d4b827195f50ecb445ac90047f63f70cab863d89",
+   "bytes": 124218,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260206",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260206en",
+   "sha256": "16d3c480f09c4375abf49739d1fdcce22997da16086e8aeab430c7ad65980739",
+   "bytes": 124348,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260209",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260209en",
+   "sha256": "cfd861971d6df7990f0f231352496be6bfb9e1d36d749fa4194b2dc6c4b19936",
+   "bytes": 125927,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260210",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260210en",
+   "sha256": "2ebb87129dd3d105656ffe76b04ba7991af62024b36cf42810c016cb83d70fae",
+   "bytes": 117181,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260211",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260211en",
+   "sha256": "f3cad73520cc5c59ce280bc71263f6590210d2811416cadb0caad5933935d4b4",
+   "bytes": 108632,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260212",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260212en",
+   "sha256": "e4f3d9b0c2332ea4980cbb8befc4a1655be285fc4603c77e0435682adfe389b2",
+   "bytes": 117077,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260213",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260213en",
+   "sha256": "7023577180eae35c421cd255d2aac55a65e24bbe7264c9cdf82ffcf9e82f5d94",
+   "bytes": 121306,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260217",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260217en",
+   "sha256": "0acfe20a82aba97b04583e18cf1fca489cc158b05994e2b7befbba299536d456",
+   "bytes": 117549,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260218",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260218en",
+   "sha256": "3ea9e7d58df58cd534382690978828657a69439eabe29a95481b4193b7868d03",
+   "bytes": 109271,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260219",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260219en",
+   "sha256": "251c43db7b57b8d7adb30abbe1defc8b39d711d31f1e720a671fcf3335aeeaf1",
+   "bytes": 111497,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260220",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260220en",
+   "sha256": "b10d7f6c74489cac757fec7c77cd2861778d7ca77b41564f4f91b2a865cacafd",
+   "bytes": 103739,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260223",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260223en",
+   "sha256": "06d0dc39d0b53debcf3f3d805ad4a2fd7c6614eb7dc575d1832b9c4f65152faf",
+   "bytes": 105819,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260224",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260224en",
+   "sha256": "0cd3161f417850f1617c9413afe2ed7650717b3257398cbde88ad775b2450e1d",
+   "bytes": 110926,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260225",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260225en",
+   "sha256": "421e71b5e6bba1a72b95ff554564bacd86f404fd35b37008b817b141d64cf06a",
+   "bytes": 110926,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260226",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260226en",
+   "sha256": "ef02abe363a97ac9d9228aaf1a62b2643390f422fc13a4dcc8739d681f5f2ab6",
+   "bytes": 105468,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260227",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260227en",
+   "sha256": "80a968bc3741cfbdbab2c12ec79f3668c69cf3d489303104ae666d6f9ef10041",
+   "bytes": 104652,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260302",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260302en",
+   "sha256": "df12c68f0744412c9b8b879420e4dca9c8f72d813e7aa4fe705201b895f02ac2",
+   "bytes": 119108,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260303",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260303en",
+   "sha256": "04404a709a88d7609a2212dc340aa0d4f55e6cce608e368b005af5254f51dc80",
+   "bytes": 116341,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260304",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260304en",
+   "sha256": "b9a03e7e4e42c5d3bd6dcb0197fa591f702b3f8c217b8f5549e43dda143d6b5a",
+   "bytes": 110189,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260305",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260305en",
+   "sha256": "960f4ef42cf488eff0f3b1da9e749e96e641901bc6dfce4df0ade9dd9796fb5f",
+   "bytes": 112285,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260306",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260306en",
+   "sha256": "83ae78cec613e546edea85a5371509ca500f6c1b4e0b6efd98a5c92cb8bed713",
+   "bytes": 109960,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260309",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260309en",
+   "sha256": "000d949d624509d64f4b4c44b4313c4d4c1aafbfba509011a43bf015ef3bc16c",
+   "bytes": 108690,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260310",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260310en",
+   "sha256": "428073cd628154cd8535b035aa54656691d3135d7b04b409de27c01407d0dfab",
+   "bytes": 113272,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260311",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260311en",
+   "sha256": "5636a216855b2776b6dd3ddbda8a8f22f740c871f0d73e816dbc239a5b7bdf74",
+   "bytes": 116201,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260312",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260312en",
+   "sha256": "b5ffe444749e2690b4f3bde509fe72d20a3f65b8c829ea6f668e8c53da6ef57a",
+   "bytes": 109801,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260313",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260313en",
+   "sha256": "f5b6a4e7542b641d4790892708b2aa0c830ffb63fb6a1ecad76ca3c3b1efa692",
+   "bytes": 104105,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260316",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260316en",
+   "sha256": "86e6892a9564114e38e1d285e7a0648c2c42525b224e9fc67bfcb807ca566781",
+   "bytes": 105526,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260317",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260317en",
+   "sha256": "f53013b7fa43e9d6342b5a61d8ca380ba3d1f061aa3fb5ec915ac8a26e8b7e1b",
+   "bytes": 106545,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260318",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260318en",
+   "sha256": "babd89f1f3be73a5979feff6c9651b86477ea7874ca77f441e804b73f869727a",
+   "bytes": 115648,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260319",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260319en",
+   "sha256": "32e09219f6e25b65d2a336d60485f064fc519b20d448d3ff0d5ada3471610620",
+   "bytes": 119056,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260320",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260320en",
+   "sha256": "6f4896f61de1e017d0077cf01b12421d1402f8d8d72dae80b0cf74001d50242d",
+   "bytes": 127517,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260323",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260323en",
+   "sha256": "e7e6d43a6489f7aba8910b0ffb52d9bd9430c1a2c655f22e03ab3b2f94440b7f",
+   "bytes": 126394,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260324",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260324en",
+   "sha256": "d929350c068eed4c179199e11e86527e0250dc94c7db059291bcda1fa6a05653",
+   "bytes": 122333,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260325",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260325en",
+   "sha256": "e26712a58aa5aeb5ec5a6374633cc897ed3feb775058d7312e41054a5e1eace1",
+   "bytes": 120647,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260326",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260326en",
+   "sha256": "5c05fc944da2af405ea1148e96220ce4c26332745a636a78f2d3c64e8be9d926",
+   "bytes": 104510,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260327",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260327en",
+   "sha256": "d33e654072690f1d888ebe38e83734d538672907eef99ba6e96a6d7ff7e22439",
+   "bytes": 109889,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260330",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260330en",
+   "sha256": "9984e5f5a560ead84d4228e3beb89998ecaf156ceaecb5a33cf9149e4cd85f54",
+   "bytes": 112221,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260331",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260331en",
+   "sha256": "4a852a0d1822b6bdc193bc89760fbb5a399f1e60d9c0b9845954286e615e9c50",
+   "bytes": 103835,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260401",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260401en",
+   "sha256": "e40c3ef14f0bf4d285595fffc7ce8177158257d428e29c86b964cc0815f3e8e9",
+   "bytes": 108562,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260402",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260402en",
+   "sha256": "0cfb3f57cf3c21698dfc1a269d8a9cd2aa1dfe820428438e8847e713af022d85",
+   "bytes": 118183,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260403",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260403en",
+   "sha256": "291584fa80d4633fd995abe2c5ad0a81df4348c91e1bef7ae03d9ad6ab435a3e",
+   "bytes": 111704,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260406",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260406en",
+   "sha256": "de58a34ef4e035cb02d38e3678a9fc622fbd45ba4a787690ae4d505d4db6b599",
+   "bytes": 116446,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260407",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260407en",
+   "sha256": "a7a8e09f1e14531464db06349b0ddf18192fa1d1b7db4342b384f498f586c55a",
+   "bytes": 124290,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260408",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260408en",
+   "sha256": "99700be70101804148141276cefb88b7f727552cd4a5fdb7a70cbda82ea78599",
+   "bytes": 120659,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260409",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260409en",
+   "sha256": "7515a5c1742fb8fb0e76e3cf24b6753f0f9807de00ba154b138b55b6b99714b1",
+   "bytes": 115099,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260410",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260410en",
+   "sha256": "f4460ffc57c172865e63a66731b46c769bdc872bb70c250cdb5bf82480f64bb5",
+   "bytes": 119111,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260413",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260413en",
+   "sha256": "5eee10fbc9e36c386847f70dacfcb88d59546f177cbf7b4688fd65ebfd63c6e2",
+   "bytes": 125032,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260414",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260414en",
+   "sha256": "4904286a0182b13b036875fab74496880aa63114773347913e323ebf8a1ec031",
+   "bytes": 104419,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260415",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260415en",
+   "sha256": "c5d057d3e7908a3136f6ded06cdd89b6d7275cd409f539b4bdbc5a298a6ac9f3",
+   "bytes": 111131,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260416",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260416en",
+   "sha256": "62ec5a1f5c914bdc12687459010783bb5016c5b3805c7b2053074ed7d71e4d87",
+   "bytes": 111468,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260417",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260417en",
+   "sha256": "6c3d939ec24a12452ca198ea11dcd22009480df2532cb713f9ae2fa956eb1fad",
+   "bytes": 111227,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260420",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260420en",
+   "sha256": "fce11b8e39b0219717f81c6c79b683d43fed03b3bff727d94abbfcbdce5ea3f6",
+   "bytes": 113738,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260421",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260421en",
+   "sha256": "ff131140a4563e3c3aec6311ad832e9abafd66f258bc5baf0cf69ce296c5352a",
+   "bytes": 110092,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260422",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260422en",
+   "sha256": "ebc852bbb88068f9cff2e52de9fcd4bab2c80235b686c572c47a16897329d547",
+   "bytes": 111011,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260423",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260423en",
+   "sha256": "db1f6a7ed8b780bc46eec9c8e5b5625b2332ec6edb2c6e905908d30bcf5b127e",
+   "bytes": 108035,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260424",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260424en",
+   "sha256": "3606e2e59f427db806d3f23d2b5f340e747c66e644282040d32183681881491d",
+   "bytes": 108081,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260427",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260427en",
+   "sha256": "cb5645e86445dff9921cbff817485b56270ef5954574a18a090ebee2d5c5db13",
+   "bytes": 108081,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260428",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260428en",
+   "sha256": "942c40ad6ba057e7de07666e6ae38a269ad91ac8ff281f4528f82bf34049e215",
+   "bytes": 119412,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260429",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260429en",
+   "sha256": "a3aa08243fff5aa692f49375906107b8c779f08b89c713d4e325800511c4789c",
+   "bytes": 121619,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260430",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260430en",
+   "sha256": "dae0ade730683edde96fe309796f15ae8afaee963eb5fb0c13b5e1f4b9168e00",
+   "bytes": 127239,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260501",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260501en",
+   "sha256": "d0c3c8d9c57948496c3bd4bfc0b8f5aacf8f6c2e1a747ad90697b528c451b55d",
+   "bytes": 120371,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260504",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260504en",
+   "sha256": "6877013db39a399af2a3230aa0acdd7f923aa00024297e2ad946d6463070831a",
+   "bytes": 114266,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260505",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260505en",
+   "sha256": "51025a1e45d1a683cab7de83d53b7ba7d489fc080d8e23999aacc9c35b5a0cf9",
+   "bytes": 105396,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260506",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260506en",
+   "sha256": "a9fb60a8bf43ccc1eecf2ba56da6e1c6cddce885e7e2ad264d348b57a5e548d9",
+   "bytes": 104221,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260507",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260507en",
+   "sha256": "f9da2f222d6963e56688b9ab0e8d548731b2320e57ba5a97b266807e174f24b6",
+   "bytes": 106911,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260508",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260508en",
+   "sha256": "14364f76d8bfb9a90e0a67747f6b9c5ff92628e7256eac56c202b28b31705892",
+   "bytes": 110813,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260511",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260511en",
+   "sha256": "7328bd85efb4e64834b0903fd8226eb3db4813f89bde2297f247d671d3eb77ad",
+   "bytes": 110782,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260512",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260512en",
+   "sha256": "8460f0b7e8efaa1b32e3aa82b29dd0cf9b36795b043f97417b26832df637fb02",
+   "bytes": 119523,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260513",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260513en",
+   "sha256": "3417ff6f3f2ab8add104dd7f29a399ee76534a181f4d347750f2105a4a151111",
+   "bytes": 121278,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260514",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260514en",
+   "sha256": "43b4b229a728d31951fb632b5dd7e8d865b43f388ee3ba8841fa0c3f024dcc13",
+   "bytes": 106393,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260515",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260515en",
+   "sha256": "d3f469a61783e230d040a308d4c674b04a1b0d14dc7e6f3041f88338b9d4693e",
+   "bytes": 104543,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260518",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260518en",
+   "sha256": "517964132de94619b82b2a9fd682a44cf1ffc2cc946faa662bce1720af4e7c52",
+   "bytes": 118779,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260519",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260519en",
+   "sha256": "bc7ac94a00e2ada97403f68f18e1c63fe9943d089f14020e38099e2cbe006e58",
+   "bytes": 116654,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260520",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260520en",
+   "sha256": "1f4725926be515e28dec862ccbaafebe752e2187161d0d9750440f847cf9bd84",
+   "bytes": 110584,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260521",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260521en",
+   "sha256": "0e0af654b2a3f0a4ea64abc01bdb58a8b68fdbf01fc7dbbfd3ca80ed3c607fb0",
+   "bytes": 107546,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260522",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260522en",
+   "sha256": "eaf7b26b17b5c4879849a33b250865e67deb97c4709efd446fb2754a9f6ffe16",
+   "bytes": 116574,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260526",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260526en",
+   "sha256": "ab75bb6700fa0539039c3e3863a73779a5eb4813e05132788a13eb14bdb343d8",
+   "bytes": 131724,
+   "events": 10,
+   "no_events_found": false
+  },
+  {
+   "day": "20260527",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260527en",
+   "sha256": "19dfd0a1c6be3fbff9d8458004ceebd6fe126e795ea17c8ef502b960b9d6cc4f",
+   "bytes": 104134,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260528",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260528en",
+   "sha256": "5988d706f81f63347550e5788f7ac411a6ef8502422e8cd4cce517c6e72b6c4d",
+   "bytes": 101458,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260529",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260529en",
+   "sha256": "f57aee39fe07984bf2810afc2c33c3ef128bcf209299370bec4b4b4c4fb2068f",
+   "bytes": 115458,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260601",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260601en",
+   "sha256": "fd8b2bfddc554ee054a1ea5af4dd7a91c8adaa75372e257c9e72bf7d149460d0",
+   "bytes": 110732,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260602",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260602en",
+   "sha256": "82c0de09a0abfa5ff3556473fdc1ba179039b5bfeb5ed371a33c15ca99fe9cea",
+   "bytes": 101464,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260603",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260603en",
+   "sha256": "8da555d329cd706880cde74958e16bb7d74b40822310f4f7df97a7b192576b40",
+   "bytes": 107555,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260604",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260604en",
+   "sha256": "e0822c32682ccd17376f3953a76b0b4d63b6102419870b0a4a403030a302b1cd",
+   "bytes": 107555,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260605",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260605en",
+   "sha256": "e456c106b578c55b57f6edf5dd76425e5c8a04e89f302b19db63e8754d3697cf",
+   "bytes": 110104,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260608",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260608en",
+   "sha256": "84c474d879cc0235d6058e5c96fda91d2b2adb367aafbe5bc914cb05eedfef97",
+   "bytes": 120671,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260609",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260609en",
+   "sha256": "2a728bfa6bc4cbdefcfe46a8c83bb1b720a613344d81bc6ca39ec9139c2dd5cc",
+   "bytes": 104804,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260610",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260610en",
+   "sha256": "8fc10332beac9e1b08f053239a5cb2081d6511dfc813224251e65138487f4160",
+   "bytes": 111220,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260611",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260611en",
+   "sha256": "ea558548d1ac006a54efc7e0b11bedb1be95b70223b79e36a152e5479c713b5f",
+   "bytes": 128221,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260612",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260612en",
+   "sha256": "c82cdc500b48f28e3a7981df317ff77bdc862de075516d44635594c86f276fdd",
+   "bytes": 123365,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260615",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260615en",
+   "sha256": "b36ddf117b16ac2e42aedd4b9d72300ebf0451e74b3b3bb4dc129cb1d9f7ebcf",
+   "bytes": 112958,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260616",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260616en",
+   "sha256": "b42dac4e32daceed020728776cfffbc911dfb29d28b9c8274bd0a1c795bee57b",
+   "bytes": 114520,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260617",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260617en",
+   "sha256": "c4a9f998f0557664b56f6245e389c541bb7f92359a734ee44889bce5ebb7a19d",
+   "bytes": 124062,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260618",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260618en",
+   "sha256": "a414b10b1cf57a331f3c890d6c54109c4960ce40777c63068bc3532d946e4dbe",
+   "bytes": 117467,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260622",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260622en",
+   "sha256": "eaa13419e805cde9949a9f24444eca521e1657a356d4ed1aa2928a3a21c436c5",
+   "bytes": 119037,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260623",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260623en",
+   "sha256": "b4749f4c702deb4b4a7368f6367633ea6e2453d2d1c0a912a85ef4c1b1f38497",
+   "bytes": 114700,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260624",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260624en",
+   "sha256": "7311797883168fd7ca2b28f8f7326ed32ff78f670abf68902858299b2ece4d50",
+   "bytes": 104407,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260625",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260625en",
+   "sha256": "d9f3cecdca372ecb95d4580f43760fa62b3ace2bcd5a0c2ab772e8eb02a830c2",
+   "bytes": 110566,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260626",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260626en",
+   "sha256": "96db82f6f92c8806b80829baa24b9c592cf14d25fb85d991b31f8f094bfd8d24",
+   "bytes": 107281,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260629",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260629en",
+   "sha256": "bdc260a2e74497b5910faad129ffe36ae08947bf0cf5a3896823a425106c3c0f",
+   "bytes": 120269,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260630",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260630en",
+   "sha256": "65ae19f94fd086ac93e56020b1c67000f3c4d3831b125417fe4120b9a824e6b6",
+   "bytes": 108815,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260701",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260701en",
+   "sha256": "2e148f9750203d49b443f8f362e35ca9eb63fb9323f907f82029168c8e94bbe4",
+   "bytes": 108815,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260702",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260702en",
+   "sha256": "5e66e45c5059b2a8f685ac89e5ede59c64b1fed1a1ab5ffb18ba5b36907f5e2c",
+   "bytes": 107613,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260706",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260706en",
+   "sha256": "930d8de23a39ffbe8baa557fd47e7c7422c0f913ddbe3dc3278725c1968f4dcf",
+   "bytes": 122574,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260707",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260707en",
+   "sha256": "f0ae99bf6f132158ffc70c529a80c5cbdbbdbed9bf279f94eb46c89ad9815aa6",
+   "bytes": 108824,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260708",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260708en",
+   "sha256": "90a17534ded10bc206bbbcaf5b7c5a0ccdd505e13a82466297938d2431e768e8",
+   "bytes": 129072,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260709",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260709en",
+   "sha256": "9b3a61e8e42fff83dd686fadb07d994c726c9112100c3180346b6aafe26250f3",
+   "bytes": 122808,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260710",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260710en",
+   "sha256": "f23862d9f3671ffbc0548086e43b00db8aaf530cf0d7f68314a1ac5bc7255410",
+   "bytes": 112134,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260713",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260713en",
+   "sha256": "2cec2c5a64275e3d673f5ada6d81902967de986972c9fcfe1dd4c03c13f7b3e9",
+   "bytes": 104433,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260714",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260714en",
+   "sha256": "199230b6fba5081cb041fed72d14719c3426a4c021fb22d1cbbfa7772916dcd5",
+   "bytes": 107583,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260715",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260715en",
+   "sha256": "d546f510ea45565499e454bec5129483759e4c8e250a5b0a0c023fb418f72df3",
+   "bytes": 104648,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260716",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260716en",
+   "sha256": "f2eb9c2d740163512f0beab3be3fb42327dd99b6ec518c11f21af199d364c6f3",
+   "bytes": 101464,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260717",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260717en",
+   "sha256": "efa1ccad419f607ac03ae0e0493eb5edabad7dbb4f427b3c8d5872a66539748b",
+   "bytes": 113791,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260720",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260720en",
+   "sha256": "404432336ee669f5b5664a70cad572ba81bdbb31954b51c8e4d84d0e164f07cf",
+   "bytes": 107630,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260721",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260721en",
+   "sha256": "6b1b102434f0d68b9d3fae5c26b57ddce0a4b02cfc6a8731513331b9c8e5eab9",
+   "bytes": 110738,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260722",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260722en",
+   "sha256": "1d80651ce313011bb796de12255f5aa9fbe1c2b211285465b62dfb8b75e512a6",
+   "bytes": 119643,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260723",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260723en",
+   "sha256": "f775c34d25a94c6709d48af3a098c9a5f4b2aeb7f6b08f023e8b6e310d0ff462",
+   "bytes": 114106,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260724",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260724en",
+   "sha256": "38bd2911db05a9a1675fbf9be7732979b8598685bda06373d696843509d39b4f",
+   "bytes": 114026,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260727",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260727en",
+   "sha256": "1b52a2bc34c8d28c92eb9c2fe6451d274af9ffc7dd6a94407a2334dca57af0c1",
+   "bytes": 114732,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260728",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260728en",
+   "sha256": "5c5a5e78430332df286af8d2ae408d94ad4a68e38730a40159d27674012f6c02",
+   "bytes": 116466,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260729",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260729en",
+   "sha256": "bb12bcdfa7cc65d3781a4efec1059ab9fcddf5ed95468636b9fc719f4cd75e05",
+   "bytes": 118725,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260730",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260730en",
+   "sha256": "b59d349f00af73a7c1026776b3adc4dce54fb472c31d99741f9de5c78c7f6ef7",
+   "bytes": 123465,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260731",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260731en",
+   "sha256": "4ce9b7e27217fbc1784b78f044a81db97ddcb9f6e147cb47a3d7164d2cd43aa3",
+   "bytes": 127347,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20260803",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260803en",
+   "sha256": "f9f01823cda880970d047fe9a88d3e87ebf5fdec01c1a12781c43f4457074a5b",
+   "bytes": 125144,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260804",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260804en",
+   "sha256": "8f3938ee793284ed68eba511cd2ed6d8a7b1bfa1e8b401570a36f88fcc4d6d80",
+   "bytes": 113980,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260805",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260805en",
+   "sha256": "014043bd74db43fd093a424dccfed8fa952a031301f1a87fcba094ac160dc2b4",
+   "bytes": 115924,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260806",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260806en",
+   "sha256": "b2c7e7e4c37b9e89a5609e5f12d01e958b3b3174b58653a3e971d208afd69cb4",
+   "bytes": 115624,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260807",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260807en",
+   "sha256": "6687ceadee215be9c287230ebc6bc9c56e8a3ba30a68cad6cb6336200afa5b68",
+   "bytes": 113409,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260810",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260810en",
+   "sha256": "0f5cab2af689eb3729dd0a56df0285956010bae6dbb88f31b4c8e82b2850ddc5",
+   "bytes": 109906,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260811",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260811en",
+   "sha256": "542d5a7b59a9b64dc4a6ec9cc1556fd24f7476caf5969ecdb832a4f635df6d8f",
+   "bytes": 106760,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260812",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260812en",
+   "sha256": "d562ddfd0691cec3a64b649682885e6be991b9d90ff91f7d176380c99540627e",
+   "bytes": 109189,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260813",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260813en",
+   "sha256": "9cdf28b28ddae34177e993193cec87da60c15cf8ebec554521fbfeede549baec",
+   "bytes": 108935,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260814",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260814en",
+   "sha256": "08d8959cf5885233e65a669c18e10658f2f78ee63794e3a1bd67c8951becfdde",
+   "bytes": 133755,
+   "events": 9,
+   "no_events_found": false
+  },
+  {
+   "day": "20260817",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260817en",
+   "sha256": "cbe9a6909a0ad2101e9570b7e35baeaae48d5f5f3836e4187075bcdc5ed6f9e0",
+   "bytes": 133018,
+   "events": 9,
+   "no_events_found": false
+  },
+  {
+   "day": "20260818",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260818en",
+   "sha256": "eb888fe40fd99825deed6745b7c23f31a130a00f5a87740ba9b68ee1ac76bdcb",
+   "bytes": 112392,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260819",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260819en",
+   "sha256": "a2a53db516af574ce22b3bf498cd94553f36c6f565caaeea75ad9e25a1e191a3",
+   "bytes": 115272,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260820",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260820en",
+   "sha256": "62229bedace0d79f1a11429e927b6e650c769560dfd31f21b0161db7b9e8f653",
+   "bytes": 115415,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260821",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260821en",
+   "sha256": "fa76e7b5ab3de18e46c37134f7670ca204c7bb314dd3d72287495c2276f805dd",
+   "bytes": 107671,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260824",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260824en",
+   "sha256": "253a99a4ecb1f0120d79cfe0fc09978f4faf8252ad9cf19372c1340ec458aae1",
+   "bytes": 110955,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260825",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260825en",
+   "sha256": "f818e20eef37e06e5f6f61b7e4749ab773416f0804971322dc45268a5751aed5",
+   "bytes": 104423,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260826",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260826en",
+   "sha256": "079b6c35c3567c73961cf9d490df31e50c5fde67b621e767671019232288520d",
+   "bytes": 107079,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260827",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260827en",
+   "sha256": "70405389dfd71df37526263f0476e71bc36530ac26abddafef20245e9af956e7",
+   "bytes": 106712,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260828",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260828en",
+   "sha256": "77a66a97d6aa062982bb163cbde07f3e79365bbe433905eebd13330c01af3b1b",
+   "bytes": 104055,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260831",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260831en",
+   "sha256": "ecfa10564519e65d946a13abab9243621dc82044266772c1ecd9a119ca86d663",
+   "bytes": 120190,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260901",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260901en",
+   "sha256": "eb5c87cf5d2a30d5fa201943953e25f3ca6ec5f932fe87003a058b3e6b33befd",
+   "bytes": 116687,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260902",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260902en",
+   "sha256": "0e2321ca31b3ab7fac7b4923c913fc9729d74080d1ae1f92bbedb5c8894f30b7",
+   "bytes": 110065,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260903",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260903en",
+   "sha256": "b3ac417c08962d5dda6c0d394d04e025f8426689f8cef52a8f9b4c936f83c23c",
+   "bytes": 111168,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260904",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260904en",
+   "sha256": "4901fc80adcc86bf267101f7f82b1b026ebd9b3ecd9eef963d30f146f7616bb6",
+   "bytes": 127620,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260905",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260905en",
+   "sha256": "fe473bd9ee56835123bef421d047c7c3a4510b9e648e7a01298efb1618011b45",
+   "bytes": 120766,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20260908",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260908en",
+   "sha256": "bad8af167517d7d18da481f40aba402c4f8f7caa8fb8cbc5abeb417cb4e8a9ed",
+   "bytes": 104469,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260909",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260909en",
+   "sha256": "9e8ef9d55f97da9ae58c5c75e066e51b9913201853acb17ee25be3c64c950b6a",
+   "bytes": 107972,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260910",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260910en",
+   "sha256": "4d478a96d1f725f1f643bd9d7b91fd35f98d0a571f10f0ccd3db27f00668c2f4",
+   "bytes": 122731,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260911",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260911en",
+   "sha256": "d82bd1fa01ed28bbfc0799ed8258d1ef9006596fc5169376f86d45efa6da4d45",
+   "bytes": 101484,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260914",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260914en",
+   "sha256": "6af3123b1f4e250dbd0b5032b0d6733457ffd91e15062aba55562fc5de51e82c",
+   "bytes": 101484,
+   "events": 0,
+   "no_events_found": true
+  },
+  {
+   "day": "20260915",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260915en",
+   "sha256": "744a6f17cc5e85ea6f25abb9c8b88167a779d06083aa4c8851cc4718b8055a6c",
+   "bytes": 107661,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20260916",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260916en",
+   "sha256": "86def3bbdbb23d4d3bf2b111d10241e097f2738ad6b9e2f522a15276f6ce2a35",
+   "bytes": 113808,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260917",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260917en",
+   "sha256": "a946c5afb02873dbf8e15829185a0eac0b4d11e7c00c884ec7118d8d567f6f13",
+   "bytes": 127309,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260918",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260918en",
+   "sha256": "27107034c8ce1c402598cb4a49e4ec136a25a124c2a643bfe2053e1f7d5be923",
+   "bytes": 126804,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260921",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260921en",
+   "sha256": "3aeffc1d74ef7ec8946bdc6d7f0ea45e3bef60e40025204b77fc3e7a81a0b2f2",
+   "bytes": 129580,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20260922",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260922en",
+   "sha256": "f6e8df91b2c17a85fec6e794acadc29b2655688d144056afca1869426deb1ecd",
+   "bytes": 104362,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20260923",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260923en",
+   "sha256": "8a1b362fd25dc18a8c85a0f525726fe5fc18259c5494393d4b1786e1838aea4c",
+   "bytes": 117444,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260924",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260924en",
+   "sha256": "ab4eddbcf4b766818266a569dbed0936cf0a968b123979b0f8e5e8bc1c51013e",
+   "bytes": 112779,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260925",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260925en",
+   "sha256": "935bdc4d5204264cf0e2449d462f899814f904bc645f420c2aa70a1a030fcc01",
+   "bytes": 113862,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20260928",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260928en",
+   "sha256": "20ee7d74304f454481e282621bfda8daa327b25ed7151271ff3aeab38021aa7a",
+   "bytes": 115936,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20260929",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260929en",
+   "sha256": "a24bf74ae8ca82167a6ea12ceeea93d48b7e7b60356a85945359f253722d936f",
+   "bytes": 110888,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20260930",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20260930en",
+   "sha256": "0e0a3b8e2c7f73abccf917508e702bad61570ecb5e248f9259c5d2cf247aaadd",
+   "bytes": 110598,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261001",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261001en",
+   "sha256": "ec7cf39aada1248286487345ab25d24f3114cc47ff2e1d8c657b79839469c2e0",
+   "bytes": 121757,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261002",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261002en",
+   "sha256": "f147cacdc4970fefeb198851320bec7cb00f99e7730b35c6e1fe7d84ba089097",
+   "bytes": 114557,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261005",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261005en",
+   "sha256": "2df1eaafe4774edb6a86b9958c94d939bcac7bc5b9c5086046cfb5c388ae361d",
+   "bytes": 113625,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261006",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261006en",
+   "sha256": "967c4d863f3513cbdfd7bfbcb45aebc37a88cd74c797d98194e2dce6d8522827",
+   "bytes": 106624,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261007",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261007en",
+   "sha256": "1692e6016688b27e04da415488cdf8c4a6a82c8c2e8111e50b57c890b102d738",
+   "bytes": 111231,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261008",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261008en",
+   "sha256": "8002bf758e29697e22f30790981cdd0f33888e84bdbf1e494289bc9e017ed65c",
+   "bytes": 123916,
+   "events": 8,
+   "no_events_found": false
+  },
+  {
+   "day": "20261009",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261009en",
+   "sha256": "a587956b8bf7574227ae5ea6fd5ad20e3e6ef69e01cc05c65a17006454ed841c",
+   "bytes": 117280,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20261010",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261010en",
+   "sha256": "e257df898018ac38a657b42ccc57ee948a814f1ea245b335ac21883e7021df0d",
+   "bytes": 104595,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20261013",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261013en",
+   "sha256": "ccaf8223f8f9db9a291f18d271129ae55a72b1a760cac64aa56658e435f5e46f",
+   "bytes": 116743,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261014",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261014en",
+   "sha256": "ef03ebb2ac865438d5307910cadb875540d4c9c56e9ad28e75dd99ba513c572c",
+   "bytes": 116739,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261015",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261015en",
+   "sha256": "335e6e481e69c6aee5633f598200ee3bb2ec221a17ff7dfe320da05e851ac933",
+   "bytes": 114163,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261016",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261016en",
+   "sha256": "492a6d034bc5f858c62f05310e2ea7ed7cf7a0241ffbfd753d2e41192f5b9f69",
+   "bytes": 120611,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20261019",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261019en",
+   "sha256": "920945e2510b9dc9e27017e661bc00946c6de0cf967fcd2e4e40885bc9402507",
+   "bytes": 120192,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261020",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261020en",
+   "sha256": "0d1aa67b94ced3a1875315fef346de62ca5daf566b3713ece57c153006984b6a",
+   "bytes": 119410,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261021",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261021en",
+   "sha256": "05b969f80398408b61848104d19508844dace5fa2b4a1332e35716c733ee3954",
+   "bytes": 127499,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20261022",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261022en",
+   "sha256": "bda23d7144b9164fbb22c492bdad4b027e476534ae5485b8995b9b3ef133cd65",
+   "bytes": 109887,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261023",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261023en",
+   "sha256": "e3a746938ad6a89d5452c78a55be2e31a0c4d8cf53c6c3493423fdfdf9473a92",
+   "bytes": 108466,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261026",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261026en",
+   "sha256": "9cfd8bfd81d57d97008246115439760a36376c7d19c6d7887503a47cf14b596f",
+   "bytes": 108465,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261027",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261027en",
+   "sha256": "db18d369cdbbbb534d16c6c592b024545b1277f2869b1ebdc688ede0c2614922",
+   "bytes": 107938,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261028",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261028en",
+   "sha256": "bd74902132bb76c3e2cc0ac6ab18ef238bd3b07579d3c5f192a3bb42a504d568",
+   "bytes": 107938,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261029",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261029en",
+   "sha256": "5b8bebe5fcd0562ea6334641862bac6698545973b2ddc99acc18cbdcf33ffc95",
+   "bytes": 108513,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261030",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261030en",
+   "sha256": "8858e7381f010e237e1b06242803ab9eadbf3e6323451e3837d9c5c513b0c5b5",
+   "bytes": 115376,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261102",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261102en",
+   "sha256": "6b0479d91f2e1e70d2e5e37c58749ac2030e2f05a4447e1c814b4591ad0bf7cf",
+   "bytes": 110324,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261103",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261103en",
+   "sha256": "b3a5c876395e3fa2958d39f3bfffeb21bbacfd10e048af237810c890d53d71ba",
+   "bytes": 111579,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261104",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261104en",
+   "sha256": "f7b3e148864db648ee5905c4dbf016c3a7e51ebfed532833af891f97b11717c0",
+   "bytes": 118840,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261105",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261105en",
+   "sha256": "2739ac16231a04fdfaaee8a906b154e37e574987ee0660b6a2ffbb3658afdccb",
+   "bytes": 114965,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261106",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261106en",
+   "sha256": "5c819fb2a4f4402fd959bac4508e12be5b6a5a0d154451ad970321afe7a58608",
+   "bytes": 113102,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261107",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261107en",
+   "sha256": "3e84adbdf71b921ada7c3cd935299b5ca07688bb48c147fc60a62fec44c6cb54",
+   "bytes": 110046,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261109",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261109en",
+   "sha256": "c185edcf21a4a3a3685138c612420524bd5484ca50eefb442809a1b1e7baa87d",
+   "bytes": 109889,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261110",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261110en",
+   "sha256": "551d2daf2ccb85a0b144a8c725074aa7a0a818dd96e6559c153c5b2eb15e8da4",
+   "bytes": 111381,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261112",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261112en",
+   "sha256": "ded9de1c478081dfff5a04b5c811733433a79239577652f1d595f03c0049a671",
+   "bytes": 119612,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20261113",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261113en",
+   "sha256": "2b07d7cc1fa094a927c2c8715e570970c464ddbb35bf9ca3dab340519c1618c7",
+   "bytes": 113756,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261116",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261116en",
+   "sha256": "f16e8949ea52d62b87bf00196352a3ad3d9aea205580a76049bcae269aa6df73",
+   "bytes": 123154,
+   "events": 6,
+   "no_events_found": false
+  },
+  {
+   "day": "20261117",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261117en",
+   "sha256": "4795ed789b8ba41730297cb04d3346b3fe7144abfe8fd4e895705e61b793e48b",
+   "bytes": 105794,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20261118",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261118en",
+   "sha256": "f18f0955b4f1e05ea33a83c4bde2cc040ff74d73fc6fb4a0022fc9b0d56e947c",
+   "bytes": 108898,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261119",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261119en",
+   "sha256": "dd5c65f04c4401bc681d3ac59e6e22e77979110457d9f22c41e53f631e058d36",
+   "bytes": 116126,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261120",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261120en",
+   "sha256": "63539fc5bd0caf475804e4da26aa5d767ec39d88a89b4c1b756c97d6207deeb9",
+   "bytes": 115994,
+   "events": 5,
+   "no_events_found": false
+  },
+  {
+   "day": "20261123",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261123en",
+   "sha256": "274753a496968b5d11609cbbd7a76a5ecec99ff9d0e576c67f0695b9decf55f1",
+   "bytes": 120846,
+   "events": 7,
+   "no_events_found": false
+  },
+  {
+   "day": "20261124",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261124en",
+   "sha256": "f571b0fbe862b626563c4329706a0dfcccb5eca49aefe1b6d37c99c220b91df6",
+   "bytes": 115632,
+   "events": 4,
+   "no_events_found": false
+  },
+  {
+   "day": "20261125",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261125en",
+   "sha256": "b87837495a34522f50cefc2b8f89cae32c11479311729559d981052563f7e6d5",
+   "bytes": 110889,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261130",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261130en",
+   "sha256": "2684b858199ee21452bdbc3d339b0d80747575bff60e73319c2a61e78ea8cf9c",
+   "bytes": 110779,
+   "events": 3,
+   "no_events_found": false
+  },
+  {
+   "day": "20261201",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261201en",
+   "sha256": "bfa5f51443f0fab0d2bf9c5781e10257e18c1a699f9d06bbc1c6967fd9952d23",
+   "bytes": 103927,
+   "events": 1,
+   "no_events_found": false
+  },
+  {
+   "day": "20261202",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261202en",
+   "sha256": "e56fbf86132b7744f1de8dd3456843880ef79e2f32f1b9162d7e992779430964",
+   "bytes": 108095,
+   "events": 2,
+   "no_events_found": false
+  },
+  {
+   "day": "20261203",
+   "url": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2026/20261203en",
+   "sha256": "8806854d02a1f571b5afde2b5524fafc1a69b9faafc55e0a7a6879568c4a9a33",
+   "bytes": 105682,
+   "events": 1,
+   "no_events_found": false
+  }
+ ],
+ "missing": []
+}

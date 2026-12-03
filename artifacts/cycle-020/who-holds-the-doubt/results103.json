@@ -1,0 +1,7576 @@
+{
+ "what": "Results of reading 103 (session 302): what the log rewrote. Every event block of the NRC's 2026 daily reports compared posting by posting (reading103.py), the conductor's codes (codes103.json), the 22 Part 21 events of reading 102 at every posting.",
+ "pages": {
+  "listed": 232,
+  "no_events_found": 6,
+  "missing": [],
+  "fetched": "2026-12-03",
+  "first": "20260102",
+  "last": "20261203"
+ },
+ "reactor_list": {
+  "url": "https://www.nrc.gov/facilities-safety/operating-reactors/list-power-reactor-units",
+  "asked": "https://www.nrc.gov/reactors/operating/list-power-reactor-units.html",
+  "sha256": "3ceeb82ec6c587073dfa9e770bc9ea7967b04f2e69da6ee33b070446cc560fcd",
+  "sites": 55,
+  "fetched": "2026-12-03"
+ },
+ "events": 445,
+ "multi": 363,
+ "pairs": {
+  "unchanged": 337,
+  "appended": 44,
+  "moved": 0,
+  "changed": 22
+ },
+ "pairs_total": 403,
+ "pairs_head_changed": 18,
+ "changed_in_place": 19,
+ "changed_share": 0.0523,
+ "by_kind": {
+  "Part 21": {
+   "n": 17,
+   "changed": 4
+  },
+  "Agreement State": {
+   "n": 233,
+   "changed": 11
+  },
+  "Non-Agreement State": {
+   "n": 26,
+   "changed": 1
+  },
+  "Power Reactor": {
+   "n": 67,
+   "changed": 3
+  },
+  "Fuel Cycle Facility": {
+   "n": 6,
+   "changed": 0
+  },
+  "Non-Power Reactor": {
+   "n": 3,
+   "changed": 0
+  },
+  "Hospital": {
+   "n": 9,
+   "changed": 0
+  },
+  "Independent Spent Fuel Storage Installation": {
+   "n": 2,
+   "changed": 0
+  }
+ },
+ "sampled": false,
+ "coded": 19,
+ "coded_part21": 4,
+ "what_conductor": {
+  "a": 10,
+  "b": 2,
+  "c": 1,
+  "d": 8
+ },
+ "what_script_all": {
+  "a": 8,
+  "b": 4,
+  "c": 1,
+  "d": 11
+ },
+ "agreement_what": {
+  "a": {
+   "agree": 17,
+   "n": 19,
+   "kappa": 0.79,
+   "conductor": 10,
+   "script": 8
+  },
+  "b": {
+   "agree": 17,
+   "n": 19,
+   "kappa": 0.61,
+   "conductor": 2,
+   "script": 4
+  },
+  "c": {
+   "agree": 17,
+   "n": 19,
+   "kappa": -0.06,
+   "conductor": 1,
+   "script": 1
+  },
+  "d": {
+   "agree": 12,
+   "n": 19,
+   "kappa": 0.28,
+   "conductor": 8,
+   "script": 11
+  }
+ },
+ "substance_events": [
+  57959,
+  58119,
+  58150,
+  58182,
+  58441,
+  58445,
+  58462,
+  58486
+ ],
+ "changed_pairs": 22,
+ "marked": {
+  "conductor": [
+   [
+    "58330",
+    "20261021"
+   ]
+  ],
+  "script": [
+   [
+    "58330",
+    "20261021"
+   ]
+  ],
+  "note": "Added after the codebook, and so not a test: for every pair whose later posting took words out or replaced them, does anything put in at that posting say that earlier words were changed? The conductor read each pair's inserted words; the script looks for 'should be', 'correct', 'revis', 'amend', 'error', 'typo' or 'instead of' outside the phrase 'corrective action'."
+ },
+ "texts_101_unchanged": {
+  "same": 22,
+  "n": 22
+ },
+ "plants": {
+  "57959": {
+   "postings": [
+    "20260428",
+    "20260429",
+    "20260430"
+   ],
+   "conductor": {
+    "20260428": "unknown",
+    "20260429": "unknown",
+    "20260430": "unknown"
+   },
+   "mech": {
+    "20260428": "none",
+    "20260429": "none",
+    "20260430": "none"
+   },
+   "first_named_posted": null,
+   "reading102": null,
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58118": {
+   "postings": [
+    "20260508",
+    "20260608",
+    "20260814",
+    "20260910"
+   ],
+   "conductor": {
+    "20260508": "named",
+    "20260608": "named",
+    "20260814": "named",
+    "20260910": "named"
+   },
+   "mech": {
+    "20260508": "named",
+    "20260608": "named",
+    "20260814": "named",
+    "20260910": "named"
+   },
+   "first_named_posted": "20260508",
+   "reading102": "20260508",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58123": {
+   "postings": [
+    "20260123"
+   ],
+   "conductor": {
+    "20260123": "named"
+   },
+   "mech": {
+    "20260123": "named"
+   },
+   "first_named_posted": "20260123",
+   "reading102": "20260123",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58135": {
+   "postings": [
+    "20260129",
+    "20260130",
+    "20260226"
+   ],
+   "conductor": {
+    "20260129": "named",
+    "20260130": "named",
+    "20260226": "named"
+   },
+   "mech": {
+    "20260129": "named",
+    "20260130": "named",
+    "20260226": "named"
+   },
+   "first_named_posted": "20260129",
+   "reading102": "20260129",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58139": {
+   "postings": [
+    "20260202"
+   ],
+   "conductor": {
+    "20260202": "named"
+   },
+   "mech": {
+    "20260202": "named"
+   },
+   "first_named_posted": "20260202",
+   "reading102": "20260202",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58249": {
+   "postings": [
+    "20260422",
+    "20260423",
+    "20260518"
+   ],
+   "conductor": {
+    "20260422": "named",
+    "20260423": "named",
+    "20260518": "named"
+   },
+   "mech": {
+    "20260422": "named",
+    "20260423": "named",
+    "20260518": "named"
+   },
+   "first_named_posted": "20260422",
+   "reading102": "20260422",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58290": {
+   "postings": [
+    "20260526",
+    "20260623"
+   ],
+   "conductor": {
+    "20260526": "none",
+    "20260623": "none"
+   },
+   "mech": {
+    "20260526": "none",
+    "20260623": "none"
+   },
+   "first_named_posted": null,
+   "reading102": null,
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58295": {
+   "postings": [
+    "20260601"
+   ],
+   "conductor": {
+    "20260601": "named"
+   },
+   "mech": {
+    "20260601": "named"
+   },
+   "first_named_posted": "20260601",
+   "reading102": "20260601",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58321": {
+   "postings": [
+    "20260617",
+    "20260618",
+    "20260710"
+   ],
+   "conductor": {
+    "20260617": "none",
+    "20260618": "none",
+    "20260710": "named"
+   },
+   "mech": {
+    "20260617": "none",
+    "20260618": "none",
+    "20260710": "named"
+   },
+   "first_named_posted": "20260710",
+   "reading102": "20260710",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58325": {
+   "postings": [
+    "20260622",
+    "20261001"
+   ],
+   "conductor": {
+    "20260622": "named",
+    "20261001": "named"
+   },
+   "mech": {
+    "20260622": "named",
+    "20261001": "named"
+   },
+   "first_named_posted": "20260622",
+   "reading102": "20260622",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58330": {
+   "postings": [
+    "20260629",
+    "20260803",
+    "20260817",
+    "20261019",
+    "20261021"
+   ],
+   "conductor": {
+    "20260629": "unknown",
+    "20260803": "unknown",
+    "20260817": "unknown",
+    "20261019": "unknown",
+    "20261021": "named"
+   },
+   "mech": {
+    "20260629": "unknown",
+    "20260803": "unknown",
+    "20260817": "unknown",
+    "20261019": "unknown",
+    "20261021": "named"
+   },
+   "first_named_posted": "20261021",
+   "reading102": "20261021",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58376": {
+   "postings": [
+    "20260724",
+    "20260727"
+   ],
+   "conductor": {
+    "20260724": "named",
+    "20260727": "named"
+   },
+   "mech": {
+    "20260724": "named",
+    "20260727": "named"
+   },
+   "first_named_posted": "20260724",
+   "reading102": "20260724",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58409": {
+   "postings": [
+    "20260814",
+    "20260817",
+    "20261110",
+    "20261119"
+   ],
+   "conductor": {
+    "20260814": "named",
+    "20260817": "named",
+    "20261110": "named",
+    "20261119": "named"
+   },
+   "mech": {
+    "20260814": "named",
+    "20260817": "named",
+    "20261110": "named",
+    "20261119": "named"
+   },
+   "first_named_posted": "20260814",
+   "reading102": "20260814",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58415": {
+   "postings": [
+    "20260824"
+   ],
+   "conductor": {
+    "20260824": "named"
+   },
+   "mech": {
+    "20260824": "named"
+   },
+   "first_named_posted": "20260824",
+   "reading102": "20260824",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58427": {
+   "postings": [
+    "20260831"
+   ],
+   "conductor": {
+    "20260831": "none"
+   },
+   "mech": {
+    "20260831": "none"
+   },
+   "first_named_posted": null,
+   "reading102": null,
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58434": {
+   "postings": [
+    "20260903",
+    "20260904",
+    "20260917"
+   ],
+   "conductor": {
+    "20260903": "named",
+    "20260904": "named",
+    "20260917": "named"
+   },
+   "mech": {
+    "20260903": "named",
+    "20260904": "named",
+    "20260917": "named"
+   },
+   "first_named_posted": "20260903",
+   "reading102": "20260903",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58447": {
+   "postings": [
+    "20260918",
+    "20260921"
+   ],
+   "conductor": {
+    "20260918": "named",
+    "20260921": "named"
+   },
+   "mech": {
+    "20260918": "named",
+    "20260921": "named"
+   },
+   "first_named_posted": "20260918",
+   "reading102": "20260918",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58453": {
+   "postings": [
+    "20260918",
+    "20260921"
+   ],
+   "conductor": {
+    "20260918": "named",
+    "20260921": "named"
+   },
+   "mech": {
+    "20260918": "named",
+    "20260921": "named"
+   },
+   "first_named_posted": "20260918",
+   "reading102": "20260918",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58455": {
+   "postings": [
+    "20260921",
+    "20261124"
+   ],
+   "conductor": {
+    "20260921": "named",
+    "20261124": "named"
+   },
+   "mech": {
+    "20260921": "named",
+    "20261124": "named"
+   },
+   "first_named_posted": "20260921",
+   "reading102": "20260921",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58458": {
+   "postings": [
+    "20260921",
+    "20261016"
+   ],
+   "conductor": {
+    "20260921": "named",
+    "20261016": "named"
+   },
+   "mech": {
+    "20260921": "none",
+    "20261016": "none"
+   },
+   "first_named_posted": "20260921",
+   "reading102": "20260921",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58480": {
+   "postings": [
+    "20261007",
+    "20261008"
+   ],
+   "conductor": {
+    "20261007": "named",
+    "20261008": "named"
+   },
+   "mech": {
+    "20261007": "named",
+    "20261008": "named"
+   },
+   "first_named_posted": "20261007",
+   "reading102": "20261007",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  },
+  "58540": {
+   "postings": [
+    "20261119",
+    "20261120"
+   ],
+   "conductor": {
+    "20261119": "named",
+    "20261120": "named"
+   },
+   "mech": {
+    "20261119": "named",
+    "20261120": "named"
+   },
+   "first_named_posted": "20261119",
+   "reading102": "20261119",
+   "moves": false,
+   "dropped": false,
+   "days_match_101": true
+  }
+ },
+ "plants_agreement": {
+  "agree": 46,
+  "n": 51,
+  "kappa": 0.76
+ },
+ "plants_moved": [],
+ "plants_dropped": [],
+ "atelier": {
+  "source": "https://raw.githubusercontent.com/frankbueltge/ulysses/8c15ebdab33db3fc5b1a969aadd110e5bba6d064/artifacts/cycle-020/cannot-be-ruled-out/data/after.json",
+  "sha256": "59237816b10066413845db175e1ffed4c8d98f2a643f557676b0b91348aa2717",
+  "pairs": [
+   {
+    "n": 58249,
+    "from": "20260422",
+    "to": "20260423",
+    "atelier": "unchanged",
+    "field": "unchanged"
+   },
+   {
+    "n": 58249,
+    "from": "20260423",
+    "to": "20260518",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58325,
+    "from": "20260622",
+    "to": "20261001",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58330,
+    "from": "20260629",
+    "to": "20260803",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58330,
+    "from": "20260803",
+    "to": "20260817",
+    "atelier": "changed",
+    "field": "changed"
+   },
+   {
+    "n": 58330,
+    "from": "20260817",
+    "to": "20261019",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58330,
+    "from": "20261019",
+    "to": "20261021",
+    "atelier": "changed",
+    "field": "changed"
+   },
+   {
+    "n": 58455,
+    "from": "20260921",
+    "to": "20261124",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58118,
+    "from": "20260508",
+    "to": "20260608",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58118,
+    "from": "20260608",
+    "to": "20260814",
+    "atelier": "appended",
+    "field": "appended"
+   },
+   {
+    "n": 58118,
+    "from": "20260814",
+    "to": "20260910",
+    "atelier": "appended",
+    "field": "appended"
+   }
+  ],
+  "agree": 11,
+  "n": 11
+ },
+ "rows": [
+  {
+   "n": 57959,
+   "kind": "Part 21",
+   "postings": [
+    "20260428",
+    "20260429",
+    "20260430"
+   ],
+   "pairs": [
+    {
+     "from": "20260428",
+     "to": "20260429",
+     "kind": "changed",
+     "head": 0
+    },
+    {
+     "from": "20260429",
+     "to": "20260430",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "c"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58103,
+   "kind": "Agreement State",
+   "postings": [
+    "20260106",
+    "20260107"
+   ],
+   "pairs": [
+    {
+     "from": "20260106",
+     "to": "20260107",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58105,
+   "kind": "Agreement State",
+   "postings": [
+    "20260107",
+    "20260108"
+   ],
+   "pairs": [
+    {
+     "from": "20260107",
+     "to": "20260108",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58106,
+   "kind": "Agreement State",
+   "postings": [
+    "20260109",
+    "20260112"
+   ],
+   "pairs": [
+    {
+     "from": "20260109",
+     "to": "20260112",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58107,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260113",
+    "20260114"
+   ],
+   "pairs": [
+    {
+     "from": "20260113",
+     "to": "20260114",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58108,
+   "kind": "Agreement State",
+   "postings": [
+    "20260113",
+    "20260114"
+   ],
+   "pairs": [
+    {
+     "from": "20260113",
+     "to": "20260114",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58109,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260107",
+    "20260108"
+   ],
+   "pairs": [
+    {
+     "from": "20260107",
+     "to": "20260108",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58112,
+   "kind": "Agreement State",
+   "postings": [
+    "20260116",
+    "20260120"
+   ],
+   "pairs": [
+    {
+     "from": "20260116",
+     "to": "20260120",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58114,
+   "kind": "Agreement State",
+   "postings": [
+    "20260121",
+    "20260123"
+   ],
+   "pairs": [
+    {
+     "from": "20260121",
+     "to": "20260123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58115,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260115",
+    "20260116"
+   ],
+   "pairs": [
+    {
+     "from": "20260115",
+     "to": "20260116",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58116,
+   "kind": "Agreement State",
+   "postings": [
+    "20260121",
+    "20260123"
+   ],
+   "pairs": [
+    {
+     "from": "20260121",
+     "to": "20260123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58117,
+   "kind": "Agreement State",
+   "postings": [
+    "20260123",
+    "20260126"
+   ],
+   "pairs": [
+    {
+     "from": "20260123",
+     "to": "20260126",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58118,
+   "kind": "Part 21",
+   "postings": [
+    "20260508",
+    "20260608",
+    "20260814",
+    "20260910"
+   ],
+   "pairs": [
+    {
+     "from": "20260508",
+     "to": "20260608",
+     "kind": "appended",
+     "head": 0
+    },
+    {
+     "from": "20260608",
+     "to": "20260814",
+     "kind": "appended",
+     "head": 0
+    },
+    {
+     "from": "20260814",
+     "to": "20260910",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58119,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260123",
+    "20260126"
+   ],
+   "pairs": [
+    {
+     "from": "20260123",
+     "to": "20260126",
+     "kind": "changed",
+     "head": 1
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58122,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260120",
+    "20260710"
+   ],
+   "pairs": [
+    {
+     "from": "20260120",
+     "to": "20260710",
+     "kind": "appended",
+     "head": 33
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58125,
+   "kind": "Agreement State",
+   "postings": [
+    "20260128",
+    "20260129"
+   ],
+   "pairs": [
+    {
+     "from": "20260128",
+     "to": "20260129",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58126,
+   "kind": "Agreement State",
+   "postings": [
+    "20260130",
+    "20260202"
+   ],
+   "pairs": [
+    {
+     "from": "20260130",
+     "to": "20260202",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58127,
+   "kind": "Agreement State",
+   "postings": [
+    "20260202",
+    "20260203"
+   ],
+   "pairs": [
+    {
+     "from": "20260202",
+     "to": "20260203",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58128,
+   "kind": "Agreement State",
+   "postings": [
+    "20260202",
+    "20260203"
+   ],
+   "pairs": [
+    {
+     "from": "20260202",
+     "to": "20260203",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58129,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260127",
+    "20260128"
+   ],
+   "pairs": [
+    {
+     "from": "20260127",
+     "to": "20260128",
+     "kind": "unchanged",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58130,
+   "kind": "Agreement State",
+   "postings": [
+    "20260203",
+    "20260204"
+   ],
+   "pairs": [
+    {
+     "from": "20260203",
+     "to": "20260204",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58131,
+   "kind": "Agreement State",
+   "postings": [
+    "20260203",
+    "20260204"
+   ],
+   "pairs": [
+    {
+     "from": "20260203",
+     "to": "20260204",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58132,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260204",
+    "20260205",
+    "20260309"
+   ],
+   "pairs": [
+    {
+     "from": "20260204",
+     "to": "20260205",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260205",
+     "to": "20260309",
+     "kind": "appended",
+     "head": 26
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58133,
+   "kind": "Agreement State",
+   "postings": [
+    "20260204",
+    "20260205"
+   ],
+   "pairs": [
+    {
+     "from": "20260204",
+     "to": "20260205",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58134,
+   "kind": "Agreement State",
+   "postings": [
+    "20260204",
+    "20260205"
+   ],
+   "pairs": [
+    {
+     "from": "20260204",
+     "to": "20260205",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58135,
+   "kind": "Part 21",
+   "postings": [
+    "20260129",
+    "20260130",
+    "20260226"
+   ],
+   "pairs": [
+    {
+     "from": "20260129",
+     "to": "20260130",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260130",
+     "to": "20260226",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58136,
+   "kind": "Agreement State",
+   "postings": [
+    "20260205",
+    "20260206"
+   ],
+   "pairs": [
+    {
+     "from": "20260205",
+     "to": "20260206",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58137,
+   "kind": "Agreement State",
+   "postings": [
+    "20260206",
+    "20260209"
+   ],
+   "pairs": [
+    {
+     "from": "20260206",
+     "to": "20260209",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58138,
+   "kind": "Agreement State",
+   "postings": [
+    "20260206",
+    "20260209"
+   ],
+   "pairs": [
+    {
+     "from": "20260206",
+     "to": "20260209",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58140,
+   "kind": "Agreement State",
+   "postings": [
+    "20260206",
+    "20260209"
+   ],
+   "pairs": [
+    {
+     "from": "20260206",
+     "to": "20260209",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58142,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260202",
+    "20260203"
+   ],
+   "pairs": [
+    {
+     "from": "20260202",
+     "to": "20260203",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58143,
+   "kind": "Agreement State",
+   "postings": [
+    "20260209",
+    "20260210"
+   ],
+   "pairs": [
+    {
+     "from": "20260209",
+     "to": "20260210",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58144,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20260209",
+    "20260210"
+   ],
+   "pairs": [
+    {
+     "from": "20260209",
+     "to": "20260210",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58145,
+   "kind": "Agreement State",
+   "postings": [
+    "20260209",
+    "20260210"
+   ],
+   "pairs": [
+    {
+     "from": "20260209",
+     "to": "20260210",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58146,
+   "kind": "Agreement State",
+   "postings": [
+    "20260209",
+    "20260210"
+   ],
+   "pairs": [
+    {
+     "from": "20260209",
+     "to": "20260210",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58147,
+   "kind": "Agreement State",
+   "postings": [
+    "20260209",
+    "20260210"
+   ],
+   "pairs": [
+    {
+     "from": "20260209",
+     "to": "20260210",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58148,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260205",
+    "20260206",
+    "20260213"
+   ],
+   "pairs": [
+    {
+     "from": "20260205",
+     "to": "20260206",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260206",
+     "to": "20260213",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58149,
+   "kind": "Agreement State",
+   "postings": [
+    "20260211",
+    "20260212"
+   ],
+   "pairs": [
+    {
+     "from": "20260211",
+     "to": "20260212",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58150,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260205",
+    "20260206"
+   ],
+   "pairs": [
+    {
+     "from": "20260205",
+     "to": "20260206",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "b"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58151,
+   "kind": "Agreement State",
+   "postings": [
+    "20260211",
+    "20260212"
+   ],
+   "pairs": [
+    {
+     "from": "20260211",
+     "to": "20260212",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58152,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260205",
+    "20260206"
+   ],
+   "pairs": [
+    {
+     "from": "20260205",
+     "to": "20260206",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58153,
+   "kind": "Agreement State",
+   "postings": [
+    "20260212",
+    "20260213"
+   ],
+   "pairs": [
+    {
+     "from": "20260212",
+     "to": "20260213",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58154,
+   "kind": "Agreement State",
+   "postings": [
+    "20260212",
+    "20260213"
+   ],
+   "pairs": [
+    {
+     "from": "20260212",
+     "to": "20260213",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58155,
+   "kind": "Non-Power Reactor",
+   "postings": [
+    "20260212",
+    "20260213"
+   ],
+   "pairs": [
+    {
+     "from": "20260212",
+     "to": "20260213",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58156,
+   "kind": "Agreement State",
+   "postings": [
+    "20260213",
+    "20260217"
+   ],
+   "pairs": [
+    {
+     "from": "20260213",
+     "to": "20260217",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58160,
+   "kind": "Non-Power Reactor",
+   "postings": [
+    "20260211",
+    "20260212",
+    "20260223"
+   ],
+   "pairs": [
+    {
+     "from": "20260211",
+     "to": "20260212",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260212",
+     "to": "20260223",
+     "kind": "appended",
+     "head": 25
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58161,
+   "kind": "Agreement State",
+   "postings": [
+    "20260218",
+    "20260219"
+   ],
+   "pairs": [
+    {
+     "from": "20260218",
+     "to": "20260219",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58162,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260218",
+    "20260219"
+   ],
+   "pairs": [
+    {
+     "from": "20260218",
+     "to": "20260219",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58163,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260213",
+    "20260217"
+   ],
+   "pairs": [
+    {
+     "from": "20260213",
+     "to": "20260217",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58164,
+   "kind": "Agreement State",
+   "postings": [
+    "20260219",
+    "20260220"
+   ],
+   "pairs": [
+    {
+     "from": "20260219",
+     "to": "20260220",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58167,
+   "kind": "Agreement State",
+   "postings": [
+    "20260224",
+    "20260225"
+   ],
+   "pairs": [
+    {
+     "from": "20260224",
+     "to": "20260225",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58168,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260224",
+    "20260225"
+   ],
+   "pairs": [
+    {
+     "from": "20260224",
+     "to": "20260225",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58169,
+   "kind": "Agreement State",
+   "postings": [
+    "20260302",
+    "20260303"
+   ],
+   "pairs": [
+    {
+     "from": "20260302",
+     "to": "20260303",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58170,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260224",
+    "20260225"
+   ],
+   "pairs": [
+    {
+     "from": "20260224",
+     "to": "20260225",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58171,
+   "kind": "Agreement State",
+   "postings": [
+    "20260302",
+    "20260303",
+    "20260529"
+   ],
+   "pairs": [
+    {
+     "from": "20260302",
+     "to": "20260303",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260303",
+     "to": "20260529",
+     "kind": "appended",
+     "head": 24
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58172,
+   "kind": "Agreement State",
+   "postings": [
+    "20260302",
+    "20260303"
+   ],
+   "pairs": [
+    {
+     "from": "20260302",
+     "to": "20260303",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58173,
+   "kind": "Agreement State",
+   "postings": [
+    "20260302",
+    "20260303",
+    "20260306"
+   ],
+   "pairs": [
+    {
+     "from": "20260302",
+     "to": "20260303",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260303",
+     "to": "20260306",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58174,
+   "kind": "Agreement State",
+   "postings": [
+    "20260304",
+    "20260305"
+   ],
+   "pairs": [
+    {
+     "from": "20260304",
+     "to": "20260305",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58175,
+   "kind": "Agreement State",
+   "postings": [
+    "20260304",
+    "20260305",
+    "20260923"
+   ],
+   "pairs": [
+    {
+     "from": "20260304",
+     "to": "20260305",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260305",
+     "to": "20260923",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58176,
+   "kind": "Agreement State",
+   "postings": [
+    "20260305",
+    "20260306"
+   ],
+   "pairs": [
+    {
+     "from": "20260305",
+     "to": "20260306",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58177,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260227",
+    "20260302"
+   ],
+   "pairs": [
+    {
+     "from": "20260227",
+     "to": "20260302",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58178,
+   "kind": "Hospital",
+   "postings": [
+    "20260305",
+    "20260306"
+   ],
+   "pairs": [
+    {
+     "from": "20260305",
+     "to": "20260306",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58181,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260303",
+    "20260304"
+   ],
+   "pairs": [
+    {
+     "from": "20260303",
+     "to": "20260304",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58182,
+   "kind": "Agreement State",
+   "postings": [
+    "20260309",
+    "20260310"
+   ],
+   "pairs": [
+    {
+     "from": "20260309",
+     "to": "20260310",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58183,
+   "kind": "Agreement State",
+   "postings": [
+    "20260310",
+    "20260311"
+   ],
+   "pairs": [
+    {
+     "from": "20260310",
+     "to": "20260311",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58184,
+   "kind": "Hospital",
+   "postings": [
+    "20260311",
+    "20260312"
+   ],
+   "pairs": [
+    {
+     "from": "20260311",
+     "to": "20260312",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58185,
+   "kind": "Agreement State",
+   "postings": [
+    "20260312",
+    "20260313"
+   ],
+   "pairs": [
+    {
+     "from": "20260312",
+     "to": "20260313",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58186,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260310",
+    "20260311"
+   ],
+   "pairs": [
+    {
+     "from": "20260310",
+     "to": "20260311",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58187,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260310",
+    "20260311"
+   ],
+   "pairs": [
+    {
+     "from": "20260310",
+     "to": "20260311",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58188,
+   "kind": "Agreement State",
+   "postings": [
+    "20260317",
+    "20260318",
+    "20260407"
+   ],
+   "pairs": [
+    {
+     "from": "20260317",
+     "to": "20260318",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260318",
+     "to": "20260407",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58189,
+   "kind": "Agreement State",
+   "postings": [
+    "20260317",
+    "20260318"
+   ],
+   "pairs": [
+    {
+     "from": "20260317",
+     "to": "20260318",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58190,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260311",
+    "20260312"
+   ],
+   "pairs": [
+    {
+     "from": "20260311",
+     "to": "20260312",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58191,
+   "kind": "Agreement State",
+   "postings": [
+    "20260318",
+    "20260319"
+   ],
+   "pairs": [
+    {
+     "from": "20260318",
+     "to": "20260319",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58192,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20260318",
+    "20260319"
+   ],
+   "pairs": [
+    {
+     "from": "20260318",
+     "to": "20260319",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58193,
+   "kind": "Agreement State",
+   "postings": [
+    "20260319",
+    "20260320"
+   ],
+   "pairs": [
+    {
+     "from": "20260319",
+     "to": "20260320",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58194,
+   "kind": "Agreement State",
+   "postings": [
+    "20260319",
+    "20260320"
+   ],
+   "pairs": [
+    {
+     "from": "20260319",
+     "to": "20260320",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58195,
+   "kind": "Agreement State",
+   "postings": [
+    "20260319",
+    "20260320"
+   ],
+   "pairs": [
+    {
+     "from": "20260319",
+     "to": "20260320",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58196,
+   "kind": "Agreement State",
+   "postings": [
+    "20260320",
+    "20260323"
+   ],
+   "pairs": [
+    {
+     "from": "20260320",
+     "to": "20260323",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58197,
+   "kind": "Agreement State",
+   "postings": [
+    "20260320",
+    "20260323"
+   ],
+   "pairs": [
+    {
+     "from": "20260320",
+     "to": "20260323",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58198,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260320",
+    "20260323"
+   ],
+   "pairs": [
+    {
+     "from": "20260320",
+     "to": "20260323",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58201,
+   "kind": "Agreement State",
+   "postings": [
+    "20260323",
+    "20260324"
+   ],
+   "pairs": [
+    {
+     "from": "20260323",
+     "to": "20260324",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58202,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260318",
+    "20260319"
+   ],
+   "pairs": [
+    {
+     "from": "20260318",
+     "to": "20260319",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58203,
+   "kind": "Agreement State",
+   "postings": [
+    "20260324",
+    "20260325"
+   ],
+   "pairs": [
+    {
+     "from": "20260324",
+     "to": "20260325",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58204,
+   "kind": "Agreement State",
+   "postings": [
+    "20260324",
+    "20260325"
+   ],
+   "pairs": [
+    {
+     "from": "20260324",
+     "to": "20260325",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58205,
+   "kind": "Agreement State",
+   "postings": [
+    "20260324",
+    "20260325"
+   ],
+   "pairs": [
+    {
+     "from": "20260324",
+     "to": "20260325",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58206,
+   "kind": "Agreement State",
+   "postings": [
+    "20260324",
+    "20260325"
+   ],
+   "pairs": [
+    {
+     "from": "20260324",
+     "to": "20260325",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58207,
+   "kind": "Agreement State",
+   "postings": [
+    "20260324",
+    "20260325"
+   ],
+   "pairs": [
+    {
+     "from": "20260324",
+     "to": "20260325",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58210,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260320",
+    "20260323"
+   ],
+   "pairs": [
+    {
+     "from": "20260320",
+     "to": "20260323",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58211,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260320",
+    "20260323",
+    "20260402"
+   ],
+   "pairs": [
+    {
+     "from": "20260320",
+     "to": "20260323",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260323",
+     "to": "20260402",
+     "kind": "appended",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58212,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260327",
+    "20260330"
+   ],
+   "pairs": [
+    {
+     "from": "20260327",
+     "to": "20260330",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58214,
+   "kind": "Agreement State",
+   "postings": [
+    "20260330",
+    "20260331"
+   ],
+   "pairs": [
+    {
+     "from": "20260330",
+     "to": "20260331",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58215,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260325",
+    "20260326"
+   ],
+   "pairs": [
+    {
+     "from": "20260325",
+     "to": "20260326",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58216,
+   "kind": "Agreement State",
+   "postings": [
+    "20260401",
+    "20260402"
+   ],
+   "pairs": [
+    {
+     "from": "20260401",
+     "to": "20260402",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58217,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260327",
+    "20260330"
+   ],
+   "pairs": [
+    {
+     "from": "20260327",
+     "to": "20260330",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58218,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260327",
+    "20260330"
+   ],
+   "pairs": [
+    {
+     "from": "20260327",
+     "to": "20260330",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58219,
+   "kind": "Agreement State",
+   "postings": [
+    "20260403",
+    "20260406"
+   ],
+   "pairs": [
+    {
+     "from": "20260403",
+     "to": "20260406",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58220,
+   "kind": "Agreement State",
+   "postings": [
+    "20260403",
+    "20260406"
+   ],
+   "pairs": [
+    {
+     "from": "20260403",
+     "to": "20260406",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58221,
+   "kind": "Agreement State",
+   "postings": [
+    "20260406",
+    "20260407"
+   ],
+   "pairs": [
+    {
+     "from": "20260406",
+     "to": "20260407",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58222,
+   "kind": "Agreement State",
+   "postings": [
+    "20260406",
+    "20260407"
+   ],
+   "pairs": [
+    {
+     "from": "20260406",
+     "to": "20260407",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58223,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260406",
+    "20260407"
+   ],
+   "pairs": [
+    {
+     "from": "20260406",
+     "to": "20260407",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58224,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260401",
+    "20260402"
+   ],
+   "pairs": [
+    {
+     "from": "20260401",
+     "to": "20260402",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58225,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260407",
+    "20260408"
+   ],
+   "pairs": [
+    {
+     "from": "20260407",
+     "to": "20260408",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58226,
+   "kind": "Agreement State",
+   "postings": [
+    "20260408",
+    "20260409",
+    "20260413"
+   ],
+   "pairs": [
+    {
+     "from": "20260408",
+     "to": "20260409",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260409",
+     "to": "20260413",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58227,
+   "kind": "Agreement State",
+   "postings": [
+    "20260408",
+    "20260409"
+   ],
+   "pairs": [
+    {
+     "from": "20260408",
+     "to": "20260409",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58228,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260402",
+    "20260403"
+   ],
+   "pairs": [
+    {
+     "from": "20260402",
+     "to": "20260403",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58229,
+   "kind": "Agreement State",
+   "postings": [
+    "20260408",
+    "20260409",
+    "20260410"
+   ],
+   "pairs": [
+    {
+     "from": "20260408",
+     "to": "20260409",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260409",
+     "to": "20260410",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58230,
+   "kind": "Hospital",
+   "postings": [
+    "20260409",
+    "20260410",
+    "20260417"
+   ],
+   "pairs": [
+    {
+     "from": "20260409",
+     "to": "20260410",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260410",
+     "to": "20260417",
+     "kind": "appended",
+     "head": 26
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58231,
+   "kind": "Agreement State",
+   "postings": [
+    "20260410",
+    "20260413"
+   ],
+   "pairs": [
+    {
+     "from": "20260410",
+     "to": "20260413",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58232,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260410",
+    "20260413",
+    "20260430"
+   ],
+   "pairs": [
+    {
+     "from": "20260410",
+     "to": "20260413",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260413",
+     "to": "20260430",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58233,
+   "kind": "Agreement State",
+   "postings": [
+    "20260410",
+    "20260413"
+   ],
+   "pairs": [
+    {
+     "from": "20260410",
+     "to": "20260413",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58234,
+   "kind": "Agreement State",
+   "postings": [
+    "20260413",
+    "20260924"
+   ],
+   "pairs": [
+    {
+     "from": "20260413",
+     "to": "20260924",
+     "kind": "appended",
+     "head": 24
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58235,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260407",
+    "20260408"
+   ],
+   "pairs": [
+    {
+     "from": "20260407",
+     "to": "20260408",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58236,
+   "kind": "Agreement State",
+   "postings": [
+    "20260414",
+    "20260415"
+   ],
+   "pairs": [
+    {
+     "from": "20260414",
+     "to": "20260415",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58237,
+   "kind": "Agreement State",
+   "postings": [
+    "20260415",
+    "20260416"
+   ],
+   "pairs": [
+    {
+     "from": "20260415",
+     "to": "20260416",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58238,
+   "kind": "Agreement State",
+   "postings": [
+    "20260415",
+    "20260416"
+   ],
+   "pairs": [
+    {
+     "from": "20260415",
+     "to": "20260416",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58239,
+   "kind": "Agreement State",
+   "postings": [
+    "20260417",
+    "20260420"
+   ],
+   "pairs": [
+    {
+     "from": "20260417",
+     "to": "20260420",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58241,
+   "kind": "Agreement State",
+   "postings": [
+    "20260420",
+    "20260421",
+    "20260526"
+   ],
+   "pairs": [
+    {
+     "from": "20260420",
+     "to": "20260421",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260421",
+     "to": "20260526",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58242,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260416",
+    "20260417"
+   ],
+   "pairs": [
+    {
+     "from": "20260416",
+     "to": "20260417",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58245,
+   "kind": "Agreement State",
+   "postings": [
+    "20260428",
+    "20260429"
+   ],
+   "pairs": [
+    {
+     "from": "20260428",
+     "to": "20260429",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58246,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260421",
+    "20260422"
+   ],
+   "pairs": [
+    {
+     "from": "20260421",
+     "to": "20260422",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58247,
+   "kind": "Agreement State",
+   "postings": [
+    "20260428",
+    "20260429"
+   ],
+   "pairs": [
+    {
+     "from": "20260428",
+     "to": "20260429",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58248,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260422",
+    "20260423"
+   ],
+   "pairs": [
+    {
+     "from": "20260422",
+     "to": "20260423",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58249,
+   "kind": "Part 21",
+   "postings": [
+    "20260422",
+    "20260423",
+    "20260518"
+   ],
+   "pairs": [
+    {
+     "from": "20260422",
+     "to": "20260423",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260423",
+     "to": "20260518",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58250,
+   "kind": "Agreement State",
+   "postings": [
+    "20260428",
+    "20260429"
+   ],
+   "pairs": [
+    {
+     "from": "20260428",
+     "to": "20260429",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58251,
+   "kind": "Agreement State",
+   "postings": [
+    "20260428",
+    "20260429"
+   ],
+   "pairs": [
+    {
+     "from": "20260428",
+     "to": "20260429",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58252,
+   "kind": "Agreement State",
+   "postings": [
+    "20260429",
+    "20260430"
+   ],
+   "pairs": [
+    {
+     "from": "20260429",
+     "to": "20260430",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58253,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20260430",
+    "20260501"
+   ],
+   "pairs": [
+    {
+     "from": "20260430",
+     "to": "20260501",
+     "kind": "appended",
+     "head": 25
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58254,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260430",
+    "20260501"
+   ],
+   "pairs": [
+    {
+     "from": "20260430",
+     "to": "20260501",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58255,
+   "kind": "Agreement State",
+   "postings": [
+    "20260430",
+    "20260501"
+   ],
+   "pairs": [
+    {
+     "from": "20260430",
+     "to": "20260501",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58256,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260424",
+    "20260427"
+   ],
+   "pairs": [
+    {
+     "from": "20260424",
+     "to": "20260427",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58257,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260424",
+    "20260427"
+   ],
+   "pairs": [
+    {
+     "from": "20260424",
+     "to": "20260427",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58258,
+   "kind": "Agreement State",
+   "postings": [
+    "20260430",
+    "20260501"
+   ],
+   "pairs": [
+    {
+     "from": "20260430",
+     "to": "20260501",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58259,
+   "kind": "Agreement State",
+   "postings": [
+    "20260501",
+    "20260504"
+   ],
+   "pairs": [
+    {
+     "from": "20260501",
+     "to": "20260504",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58260,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260501",
+    "20260504"
+   ],
+   "pairs": [
+    {
+     "from": "20260501",
+     "to": "20260504",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58261,
+   "kind": "Agreement State",
+   "postings": [
+    "20260504",
+    "20260505"
+   ],
+   "pairs": [
+    {
+     "from": "20260504",
+     "to": "20260505",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58262,
+   "kind": "Agreement State",
+   "postings": [
+    "20260506",
+    "20260507"
+   ],
+   "pairs": [
+    {
+     "from": "20260506",
+     "to": "20260507",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58264,
+   "kind": "Agreement State",
+   "postings": [
+    "20260512",
+    "20260513",
+    "20260526"
+   ],
+   "pairs": [
+    {
+     "from": "20260512",
+     "to": "20260513",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260513",
+     "to": "20260526",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58265,
+   "kind": "Agreement State",
+   "postings": [
+    "20260512",
+    "20260513"
+   ],
+   "pairs": [
+    {
+     "from": "20260512",
+     "to": "20260513",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58266,
+   "kind": "Agreement State",
+   "postings": [
+    "20260512",
+    "20260513"
+   ],
+   "pairs": [
+    {
+     "from": "20260512",
+     "to": "20260513",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58267,
+   "kind": "Agreement State",
+   "postings": [
+    "20260512",
+    "20260513"
+   ],
+   "pairs": [
+    {
+     "from": "20260512",
+     "to": "20260513",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58268,
+   "kind": "Agreement State",
+   "postings": [
+    "20260513",
+    "20260514"
+   ],
+   "pairs": [
+    {
+     "from": "20260513",
+     "to": "20260514",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58269,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260507",
+    "20260508"
+   ],
+   "pairs": [
+    {
+     "from": "20260507",
+     "to": "20260508",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58270,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260515",
+    "20260518"
+   ],
+   "pairs": [
+    {
+     "from": "20260515",
+     "to": "20260518",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58272,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260511",
+    "20260512"
+   ],
+   "pairs": [
+    {
+     "from": "20260511",
+     "to": "20260512",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58273,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260512",
+    "20260513"
+   ],
+   "pairs": [
+    {
+     "from": "20260512",
+     "to": "20260513",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58274,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260518",
+    "20260519"
+   ],
+   "pairs": [
+    {
+     "from": "20260518",
+     "to": "20260519",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58275,
+   "kind": "Agreement State",
+   "postings": [
+    "20260518",
+    "20260519"
+   ],
+   "pairs": [
+    {
+     "from": "20260518",
+     "to": "20260519",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58276,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260519",
+    "20260520"
+   ],
+   "pairs": [
+    {
+     "from": "20260519",
+     "to": "20260520",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58277,
+   "kind": "Agreement State",
+   "postings": [
+    "20260521",
+    "20260522"
+   ],
+   "pairs": [
+    {
+     "from": "20260521",
+     "to": "20260522",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58278,
+   "kind": "Agreement State",
+   "postings": [
+    "20260521",
+    "20260522"
+   ],
+   "pairs": [
+    {
+     "from": "20260521",
+     "to": "20260522",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58279,
+   "kind": "Agreement State",
+   "postings": [
+    "20260522",
+    "20260526"
+   ],
+   "pairs": [
+    {
+     "from": "20260522",
+     "to": "20260526",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58281,
+   "kind": "Agreement State",
+   "postings": [
+    "20260522",
+    "20260526"
+   ],
+   "pairs": [
+    {
+     "from": "20260522",
+     "to": "20260526",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58282,
+   "kind": "Non-Power Reactor",
+   "postings": [
+    "20260519",
+    "20260520"
+   ],
+   "pairs": [
+    {
+     "from": "20260519",
+     "to": "20260520",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58286,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260519",
+    "20260520"
+   ],
+   "pairs": [
+    {
+     "from": "20260519",
+     "to": "20260520",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58287,
+   "kind": "Agreement State",
+   "postings": [
+    "20260526",
+    "20260527"
+   ],
+   "pairs": [
+    {
+     "from": "20260526",
+     "to": "20260527",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58288,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260522",
+    "20260526"
+   ],
+   "pairs": [
+    {
+     "from": "20260522",
+     "to": "20260526",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58289,
+   "kind": "Hospital",
+   "postings": [
+    "20260529",
+    "20260601"
+   ],
+   "pairs": [
+    {
+     "from": "20260529",
+     "to": "20260601",
+     "kind": "unchanged",
+     "head": 25
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58290,
+   "kind": "Part 21",
+   "postings": [
+    "20260526",
+    "20260623"
+   ],
+   "pairs": [
+    {
+     "from": "20260526",
+     "to": "20260623",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58292,
+   "kind": "Agreement State",
+   "postings": [
+    "20260603",
+    "20260604"
+   ],
+   "pairs": [
+    {
+     "from": "20260603",
+     "to": "20260604",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58293,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260529",
+    "20260601"
+   ],
+   "pairs": [
+    {
+     "from": "20260529",
+     "to": "20260601",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58294,
+   "kind": "Agreement State",
+   "postings": [
+    "20260605",
+    "20260608"
+   ],
+   "pairs": [
+    {
+     "from": "20260605",
+     "to": "20260608",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58296,
+   "kind": "Agreement State",
+   "postings": [
+    "20260605",
+    "20260608"
+   ],
+   "pairs": [
+    {
+     "from": "20260605",
+     "to": "20260608",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58297,
+   "kind": "Agreement State",
+   "postings": [
+    "20260608",
+    "20260609"
+   ],
+   "pairs": [
+    {
+     "from": "20260608",
+     "to": "20260609",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58298,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260603",
+    "20260604"
+   ],
+   "pairs": [
+    {
+     "from": "20260603",
+     "to": "20260604",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58299,
+   "kind": "Agreement State",
+   "postings": [
+    "20260610",
+    "20260611"
+   ],
+   "pairs": [
+    {
+     "from": "20260610",
+     "to": "20260611",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58300,
+   "kind": "Agreement State",
+   "postings": [
+    "20260610",
+    "20260611"
+   ],
+   "pairs": [
+    {
+     "from": "20260610",
+     "to": "20260611",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58301,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260605",
+    "20260608"
+   ],
+   "pairs": [
+    {
+     "from": "20260605",
+     "to": "20260608",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58302,
+   "kind": "Agreement State",
+   "postings": [
+    "20260611",
+    "20260612"
+   ],
+   "pairs": [
+    {
+     "from": "20260611",
+     "to": "20260612",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58303,
+   "kind": "Agreement State",
+   "postings": [
+    "20260615",
+    "20260616"
+   ],
+   "pairs": [
+    {
+     "from": "20260615",
+     "to": "20260616",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58304,
+   "kind": "Agreement State",
+   "postings": [
+    "20260616",
+    "20260617"
+   ],
+   "pairs": [
+    {
+     "from": "20260616",
+     "to": "20260617",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58305,
+   "kind": "Agreement State",
+   "postings": [
+    "20260616",
+    "20260617"
+   ],
+   "pairs": [
+    {
+     "from": "20260616",
+     "to": "20260617",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58306,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260610",
+    "20260611"
+   ],
+   "pairs": [
+    {
+     "from": "20260610",
+     "to": "20260611",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58307,
+   "kind": "Agreement State",
+   "postings": [
+    "20260616",
+    "20260617"
+   ],
+   "pairs": [
+    {
+     "from": "20260616",
+     "to": "20260617",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58308,
+   "kind": "Agreement State",
+   "postings": [
+    "20260617",
+    "20260618"
+   ],
+   "pairs": [
+    {
+     "from": "20260617",
+     "to": "20260618",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58309,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260611",
+    "20260612"
+   ],
+   "pairs": [
+    {
+     "from": "20260611",
+     "to": "20260612",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58310,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260611",
+    "20260612"
+   ],
+   "pairs": [
+    {
+     "from": "20260611",
+     "to": "20260612",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58311,
+   "kind": "Agreement State",
+   "postings": [
+    "20260617",
+    "20260618"
+   ],
+   "pairs": [
+    {
+     "from": "20260617",
+     "to": "20260618",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58312,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260611",
+    "20260612"
+   ],
+   "pairs": [
+    {
+     "from": "20260611",
+     "to": "20260612",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58314,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260612",
+    "20260615"
+   ],
+   "pairs": [
+    {
+     "from": "20260612",
+     "to": "20260615",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58315,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260612",
+    "20260615"
+   ],
+   "pairs": [
+    {
+     "from": "20260612",
+     "to": "20260615",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58316,
+   "kind": "Agreement State",
+   "postings": [
+    "20260612",
+    "20260615",
+    "20260625"
+   ],
+   "pairs": [
+    {
+     "from": "20260612",
+     "to": "20260615",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260615",
+     "to": "20260625",
+     "kind": "appended",
+     "head": 24
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58318,
+   "kind": "Agreement State",
+   "postings": [
+    "20260622",
+    "20260623"
+   ],
+   "pairs": [
+    {
+     "from": "20260622",
+     "to": "20260623",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58319,
+   "kind": "Agreement State",
+   "postings": [
+    "20260622",
+    "20260623"
+   ],
+   "pairs": [
+    {
+     "from": "20260622",
+     "to": "20260623",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58320,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260617",
+    "20260618"
+   ],
+   "pairs": [
+    {
+     "from": "20260617",
+     "to": "20260618",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58321,
+   "kind": "Part 21",
+   "postings": [
+    "20260617",
+    "20260618",
+    "20260710"
+   ],
+   "pairs": [
+    {
+     "from": "20260617",
+     "to": "20260618",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260618",
+     "to": "20260710",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58323,
+   "kind": "Agreement State",
+   "postings": [
+    "20260625",
+    "20260626"
+   ],
+   "pairs": [
+    {
+     "from": "20260625",
+     "to": "20260626",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58324,
+   "kind": "Agreement State",
+   "postings": [
+    "20260625",
+    "20260626"
+   ],
+   "pairs": [
+    {
+     "from": "20260625",
+     "to": "20260626",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58325,
+   "kind": "Part 21",
+   "postings": [
+    "20260622",
+    "20261001"
+   ],
+   "pairs": [
+    {
+     "from": "20260622",
+     "to": "20261001",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58326,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260623",
+    "20260624"
+   ],
+   "pairs": [
+    {
+     "from": "20260623",
+     "to": "20260624",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58327,
+   "kind": "Agreement State",
+   "postings": [
+    "20260630",
+    "20260701"
+   ],
+   "pairs": [
+    {
+     "from": "20260630",
+     "to": "20260701",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58328,
+   "kind": "Agreement State",
+   "postings": [
+    "20260630",
+    "20260701"
+   ],
+   "pairs": [
+    {
+     "from": "20260630",
+     "to": "20260701",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58329,
+   "kind": "Agreement State",
+   "postings": [
+    "20260702",
+    "20260706"
+   ],
+   "pairs": [
+    {
+     "from": "20260702",
+     "to": "20260706",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58330,
+   "kind": "Part 21",
+   "postings": [
+    "20260629",
+    "20260803",
+    "20260817",
+    "20261019",
+    "20261021"
+   ],
+   "pairs": [
+    {
+     "from": "20260629",
+     "to": "20260803",
+     "kind": "appended",
+     "head": 0
+    },
+    {
+     "from": "20260803",
+     "to": "20260817",
+     "kind": "changed",
+     "head": 0
+    },
+    {
+     "from": "20260817",
+     "to": "20261019",
+     "kind": "appended",
+     "head": 0
+    },
+    {
+     "from": "20261019",
+     "to": "20261021",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "b",
+    "d"
+   ],
+   "what": [
+    "b"
+   ]
+  },
+  {
+   "n": 58332,
+   "kind": "Agreement State",
+   "postings": [
+    "20260706",
+    "20260820"
+   ],
+   "pairs": [
+    {
+     "from": "20260706",
+     "to": "20260820",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "c"
+   ]
+  },
+  {
+   "n": 58339,
+   "kind": "Agreement State",
+   "postings": [
+    "20260706",
+    "20260707"
+   ],
+   "pairs": [
+    {
+     "from": "20260706",
+     "to": "20260707",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58340,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260707",
+    "20260708"
+   ],
+   "pairs": [
+    {
+     "from": "20260707",
+     "to": "20260708",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58341,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58342,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58343,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58344,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58345,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260702",
+    "20260706"
+   ],
+   "pairs": [
+    {
+     "from": "20260702",
+     "to": "20260706",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58346,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58348,
+   "kind": "Agreement State",
+   "postings": [
+    "20260708",
+    "20260709"
+   ],
+   "pairs": [
+    {
+     "from": "20260708",
+     "to": "20260709",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58349,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260706",
+    "20260708"
+   ],
+   "pairs": [
+    {
+     "from": "20260706",
+     "to": "20260708",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58350,
+   "kind": "Agreement State",
+   "postings": [
+    "20260713",
+    "20260714"
+   ],
+   "pairs": [
+    {
+     "from": "20260713",
+     "to": "20260714",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58351,
+   "kind": "Agreement State",
+   "postings": [
+    "20260714",
+    "20260715"
+   ],
+   "pairs": [
+    {
+     "from": "20260714",
+     "to": "20260715",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58353,
+   "kind": "Agreement State",
+   "postings": [
+    "20260709",
+    "20260710"
+   ],
+   "pairs": [
+    {
+     "from": "20260709",
+     "to": "20260710",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58358,
+   "kind": "Agreement State",
+   "postings": [
+    "20260717",
+    "20260720"
+   ],
+   "pairs": [
+    {
+     "from": "20260717",
+     "to": "20260720",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58359,
+   "kind": "Agreement State",
+   "postings": [
+    "20260721",
+    "20260722"
+   ],
+   "pairs": [
+    {
+     "from": "20260721",
+     "to": "20260722",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58360,
+   "kind": "Agreement State",
+   "postings": [
+    "20260721",
+    "20260722"
+   ],
+   "pairs": [
+    {
+     "from": "20260721",
+     "to": "20260722",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58361,
+   "kind": "Agreement State",
+   "postings": [
+    "20260722",
+    "20260723",
+    "20260820"
+   ],
+   "pairs": [
+    {
+     "from": "20260722",
+     "to": "20260723",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260723",
+     "to": "20260820",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58362,
+   "kind": "Agreement State",
+   "postings": [
+    "20260722",
+    "20260723"
+   ],
+   "pairs": [
+    {
+     "from": "20260722",
+     "to": "20260723",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58363,
+   "kind": "Agreement State",
+   "postings": [
+    "20260723",
+    "20260724"
+   ],
+   "pairs": [
+    {
+     "from": "20260723",
+     "to": "20260724",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58366,
+   "kind": "Agreement State",
+   "postings": [
+    "20260727",
+    "20260728"
+   ],
+   "pairs": [
+    {
+     "from": "20260727",
+     "to": "20260728",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58367,
+   "kind": "Agreement State",
+   "postings": [
+    "20260728",
+    "20260729"
+   ],
+   "pairs": [
+    {
+     "from": "20260728",
+     "to": "20260729",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58368,
+   "kind": "Agreement State",
+   "postings": [
+    "20260728",
+    "20260729"
+   ],
+   "pairs": [
+    {
+     "from": "20260728",
+     "to": "20260729",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58369,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260723",
+    "20260724"
+   ],
+   "pairs": [
+    {
+     "from": "20260723",
+     "to": "20260724",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58371,
+   "kind": "Agreement State",
+   "postings": [
+    "20260729",
+    "20260730",
+    "20260810"
+   ],
+   "pairs": [
+    {
+     "from": "20260729",
+     "to": "20260730",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260730",
+     "to": "20260810",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58372,
+   "kind": "Agreement State",
+   "postings": [
+    "20260729",
+    "20260730"
+   ],
+   "pairs": [
+    {
+     "from": "20260729",
+     "to": "20260730",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58373,
+   "kind": "Agreement State",
+   "postings": [
+    "20260729",
+    "20260730"
+   ],
+   "pairs": [
+    {
+     "from": "20260729",
+     "to": "20260730",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58374,
+   "kind": "Agreement State",
+   "postings": [
+    "20260729",
+    "20260730"
+   ],
+   "pairs": [
+    {
+     "from": "20260729",
+     "to": "20260730",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58375,
+   "kind": "Agreement State",
+   "postings": [
+    "20260730",
+    "20260731"
+   ],
+   "pairs": [
+    {
+     "from": "20260730",
+     "to": "20260731",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58376,
+   "kind": "Part 21",
+   "postings": [
+    "20260724",
+    "20260727"
+   ],
+   "pairs": [
+    {
+     "from": "20260724",
+     "to": "20260727",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58377,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260730",
+    "20260731"
+   ],
+   "pairs": [
+    {
+     "from": "20260730",
+     "to": "20260731",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58378,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260724",
+    "20260727"
+   ],
+   "pairs": [
+    {
+     "from": "20260724",
+     "to": "20260727",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58379,
+   "kind": "Agreement State",
+   "postings": [
+    "20260731",
+    "20260803"
+   ],
+   "pairs": [
+    {
+     "from": "20260731",
+     "to": "20260803",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58380,
+   "kind": "Agreement State",
+   "postings": [
+    "20260731",
+    "20260803",
+    "20261119"
+   ],
+   "pairs": [
+    {
+     "from": "20260731",
+     "to": "20260803",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260803",
+     "to": "20261119",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58381,
+   "kind": "Agreement State",
+   "postings": [
+    "20260731",
+    "20260803",
+    "20260819"
+   ],
+   "pairs": [
+    {
+     "from": "20260731",
+     "to": "20260803",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260803",
+     "to": "20260819",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58383,
+   "kind": "Agreement State",
+   "postings": [
+    "20260803",
+    "20260804"
+   ],
+   "pairs": [
+    {
+     "from": "20260803",
+     "to": "20260804",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58384,
+   "kind": "Agreement State",
+   "postings": [
+    "20260804",
+    "20260805"
+   ],
+   "pairs": [
+    {
+     "from": "20260804",
+     "to": "20260805",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58385,
+   "kind": "Agreement State",
+   "postings": [
+    "20260804",
+    "20260805"
+   ],
+   "pairs": [
+    {
+     "from": "20260804",
+     "to": "20260805",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58386,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20260730",
+    "20260731"
+   ],
+   "pairs": [
+    {
+     "from": "20260730",
+     "to": "20260731",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58387,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260805",
+    "20260806"
+   ],
+   "pairs": [
+    {
+     "from": "20260805",
+     "to": "20260806",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58388,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260731",
+    "20260803"
+   ],
+   "pairs": [
+    {
+     "from": "20260731",
+     "to": "20260803",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58389,
+   "kind": "Hospital",
+   "postings": [
+    "20260806",
+    "20260807"
+   ],
+   "pairs": [
+    {
+     "from": "20260806",
+     "to": "20260807",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58390,
+   "kind": "Agreement State",
+   "postings": [
+    "20260806",
+    "20260807"
+   ],
+   "pairs": [
+    {
+     "from": "20260806",
+     "to": "20260807",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58391,
+   "kind": "Agreement State",
+   "postings": [
+    "20260807",
+    "20260810"
+   ],
+   "pairs": [
+    {
+     "from": "20260807",
+     "to": "20260810",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58392,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260804",
+    "20260805"
+   ],
+   "pairs": [
+    {
+     "from": "20260804",
+     "to": "20260805",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58393,
+   "kind": "Hospital",
+   "postings": [
+    "20260811",
+    "20260812"
+   ],
+   "pairs": [
+    {
+     "from": "20260811",
+     "to": "20260812",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58394,
+   "kind": "Agreement State",
+   "postings": [
+    "20260811",
+    "20260812"
+   ],
+   "pairs": [
+    {
+     "from": "20260811",
+     "to": "20260812",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58396,
+   "kind": "Agreement State",
+   "postings": [
+    "20260812",
+    "20260813"
+   ],
+   "pairs": [
+    {
+     "from": "20260812",
+     "to": "20260813",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58397,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260806",
+    "20260807"
+   ],
+   "pairs": [
+    {
+     "from": "20260806",
+     "to": "20260807",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58398,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260813",
+    "20260814"
+   ],
+   "pairs": [
+    {
+     "from": "20260813",
+     "to": "20260814",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58399,
+   "kind": "Agreement State",
+   "postings": [
+    "20260813",
+    "20260814"
+   ],
+   "pairs": [
+    {
+     "from": "20260813",
+     "to": "20260814",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58400,
+   "kind": "Agreement State",
+   "postings": [
+    "20260814",
+    "20260817"
+   ],
+   "pairs": [
+    {
+     "from": "20260814",
+     "to": "20260817",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58402,
+   "kind": "Agreement State",
+   "postings": [
+    "20260814",
+    "20260817"
+   ],
+   "pairs": [
+    {
+     "from": "20260814",
+     "to": "20260817",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58403,
+   "kind": "Agreement State",
+   "postings": [
+    "20260814",
+    "20260817"
+   ],
+   "pairs": [
+    {
+     "from": "20260814",
+     "to": "20260817",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58404,
+   "kind": "Agreement State",
+   "postings": [
+    "20260817",
+    "20260818"
+   ],
+   "pairs": [
+    {
+     "from": "20260817",
+     "to": "20260818",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58405,
+   "kind": "Agreement State",
+   "postings": [
+    "20260817",
+    "20260818"
+   ],
+   "pairs": [
+    {
+     "from": "20260817",
+     "to": "20260818",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58406,
+   "kind": "Agreement State",
+   "postings": [
+    "20260818",
+    "20260819",
+    "20260820"
+   ],
+   "pairs": [
+    {
+     "from": "20260818",
+     "to": "20260819",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260819",
+     "to": "20260820",
+     "kind": "unchanged",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58407,
+   "kind": "Agreement State",
+   "postings": [
+    "20260819",
+    "20260820"
+   ],
+   "pairs": [
+    {
+     "from": "20260819",
+     "to": "20260820",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58408,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260814",
+    "20260817"
+   ],
+   "pairs": [
+    {
+     "from": "20260814",
+     "to": "20260817",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a",
+    "d"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58409,
+   "kind": "Part 21",
+   "postings": [
+    "20260814",
+    "20260817",
+    "20261110",
+    "20261119"
+   ],
+   "pairs": [
+    {
+     "from": "20260814",
+     "to": "20260817",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260817",
+     "to": "20261110",
+     "kind": "changed",
+     "head": 0
+    },
+    {
+     "from": "20261110",
+     "to": "20261119",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58410,
+   "kind": "Agreement State",
+   "postings": [
+    "20260821",
+    "20260824",
+    "20260925"
+   ],
+   "pairs": [
+    {
+     "from": "20260821",
+     "to": "20260824",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260824",
+     "to": "20260925",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58411,
+   "kind": "Agreement State",
+   "postings": [
+    "20260821",
+    "20260824"
+   ],
+   "pairs": [
+    {
+     "from": "20260821",
+     "to": "20260824",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58413,
+   "kind": "Agreement State",
+   "postings": [
+    "20260826",
+    "20260827"
+   ],
+   "pairs": [
+    {
+     "from": "20260826",
+     "to": "20260827",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58414,
+   "kind": "Agreement State",
+   "postings": [
+    "20260827",
+    "20260828"
+   ],
+   "pairs": [
+    {
+     "from": "20260827",
+     "to": "20260828",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58416,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260831",
+    "20260901"
+   ],
+   "pairs": [
+    {
+     "from": "20260831",
+     "to": "20260901",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58417,
+   "kind": "Agreement State",
+   "postings": [
+    "20260831",
+    "20260901"
+   ],
+   "pairs": [
+    {
+     "from": "20260831",
+     "to": "20260901",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58418,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260825",
+    "20260826"
+   ],
+   "pairs": [
+    {
+     "from": "20260825",
+     "to": "20260826",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58419,
+   "kind": "Agreement State",
+   "postings": [
+    "20260831",
+    "20260901"
+   ],
+   "pairs": [
+    {
+     "from": "20260831",
+     "to": "20260901",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58420,
+   "kind": "Agreement State",
+   "postings": [
+    "20260901",
+    "20260902"
+   ],
+   "pairs": [
+    {
+     "from": "20260901",
+     "to": "20260902",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58421,
+   "kind": "Agreement State",
+   "postings": [
+    "20260901",
+    "20260902"
+   ],
+   "pairs": [
+    {
+     "from": "20260901",
+     "to": "20260902",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58422,
+   "kind": "Agreement State",
+   "postings": [
+    "20260902",
+    "20260903",
+    "20260910"
+   ],
+   "pairs": [
+    {
+     "from": "20260902",
+     "to": "20260903",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260903",
+     "to": "20260910",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "b"
+   ],
+   "what": [
+    "b"
+   ]
+  },
+  {
+   "n": 58423,
+   "kind": "Agreement State",
+   "postings": [
+    "20260903",
+    "20260904"
+   ],
+   "pairs": [
+    {
+     "from": "20260903",
+     "to": "20260904",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58424,
+   "kind": "Agreement State",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58426,
+   "kind": "Agreement State",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58428,
+   "kind": "Agreement State",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58430,
+   "kind": "Agreement State",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58431,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58433,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260908",
+    "20260909"
+   ],
+   "pairs": [
+    {
+     "from": "20260908",
+     "to": "20260909",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58434,
+   "kind": "Part 21",
+   "postings": [
+    "20260903",
+    "20260904",
+    "20260917"
+   ],
+   "pairs": [
+    {
+     "from": "20260903",
+     "to": "20260904",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260904",
+     "to": "20260917",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58435,
+   "kind": "Agreement State",
+   "postings": [
+    "20260909",
+    "20260910"
+   ],
+   "pairs": [
+    {
+     "from": "20260909",
+     "to": "20260910",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58436,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260904",
+    "20260905"
+   ],
+   "pairs": [
+    {
+     "from": "20260904",
+     "to": "20260905",
+     "kind": "unchanged",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58438,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260915",
+    "20260916"
+   ],
+   "pairs": [
+    {
+     "from": "20260915",
+     "to": "20260916",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58439,
+   "kind": "Agreement State",
+   "postings": [
+    "20260915",
+    "20260916"
+   ],
+   "pairs": [
+    {
+     "from": "20260915",
+     "to": "20260916",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58440,
+   "kind": "Agreement State",
+   "postings": [
+    "20260916",
+    "20260917"
+   ],
+   "pairs": [
+    {
+     "from": "20260916",
+     "to": "20260917",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58441,
+   "kind": "Agreement State",
+   "postings": [
+    "20260917",
+    "20260918",
+    "20260921"
+   ],
+   "pairs": [
+    {
+     "from": "20260917",
+     "to": "20260918",
+     "kind": "changed",
+     "head": 0
+    },
+    {
+     "from": "20260918",
+     "to": "20260921",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a",
+    "d"
+   ],
+   "what": [
+    "d",
+    "a"
+   ]
+  },
+  {
+   "n": 58442,
+   "kind": "Agreement State",
+   "postings": [
+    "20260917",
+    "20260918"
+   ],
+   "pairs": [
+    {
+     "from": "20260917",
+     "to": "20260918",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58443,
+   "kind": "Agreement State",
+   "postings": [
+    "20260917",
+    "20260918"
+   ],
+   "pairs": [
+    {
+     "from": "20260917",
+     "to": "20260918",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58444,
+   "kind": "Agreement State",
+   "postings": [
+    "20260917",
+    "20260918"
+   ],
+   "pairs": [
+    {
+     "from": "20260917",
+     "to": "20260918",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58445,
+   "kind": "Agreement State",
+   "postings": [
+    "20260917",
+    "20260918"
+   ],
+   "pairs": [
+    {
+     "from": "20260917",
+     "to": "20260918",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58446,
+   "kind": "Agreement State",
+   "postings": [
+    "20260918",
+    "20260921"
+   ],
+   "pairs": [
+    {
+     "from": "20260918",
+     "to": "20260921",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58447,
+   "kind": "Part 21",
+   "postings": [
+    "20260918",
+    "20260921"
+   ],
+   "pairs": [
+    {
+     "from": "20260918",
+     "to": "20260921",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58449,
+   "kind": "Power Reactor",
+   "postings": [
+    "20260916",
+    "20260917"
+   ],
+   "pairs": [
+    {
+     "from": "20260916",
+     "to": "20260917",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58450,
+   "kind": "Agreement State",
+   "postings": [
+    "20260922",
+    "20260923"
+   ],
+   "pairs": [
+    {
+     "from": "20260922",
+     "to": "20260923",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58451,
+   "kind": "Agreement State",
+   "postings": [
+    "20260923",
+    "20260924"
+   ],
+   "pairs": [
+    {
+     "from": "20260923",
+     "to": "20260924",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58452,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260923",
+    "20260924"
+   ],
+   "pairs": [
+    {
+     "from": "20260923",
+     "to": "20260924",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58453,
+   "kind": "Part 21",
+   "postings": [
+    "20260918",
+    "20260921"
+   ],
+   "pairs": [
+    {
+     "from": "20260918",
+     "to": "20260921",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58454,
+   "kind": "Agreement State",
+   "postings": [
+    "20260925",
+    "20260928"
+   ],
+   "pairs": [
+    {
+     "from": "20260925",
+     "to": "20260928",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58455,
+   "kind": "Part 21",
+   "postings": [
+    "20260921",
+    "20261124"
+   ],
+   "pairs": [
+    {
+     "from": "20260921",
+     "to": "20261124",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58457,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20260925",
+    "20260928",
+    "20261014"
+   ],
+   "pairs": [
+    {
+     "from": "20260925",
+     "to": "20260928",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20260928",
+     "to": "20261014",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58458,
+   "kind": "Part 21",
+   "postings": [
+    "20260921",
+    "20261016"
+   ],
+   "pairs": [
+    {
+     "from": "20260921",
+     "to": "20261016",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58460,
+   "kind": "Agreement State",
+   "postings": [
+    "20260928",
+    "20260929"
+   ],
+   "pairs": [
+    {
+     "from": "20260928",
+     "to": "20260929",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58461,
+   "kind": "Agreement State",
+   "postings": [
+    "20260929",
+    "20260930"
+   ],
+   "pairs": [
+    {
+     "from": "20260929",
+     "to": "20260930",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58462,
+   "kind": "Agreement State",
+   "postings": [
+    "20260929",
+    "20260930",
+    "20261001"
+   ],
+   "pairs": [
+    {
+     "from": "20260929",
+     "to": "20260930",
+     "kind": "changed",
+     "head": 0
+    },
+    {
+     "from": "20260930",
+     "to": "20261001",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "a",
+    "b",
+    "d"
+   ],
+   "what": [
+    "d",
+    "a"
+   ]
+  },
+  {
+   "n": 58463,
+   "kind": "Agreement State",
+   "postings": [
+    "20260930",
+    "20261001"
+   ],
+   "pairs": [
+    {
+     "from": "20260930",
+     "to": "20261001",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58464,
+   "kind": "Agreement State",
+   "postings": [
+    "20261001",
+    "20261002"
+   ],
+   "pairs": [
+    {
+     "from": "20261001",
+     "to": "20261002",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58465,
+   "kind": "Agreement State",
+   "postings": [
+    "20261001",
+    "20261002"
+   ],
+   "pairs": [
+    {
+     "from": "20261001",
+     "to": "20261002",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58466,
+   "kind": "Independent Spent Fuel Storage Installation",
+   "postings": [
+    "20260925",
+    "20260928"
+   ],
+   "pairs": [
+    {
+     "from": "20260925",
+     "to": "20260928",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58467,
+   "kind": "Agreement State",
+   "postings": [
+    "20261002",
+    "20261005"
+   ],
+   "pairs": [
+    {
+     "from": "20261002",
+     "to": "20261005",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58468,
+   "kind": "Agreement State",
+   "postings": [
+    "20261002",
+    "20261005"
+   ],
+   "pairs": [
+    {
+     "from": "20261002",
+     "to": "20261005",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58469,
+   "kind": "Agreement State",
+   "postings": [
+    "20261005",
+    "20261006"
+   ],
+   "pairs": [
+    {
+     "from": "20261005",
+     "to": "20261006",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58470,
+   "kind": "Agreement State",
+   "postings": [
+    "20261005",
+    "20261006"
+   ],
+   "pairs": [
+    {
+     "from": "20261005",
+     "to": "20261006",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58471,
+   "kind": "Agreement State",
+   "postings": [
+    "20261007",
+    "20261008"
+   ],
+   "pairs": [
+    {
+     "from": "20261007",
+     "to": "20261008",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58473,
+   "kind": "Agreement State",
+   "postings": [
+    "20261007",
+    "20261008"
+   ],
+   "pairs": [
+    {
+     "from": "20261007",
+     "to": "20261008",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58474,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20261008",
+    "20261009",
+    "20261030"
+   ],
+   "pairs": [
+    {
+     "from": "20261008",
+     "to": "20261009",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20261009",
+     "to": "20261030",
+     "kind": "appended",
+     "head": 9
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58475,
+   "kind": "Agreement State",
+   "postings": [
+    "20261008",
+    "20261009"
+   ],
+   "pairs": [
+    {
+     "from": "20261008",
+     "to": "20261009",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58476,
+   "kind": "Hospital",
+   "postings": [
+    "20261008",
+    "20261009"
+   ],
+   "pairs": [
+    {
+     "from": "20261008",
+     "to": "20261009",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58477,
+   "kind": "Hospital",
+   "postings": [
+    "20261008",
+    "20261009"
+   ],
+   "pairs": [
+    {
+     "from": "20261008",
+     "to": "20261009",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58478,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20261009",
+    "20261010"
+   ],
+   "pairs": [
+    {
+     "from": "20261009",
+     "to": "20261010",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58480,
+   "kind": "Part 21",
+   "postings": [
+    "20261007",
+    "20261008"
+   ],
+   "pairs": [
+    {
+     "from": "20261007",
+     "to": "20261008",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58481,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20261013",
+    "20261014"
+   ],
+   "pairs": [
+    {
+     "from": "20261013",
+     "to": "20261014",
+     "kind": "unchanged",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58482,
+   "kind": "Agreement State",
+   "postings": [
+    "20261013",
+    "20261014"
+   ],
+   "pairs": [
+    {
+     "from": "20261013",
+     "to": "20261014",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58483,
+   "kind": "Agreement State",
+   "postings": [
+    "20261014",
+    "20261015"
+   ],
+   "pairs": [
+    {
+     "from": "20261014",
+     "to": "20261015",
+     "kind": "unchanged",
+     "head": 1
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58484,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261008",
+    "20261009"
+   ],
+   "pairs": [
+    {
+     "from": "20261008",
+     "to": "20261009",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58485,
+   "kind": "Agreement State",
+   "postings": [
+    "20261015",
+    "20261016"
+   ],
+   "pairs": [
+    {
+     "from": "20261015",
+     "to": "20261016",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58486,
+   "kind": "Agreement State",
+   "postings": [
+    "20261015",
+    "20261016"
+   ],
+   "pairs": [
+    {
+     "from": "20261015",
+     "to": "20261016",
+     "kind": "changed",
+     "head": 0
+    }
+   ],
+   "script_what": [
+    "d"
+   ],
+   "what": [
+    "d"
+   ]
+  },
+  {
+   "n": 58487,
+   "kind": "Agreement State",
+   "postings": [
+    "20261015",
+    "20261016"
+   ],
+   "pairs": [
+    {
+     "from": "20261015",
+     "to": "20261016",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58488,
+   "kind": "Agreement State",
+   "postings": [
+    "20261016",
+    "20261019"
+   ],
+   "pairs": [
+    {
+     "from": "20261016",
+     "to": "20261019",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58490,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261013",
+    "20261014"
+   ],
+   "pairs": [
+    {
+     "from": "20261013",
+     "to": "20261014",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58491,
+   "kind": "Agreement State",
+   "postings": [
+    "20261019",
+    "20261020"
+   ],
+   "pairs": [
+    {
+     "from": "20261019",
+     "to": "20261020",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58492,
+   "kind": "Agreement State",
+   "postings": [
+    "20261020",
+    "20261021"
+   ],
+   "pairs": [
+    {
+     "from": "20261020",
+     "to": "20261021",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58493,
+   "kind": "Agreement State",
+   "postings": [
+    "20261020",
+    "20261021"
+   ],
+   "pairs": [
+    {
+     "from": "20261020",
+     "to": "20261021",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58494,
+   "kind": "Agreement State",
+   "postings": [
+    "20261020",
+    "20261021"
+   ],
+   "pairs": [
+    {
+     "from": "20261020",
+     "to": "20261021",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58495,
+   "kind": "Agreement State",
+   "postings": [
+    "20261021",
+    "20261022",
+    "20261029"
+   ],
+   "pairs": [
+    {
+     "from": "20261021",
+     "to": "20261022",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20261022",
+     "to": "20261029",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58496,
+   "kind": "Agreement State",
+   "postings": [
+    "20261021",
+    "20261022"
+   ],
+   "pairs": [
+    {
+     "from": "20261021",
+     "to": "20261022",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58497,
+   "kind": "Agreement State",
+   "postings": [
+    "20261021",
+    "20261022"
+   ],
+   "pairs": [
+    {
+     "from": "20261021",
+     "to": "20261022",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58498,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261016",
+    "20261019"
+   ],
+   "pairs": [
+    {
+     "from": "20261016",
+     "to": "20261019",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58499,
+   "kind": "Agreement State",
+   "postings": [
+    "20261023",
+    "20261026"
+   ],
+   "pairs": [
+    {
+     "from": "20261023",
+     "to": "20261026",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58500,
+   "kind": "Agreement State",
+   "postings": [
+    "20261023",
+    "20261026"
+   ],
+   "pairs": [
+    {
+     "from": "20261023",
+     "to": "20261026",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58502,
+   "kind": "Agreement State",
+   "postings": [
+    "20261027",
+    "20261028"
+   ],
+   "pairs": [
+    {
+     "from": "20261027",
+     "to": "20261028",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58503,
+   "kind": "Agreement State",
+   "postings": [
+    "20261027",
+    "20261028"
+   ],
+   "pairs": [
+    {
+     "from": "20261027",
+     "to": "20261028",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58504,
+   "kind": "Agreement State",
+   "postings": [
+    "20261029",
+    "20261030"
+   ],
+   "pairs": [
+    {
+     "from": "20261029",
+     "to": "20261030",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58505,
+   "kind": "Agreement State",
+   "postings": [
+    "20261030",
+    "20261102"
+   ],
+   "pairs": [
+    {
+     "from": "20261030",
+     "to": "20261102",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58506,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20261103",
+    "20261104"
+   ],
+   "pairs": [
+    {
+     "from": "20261103",
+     "to": "20261104",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58507,
+   "kind": "Agreement State",
+   "postings": [
+    "20261103",
+    "20261104"
+   ],
+   "pairs": [
+    {
+     "from": "20261103",
+     "to": "20261104",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58508,
+   "kind": "Agreement State",
+   "postings": [
+    "20261104",
+    "20261105"
+   ],
+   "pairs": [
+    {
+     "from": "20261104",
+     "to": "20261105",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58509,
+   "kind": "Non-Agreement State",
+   "postings": [
+    "20261104",
+    "20261105"
+   ],
+   "pairs": [
+    {
+     "from": "20261104",
+     "to": "20261105",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58511,
+   "kind": "Agreement State",
+   "postings": [
+    "20261106",
+    "20261107",
+    "20261116"
+   ],
+   "pairs": [
+    {
+     "from": "20261106",
+     "to": "20261107",
+     "kind": "unchanged",
+     "head": 0
+    },
+    {
+     "from": "20261107",
+     "to": "20261116",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58512,
+   "kind": "Agreement State",
+   "postings": [
+    "20261106",
+    "20261107"
+   ],
+   "pairs": [
+    {
+     "from": "20261106",
+     "to": "20261107",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58513,
+   "kind": "Agreement State",
+   "postings": [
+    "20261106",
+    "20261107"
+   ],
+   "pairs": [
+    {
+     "from": "20261106",
+     "to": "20261107",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58514,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261102",
+    "20261103"
+   ],
+   "pairs": [
+    {
+     "from": "20261102",
+     "to": "20261103",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58515,
+   "kind": "Agreement State",
+   "postings": [
+    "20261109",
+    "20261110"
+   ],
+   "pairs": [
+    {
+     "from": "20261109",
+     "to": "20261110",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58517,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261104",
+    "20261105"
+   ],
+   "pairs": [
+    {
+     "from": "20261104",
+     "to": "20261105",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58518,
+   "kind": "Agreement State",
+   "postings": [
+    "20261110",
+    "20261112"
+   ],
+   "pairs": [
+    {
+     "from": "20261110",
+     "to": "20261112",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58520,
+   "kind": "Independent Spent Fuel Storage Installation",
+   "postings": [
+    "20261105",
+    "20261106"
+   ],
+   "pairs": [
+    {
+     "from": "20261105",
+     "to": "20261106",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58522,
+   "kind": "Agreement State",
+   "postings": [
+    "20261112",
+    "20261113"
+   ],
+   "pairs": [
+    {
+     "from": "20261112",
+     "to": "20261113",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58524,
+   "kind": "Agreement State",
+   "postings": [
+    "20261113",
+    "20261116"
+   ],
+   "pairs": [
+    {
+     "from": "20261113",
+     "to": "20261116",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58527,
+   "kind": "Agreement State",
+   "postings": [
+    "20261117",
+    "20261118"
+   ],
+   "pairs": [
+    {
+     "from": "20261117",
+     "to": "20261118",
+     "kind": "appended",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58528,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261112",
+    "20261113"
+   ],
+   "pairs": [
+    {
+     "from": "20261112",
+     "to": "20261113",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58529,
+   "kind": "Agreement State",
+   "postings": [
+    "20261118",
+    "20261119"
+   ],
+   "pairs": [
+    {
+     "from": "20261118",
+     "to": "20261119",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58530,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261113",
+    "20261116"
+   ],
+   "pairs": [
+    {
+     "from": "20261113",
+     "to": "20261116",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58532,
+   "kind": "Agreement State",
+   "postings": [
+    "20261120",
+    "20261123"
+   ],
+   "pairs": [
+    {
+     "from": "20261120",
+     "to": "20261123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58533,
+   "kind": "Agreement State",
+   "postings": [
+    "20261120",
+    "20261123"
+   ],
+   "pairs": [
+    {
+     "from": "20261120",
+     "to": "20261123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58534,
+   "kind": "Agreement State",
+   "postings": [
+    "20261120",
+    "20261123"
+   ],
+   "pairs": [
+    {
+     "from": "20261120",
+     "to": "20261123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58538,
+   "kind": "Hospital",
+   "postings": [
+    "20261124",
+    "20261125"
+   ],
+   "pairs": [
+    {
+     "from": "20261124",
+     "to": "20261125",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58539,
+   "kind": "Agreement State",
+   "postings": [
+    "20261124",
+    "20261125"
+   ],
+   "pairs": [
+    {
+     "from": "20261124",
+     "to": "20261125",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58540,
+   "kind": "Part 21",
+   "postings": [
+    "20261119",
+    "20261120"
+   ],
+   "pairs": [
+    {
+     "from": "20261119",
+     "to": "20261120",
+     "kind": "changed",
+     "head": 1
+    }
+   ],
+   "script_what": [
+    "a"
+   ],
+   "what": [
+    "a"
+   ]
+  },
+  {
+   "n": 58542,
+   "kind": "Fuel Cycle Facility",
+   "postings": [
+    "20261120",
+    "20261123"
+   ],
+   "pairs": [
+    {
+     "from": "20261120",
+     "to": "20261123",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58547,
+   "kind": "Power Reactor",
+   "postings": [
+    "20261123",
+    "20261124"
+   ],
+   "pairs": [
+    {
+     "from": "20261123",
+     "to": "20261124",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58549,
+   "kind": "Agreement State",
+   "postings": [
+    "20261202",
+    "20261203"
+   ],
+   "pairs": [
+    {
+     "from": "20261202",
+     "to": "20261203",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  },
+  {
+   "n": 58552,
+   "kind": "Agreement State",
+   "postings": [
+    "20261201",
+    "20261202"
+   ],
+   "pairs": [
+    {
+     "from": "20261201",
+     "to": "20261202",
+     "kind": "unchanged",
+     "head": 0
+    }
+   ],
+   "script_what": [],
+   "what": null
+  }
+ ],
+ "predictions": {
+  "P184": "held",
+  "P185": "held",
+  "P186": "failed"
+ }
+}
