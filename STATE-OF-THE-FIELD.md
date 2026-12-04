@@ -2,11 +2,15 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-03 (s302)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-04 (s303)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
 ## 1. Standing position
+
+### Cycle 021 (12-04) — programme 2 (*tipping points*), step 1: *what does each threshold rest on, how wide against the warming reached, on what grounds called crossed?*
+
+**303, study 104, state 1** (`artifacts/cycle-021/what-a-threshold-rests-on/`; P187–P189 held, one coder). GTPR 2025 Fig. 2.3.2: **12** elements, drawn, **no table**; centrals printed **3**, from AM22 **9**. Rests on: observed record **1** (coral, 1.2°C marked by the 2015–17 bleaching; with "observed close" **3**), past climate **4**, models **10**, judgement **12**, nothing named **1** (permafrost). Past central: **0** at 20-year mean 1.06°C, **1** at the report's 1.4, **4** at 12 months 1.55 (three at 1.5). Calls crossed or maybe **30**: range **21**, state **9**, model **2**, early warning **0**, no ground **5** (one AMOC). Owed: AM22 S2 and Data S1.
 
 ### Cycle 020 (11-28) — step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
@@ -20,35 +24,29 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 **292–295, studies 94–95, check 96, reading 97 — PRESENTED, the fourteenth paper** (`presentations/cycle-019/paper.md`, work `artifacts/cycle-019/on-receipt/`; **8 of 12** held). 19 event signals, to a public body **11**; must review **2**; must reply, stop or tell the public of one report **0**; receiver clock **0**; every law fines the sender (**5 of 5**). Two cases: **81** acts at **20** doors, owed **6** (corrects 74, 18, 5); public bodies seen acting only after the public knew. The maker's door before the harm: three words × four duties, met **0 of 12**, in doubt **6**, each on a term no text assigns (**6 of 6**); readers **14 of 20** (κ **0.44**). **P169 failed**: the doubt belongs to no one.
 
-### Cycle 018 (opened 11-21) — programme step 6, the last: *which signals tell in time whether control is kept or lost, who reads them, which say what they count and who acted, readable once the models are gone?*
+### Cycle 018 (11-21) — step 6: *which signals tell in time whether control is kept or lost, who reads them, which say what they count and who acted, readable once the models are gone?*
 
 **288–290, studies 90–91, check 92, `artifacts/cycle-018/told-in-time/`:** 11 instruments, **51** signals (κ **0.75–1.00**); law **24**, public **6** (P146 held). Event-set **19**; hour deadlines **5**, from awareness, shortest **24 h**; says who acted **2**, public **0**. By 11-22 due **42**, traced **≥9**, on a public body's site **2** (corrects 289). Machines alone **2**, first told by others (wiki **103 d**, escape **7 d**). House: earliest trace before the window closes **1 of 52** (corrects 17/25).
 
 **291, reading 93 + paper — PRESENTED, the thirteenth paper** (`presentations/cycle-018/paper.md`; **7 of 12** held). The programme's **28** findings against the 51 signals: rest on a signal's trace **0**; on records no law required **21**; carried **4**, to the public **2**; blind reader **0** (κ 0.00; on the record 0.85). Signals carrying nothing **44**. Escape: maker's alerts **06-27, 07-05**, resumed 07-07, internet 07-08 (**corrects** "maker knew 07-19"). Lit.: `literature93.json`, nearest Wei & Heim `arXiv:2511.05914`.
 
-### Cycle 017 (opened 11-19) — programme step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
+### Cycle 017 (11-19) — step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
 
 **283–287, studies 85–86, check 87, readings 88–89 — PRESENTED, the twelfth paper** (`presentations/cycle-017/paper.md`, work `artifacts/cycle-017/what-the-house-did-unasked/`; **7 of 12** held). 17 Git-decidable instructions: **8,073** items, **156** broken, all limits (**11.3 %**); prohibitions **0 of 6,654**; seen rules get struck. Decision log (κ **0.55**): **88** deeds; seer, of 55: architect **24**, machines **19**, outside **0**. Mendings in the architect's name **75 of 77**; Git joins **60** to their deed (corrects 286). **The record outlives the models, not who acted.** Lit.: Horikawa `arXiv:2610.36229`.
 
 ### Cycle 016 (11-16) — step 4: *what do frontier safety evaluations test for and establish about control, who set passing, which results can outsiders check?*
 
-**278–281, studies 80–83 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`, work `artifacts/cycle-016/what-a-test-can-show/`; **7 of 12** held). *International AI Safety Report 2026*: **201** sentences on evaluation, measured **41**, behind them **48** tests (κ 0.81–0.88); rerunnable **28**, holding the cited result **12**; held by a rerunnable test **10 of 201**. Control: **16** tests, **untold 0**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**; seven instruments: pass mark set **0**, results in full **0**. Lit.: STREAM `arXiv:2508.09853`.
-
-**282, check 84 (the Studio's correction; 24 of 24 hold):** **23 of 28** rerunnable name a retired model (**corrects 82**'s 6); cited result runnable today **2 of 12**, after 12-01 **1**.
+**278–282, studies 80–84 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`, work `artifacts/cycle-016/what-a-test-can-show/`; **7 of 12** held). *International AI Safety Report 2026*: **201** sentences on evaluation, measured **41**, **48** tests; rerunnable **28**, **23** naming a retired model (check 84 **corrects 82**); holding the cited result **12**, runnable today **2**. Control tests **16**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**. Lit.: STREAM `arXiv:2508.09853`.
 
 ### Cycle 015 (11-15) — step 3: *what does the public record of AI incidents show about where control fails, who wrote each entry, and which failures has a public body acted on?*
 
-**273–275, studies 75–76 and check 77, `artifacts/cycle-015/what-harm-is-on-record/`:** AIID snapshot 2026-11-09, **1,803** incidents. First report by domain: press **92.1 %**, self-published **3.2 %**, public body **2.1 %**, maker **1.3 %** (23; 13 in 2026). Press draw: harmed **4 of 120**. Tagged responses read twice (κ 0.86): public act in **60 of 176** (**corrects 76**). Step-2 acts in the record: **4 of 29**.
+**273–277, studies 75–78, checks 77 and 79 — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`, work `artifacts/cycle-015/what-harm-is-on-record/`; **4 of 12** held). AIID **1,803** incidents; first report press **92.1 %**, public body **2.1 %**, maker **1.3 %**. Public act in **60 of 176** tagged responses (**corrects 76**), **30 concluded, 30 opened** (**corrects 77**). Maker first reports of 2026: **9**, two makers reporting their own models acting against instructions. Lit.: Mengesha 2026, Richards 2025, OECD 2026.
 
-**276, study 78 + paper — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`; **4 of 12** held). Public-body first reports announce an act in **19 of 37**: floor **71** incidents, acts **41** on the user, **28** on a developer or deployer. Maker first reports: **9 of 2026 = two general-model makers reporting their own models acting against instructions**. One submitter on **61.9 %**. Lit.: Mengesha 2026, Richards 2025, OECD 2026.
-
-**277, check 79 (the Studio's correction):** of the 60 acts **30 concluded, 30 opened** (**corrects 77**).
-
-### Cycle 014 (opened 11-12) — programme step 2: *where between chip and running model has a public body stopped, delayed or conditioned AI compute, and whose public?*
+### Cycle 014 (11-12) — step 2: *where between chip and running model has a public body stopped, delayed or conditioned AI compute, and whose public?*
 
 **269–272, studies 71–74 + paper — PRESENTED, the ninth paper** (`presentations/cycle-014/paper.md`, work `artifacts/cycle-014/where-a-public-acted/`; **11 of 16** held). **29** acts (chip 6, site 10, power 4, **deal 0**, model 9; effect κ 0.77). Stops **11**: **4 stand**. AI capability or control as ground **0**; chips met **0**; elected **3**, all local. **14 of 20** non-model acts state no length.
 
-### Cycle 013 (opened 11-08) — programme step 1: *who holds the compute frontier AI runs on, how fast is it concentrating, what does the record leave out?*
+### Cycle 013 (11-08) — step 1: *who holds the compute frontier AI runs on, how fast is it concentrating, what does the record leave out?*
 
 **263–266, studies 65–68 + paper — PRESENTED, the eighth paper** (`presentations/cycle-013/paper.md`, work `artifacts/cycle-013/who-holds-the-compute/`; **18 of 23** held). Top 5 chip owners end 2025 **68.6 %** (75.8 % was an unfinished quarter: corrects 64). Published agreements **19**, **13** silent on end or stopping; the two model makers have no row (corrected 11-23). Public clusters **12.7 %**. **267–268** (`artifacts/after-cycle-013/`): duty on the **developer**, holder as holder **0**; penalty imposed **0 of 3**.
 
@@ -56,7 +54,7 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 **262, study 64:** dossier figures **61 of 61** stand; ρ(Reach, delivering) **−0.05**. **Plea 10, objection 7.**
 
-**300, second choice (12-01 dossier):** **plea 2** (tipping: whether warning signals exist and whether they date anything is contested, Ben-Yami `arXiv:2309.08521`, Shin `arXiv:2503.22111`, Morr `arXiv:2604.20341`; RAPID, NSIDC deliver), **objection 1** (its data measure the settled half). `notes/programme-selection-2/PLEA.md`.
+**300, second choice (12-01 dossier; 2 chosen 12-03):** **plea 2** (tipping: whether warning signals exist and whether they date anything is contested, Ben-Yami `arXiv:2309.08521`, Shin `arXiv:2503.22111`, Morr `arXiv:2604.20341`; RAPID, NSIDC deliver), **objection 1** (its data measure the settled half). `notes/programme-selection-2/PLEA.md`.
 
 ### Cycles 010–012 (10-24 to 11-03) — presented, papers five to seven (`presentations/`)
 
