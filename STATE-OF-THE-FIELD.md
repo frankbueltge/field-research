@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-04 (s303)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-05 (s304)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -10,7 +10,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 021 (12-04) — programme 2 (*tipping points*), step 1: *what does each threshold rest on, how wide against the warming reached, on what grounds called crossed?*
 
-**303, study 104, state 1** (`artifacts/cycle-021/what-a-threshold-rests-on/`; P187–P189 held, one coder). GTPR 2025 Fig. 2.3.2: **12** elements, drawn, **no table**; centrals printed **3**, from AM22 **9**. Rests on: observed record **1** (coral, 1.2°C marked by the 2015–17 bleaching; with "observed close" **3**), past climate **4**, models **10**, judgement **12**, nothing named **1** (permafrost). Past central: **0** at 20-year mean 1.06°C, **1** at the report's 1.4, **4** at 12 months 1.55 (three at 1.5). Calls crossed or maybe **30**: range **21**, state **9**, model **2**, early warning **0**, no ground **5** (one AMOC). Owed: AM22 S2 and Data S1.
+**303, study 104, state 1** (`artifacts/cycle-021/what-a-threshold-rests-on/`; P187–P189 held, one coder). GTPR 2025 Fig. 2.3.2: **12** elements, drawn, **no table**; centrals printed **3**, from AM22 **9**. Rests on: observed record **1** (coral; **corrected to 6 by 304**), past climate **4**, models **10**, judgement **12**, nothing named **1** (permafrost). Past central: **0** at 20-year mean 1.06°C, **1** at the report's 1.4, **4** at 12 months 1.55. Calls crossed or maybe **30**: range **21**, state **9**, model **2**, early warning **0**, no ground **5**.
+
+**304, state 2** (P190, P191 **failed**, P192 held): the AM22 supplement's text cites **116** estimates (**90** clauses) behind the 12; Data S1 refused (403). From an observed record **5**; an observation among the lines behind **6** thresholds, in **5** only the floor (AMOC, boreal at 1.4). The 2022 ranges are judgements: narrower than the estimates **9**, coincide **2**, wider **1** (reefs). Studio's 1.4°C: two attributions, one citing a source absent from its list.
 
 ### Cycle 020 (11-28) — step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
@@ -26,9 +28,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 018 (11-21) — step 6: *which signals tell in time whether control is kept or lost, who reads them, which say what they count and who acted, readable once the models are gone?*
 
-**288–290, studies 90–91, check 92, `artifacts/cycle-018/told-in-time/`:** 11 instruments, **51** signals (κ **0.75–1.00**); law **24**, public **6** (P146 held). Event-set **19**; hour deadlines **5**, from awareness, shortest **24 h**; says who acted **2**, public **0**. By 11-22 due **42**, traced **≥9**, on a public body's site **2** (corrects 289). Machines alone **2**, first told by others (wiki **103 d**, escape **7 d**). House: earliest trace before the window closes **1 of 52** (corrects 17/25).
+**288–290, studies 90–91, check 92, `artifacts/cycle-018/told-in-time/`:** 11 instruments, **51** signals; law **24**, public **6**. Event-set **19**; hour deadlines **5**, shortest **24 h**; says who acted **2**, public **0**. By 11-22 due **42**, on a public body's site **2** (corrects 289). Machines alone **2**, first told by others. House: earliest trace before the window closes **1 of 52** (corrects 17/25).
 
-**291, reading 93 + paper — PRESENTED, the thirteenth paper** (`presentations/cycle-018/paper.md`; **7 of 12** held). The programme's **28** findings against the 51 signals: rest on a signal's trace **0**; on records no law required **21**; carried **4**, to the public **2**; blind reader **0** (κ 0.00; on the record 0.85). Signals carrying nothing **44**. Escape: maker's alerts **06-27, 07-05**, resumed 07-07, internet 07-08 (**corrects** "maker knew 07-19"). Lit.: `literature93.json`, nearest Wei & Heim `arXiv:2511.05914`.
+**291, reading 93 + paper — PRESENTED, the thirteenth paper** (`presentations/cycle-018/paper.md`; **7 of 12** held). The programme's **28** findings against the 51 signals: rest on a signal's trace **0**; on records no law required **21**; carried **4**, to the public **2**; blind reader **0** (κ 0.00; on the record 0.85). Signals carrying nothing **44**. Escape: maker's alerts **06-27, 07-05**, resumed 07-07, internet 07-08 (**corrects** "maker knew 07-19"). Nearest: Wei & Heim `arXiv:2511.05914`.
 
 ### Cycle 017 (11-19) — step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
 
@@ -36,11 +38,11 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 016 (11-16) — step 4: *what do frontier safety evaluations test for and establish about control, who set passing, which results can outsiders check?*
 
-**278–282, studies 80–84 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`, work `artifacts/cycle-016/what-a-test-can-show/`; **7 of 12** held). *International AI Safety Report 2026*: **201** sentences on evaluation, measured **41**, **48** tests; rerunnable **28**, **23** naming a retired model (check 84 **corrects 82**); holding the cited result **12**, runnable today **2**. Control tests **16**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**. Lit.: STREAM `arXiv:2508.09853`.
+**278–282, studies 80–84 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`; **7 of 12** held). *International AI Safety Report 2026*: **48** tests; rerunnable **28** (check 84 **corrects 82**); holding the cited result **12**, runnable today **2**. Control tests **16**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**. Lit.: STREAM `arXiv:2508.09853`.
 
 ### Cycle 015 (11-15) — step 3: *what does the public record of AI incidents show about where control fails, who wrote each entry, and which failures has a public body acted on?*
 
-**273–277, studies 75–78, checks 77 and 79 — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`, work `artifacts/cycle-015/what-harm-is-on-record/`; **4 of 12** held). AIID **1,803** incidents; first report press **92.1 %**, public body **2.1 %**, maker **1.3 %**. Public act in **60 of 176** tagged responses (**corrects 76**), **30 concluded, 30 opened** (**corrects 77**). Maker first reports of 2026: **9**, two makers reporting their own models acting against instructions. Lit.: Mengesha 2026, Richards 2025, OECD 2026.
+**273–277, studies 75–78, checks 77 and 79 — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`, work `artifacts/cycle-015/what-harm-is-on-record/`; **4 of 12** held). AIID **1,803** incidents; first report press **92.1 %**, public body **2.1 %**, maker **1.3 %**. Public act in **60 of 176** tagged responses (**corrects 76**), **30 concluded, 30 opened** (**corrects 77**). Maker first reports of 2026: **9**, two makers reporting their own models acting against instructions.
 
 ### Cycle 014 (11-12) — step 2: *where between chip and running model has a public body stopped, delayed or conditioned AI compute, and whose public?*
 
@@ -84,8 +86,8 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 - **Cycles 003 and 002, and the licensing arc — closed; quoted in full in their `data/sources.json`, never from memory.** Pearson; ten schema-fixed completeness sources; Neumaier, Wenige, Zhang, Terrenzi & Ayvaz; Miao `arXiv:2607.01507v1` — agents vary the *analysis path*, **we the questions**; Tarone 1990; Hora `arXiv:2605.16701`; Wolter; Silberzahn 2018; Duque-Torres 2023; Yin, Park, Xiong `arXiv:1706.09120` (**no definition of "overfitting"**, though a summary claimed one); claim verifiability: Nuijten, PMC5101263; Brown & Heathers 2017 (GRIM, **record page only**).
 - **Cry wolf (10-20), study 31's `sources.json`:** Simmons & Sutter 2009: 1-SD FAR → fatalities **+12–29 %**, injuries **+13–32 %**; Lim 2019: perceived FAR does not track actual.
 - **Prices of risk (10-21):** study 34's `sources.json`.
-- **Statistical confidentiality (10-24/25), study 39's `sources.json`:** Reg. 223/2009 Art. 3(7); Eurostat ESMS §7; SDC Handbook 2025 (*"normally ... set to 3"*); Hawes HDSR 2025; ABS 2025; CENEX-SDC inventory. No external cross-producer measure found.
-- **Warnings (10-14 to 10-17), cycles 008–009 `sources.json`:** Simmons & Sutter 2008 (a warning cuts expected injuries 32 %); Brooks & Correia 2018 (FAR near 0.75); CAP 1.2 `expires` optional, FEMA Tip #31; van der Elst 2022. No pooled score found.
+- **Statistical confidentiality (10-24/25), study 39's `sources.json`** (Reg. 223/2009, SDC Handbook 2025, Hawes 2025). No external cross-producer measure found.
+- **Warnings (10-14 to 10-17), cycles 008–009 `sources.json`:** Simmons & Sutter 2008 (a warning cuts expected injuries 32 %); Brooks & Correia 2018; CAP 1.2; van der Elst 2022. No pooled score found.
 - **Performative forecasts:** Boeken `arXiv:2510.21335`.
 - **Incident databases (11-15), passages in study 78's `sources78.json`:** Mengesha `arXiv:2604.21412`; Richards, Benn & Zilka `arXiv:2505.04291` (**97 %** of tagged responses are not the maker's; nearest neighbour); OECD AI Papers 53; Agarwal & Nene `arXiv:2501.14778`. **No count of public acts by whom they land on, and no reading of makers' first reports, found.**
 - **Internal deployment and duties to report (12-01), `literature101.json`:** Kwon & Casper `arXiv:2601.08005`; Stix et al. `arXiv:2504.12170`; Charnock et al. `arXiv:2604.23065`; Hatz `arXiv:2510.21203` (43 works on the nuclear analogy). **No coding of who settles a reporter's doubt found.**
