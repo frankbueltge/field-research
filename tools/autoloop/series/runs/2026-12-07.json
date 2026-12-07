@@ -1,0 +1,770 @@
+{
+ "asleep_keys": [],
+ "corpus_records": 2006,
+ "corpus_sha256": "85ab1e1aea09fcbe8ecfac346f8ca0d72a8fb783f76fd8a02ba80f7ed2afa25d",
+ "day": "2026-12-07",
+ "reachable_floors": {
+  "cross_listed|abstract_words": 1.5985501247689378e-296,
+  "cross_listed|author_count": 4.771529989785882e-295,
+  "cross_listed|comment_pages": 4.11539449752696e-144,
+  "cross_listed|has_doi": 2.644088924536077e-35,
+  "cross_listed|has_journal_ref": 7.513012458713796e-35,
+  "cross_listed|published_hour_utc": 2.9973222626955426e-297,
+  "cross_listed|revised": 3.0816253588960414e-31,
+  "cross_listed|title_words": 1.2090466332272283e-295,
+  "has_comment|abstract_words": 1.3109879e-316,
+  "has_comment|author_count": 1.26916e-319,
+  "has_comment|category_count": 8.367587131973347e-300,
+  "has_comment|comment_pages": 4.11539449752696e-144,
+  "has_comment|has_doi": 1.2042465994418296e-27,
+  "has_comment|has_journal_ref": 2.7015483949028025e-27,
+  "has_comment|published_hour_utc": 9.350622e-317,
+  "has_comment|revised": 1.6875426281660448e-24,
+  "has_comment|title_words": 5.6736e-319,
+  "has_doi|abstract_words": 3.2551370298577874e-50,
+  "has_doi|author_count": 6.271905176269572e-51,
+  "has_doi|category_count": 3.422559609736527e-53,
+  "has_doi|comment_pages": 1.0991032481222122e-47,
+  "has_doi|has_journal_ref": 0.0,
+  "has_doi|published_hour_utc": 3.8268122419535083e-50,
+  "has_doi|revised": 0.0,
+  "has_doi|title_words": 1.622041806946993e-50,
+  "has_journal_ref|abstract_words": 1.312394407275464e-49,
+  "has_journal_ref|author_count": 2.5195636442025354e-50,
+  "has_journal_ref|category_count": 1.5265413377533586e-52,
+  "has_journal_ref|comment_pages": 3.8326045377354867e-47,
+  "has_journal_ref|has_doi": 0.0,
+  "has_journal_ref|published_hour_utc": 1.6126906222326235e-49,
+  "has_journal_ref|revised": 0.0,
+  "has_journal_ref|title_words": 6.40711279329196e-50,
+  "large_team|abstract_words": 3.572815723e-315,
+  "large_team|category_count": 6.224156797716256e-302,
+  "large_team|comment_pages": 4.11539449752696e-144,
+  "large_team|has_doi": 3.0202120025143415e-28,
+  "large_team|has_journal_ref": 6.902050008938166e-28,
+  "large_team|published_hour_utc": 1.80770456e-315,
+  "large_team|revised": 4.996537689120222e-25,
+  "large_team|title_words": 1.727833e-317,
+  "night_submission|abstract_words": 8.677800625307408e-241,
+  "night_submission|author_count": 4.894146125127146e-242,
+  "night_submission|category_count": 1.221681330305476e-243,
+  "night_submission|comment_pages": 4.11539449752696e-144,
+  "night_submission|has_doi": 5.265595372107685e-57,
+  "night_submission|has_journal_ref": 2.9273807857799228e-56,
+  "night_submission|revised": 2.5152450112233934e-50,
+  "night_submission|title_words": 1.0295384346751548e-242,
+  "revised|abstract_words": 9.456515323848989e-45,
+  "revised|author_count": 2.033320048689329e-45,
+  "revised|category_count": 2.264549784688423e-47,
+  "revised|comment_pages": 8.756339044564573e-43,
+  "revised|has_doi": 0.0,
+  "revised|has_journal_ref": 0.0,
+  "revised|published_hour_utc": 1.5244262724263508e-44,
+  "revised|title_words": 3.605457791156115e-45,
+  "weekend|abstract_words": 5.2498700440564445e-58,
+  "weekend|author_count": 7.742078339196313e-59,
+  "weekend|category_count": 1.0773581399255402e-61,
+  "weekend|comment_pages": 1.4339950920259435e-54,
+  "weekend|has_doi": 0.0,
+  "weekend|has_journal_ref": 0.0,
+  "weekend|published_hour_utc": 5.676869373853181e-58,
+  "weekend|revised": 0.0,
+  "weekend|title_words": 1.4848428278003275e-58
+ },
+ "records_digest": "af9d482ad43cb25c87904122c8e2fba28216eceaec0d62ef99a80eee4243372d",
+ "test_vector_digest": "daddcd146fd04b7a6fef389a39d58fe224a2020ccf51e00b1281e33b652891c7",
+ "tests": [
+  {
+   "bh": true,
+   "effect": 73.04100772218969,
+   "failures": [],
+   "key": "has_doi|has_journal_ref",
+   "n0": 1929,
+   "n1": 77,
+   "p": 1.1418173076712882e-237,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 73.96373056994818,
+   "failures": [],
+   "key": "has_journal_ref|has_doi",
+   "n0": 1930,
+   "n1": 76,
+   "p": 1.1418173076712882e-237,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.22376795088688117,
+   "failures": [],
+   "key": "cross_listed|author_count",
+   "n0": 687,
+   "n1": 1319,
+   "p": 1.0276824743496527e-16,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.1916793019314572,
+   "failures": [],
+   "key": "large_team|category_count",
+   "n0": 1209,
+   "n1": 797,
+   "p": 1.7608478035801616e-14,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.3234168406402227,
+   "failures": [],
+   "key": "weekend|author_count",
+   "n0": 1916,
+   "n1": 90,
+   "p": 1.657931940351982e-07,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.1223728904609993,
+   "failures": [],
+   "key": "has_comment|category_count",
+   "n0": 808,
+   "n1": 1198,
+   "p": 9.295834348802525e-07,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.2875898863372768,
+   "failures": [],
+   "key": "weekend|category_count",
+   "n0": 1916,
+   "n1": 90,
+   "p": 1.1370116881976377e-06,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.1111324467280912,
+   "failures": [],
+   "key": "cross_listed|abstract_words",
+   "n0": 687,
+   "n1": 1319,
+   "p": 4.3107027993802256e-05,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.1034479908758823,
+   "failures": [],
+   "key": "has_comment|title_words",
+   "n0": 808,
+   "n1": 1198,
+   "p": 7.64214422785902e-05,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": -0.36312406445364087,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "has_doi|comment_pages",
+   "n0": 831,
+   "n1": 41,
+   "p": 8.473819682934907e-05,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.3582932692307692,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "has_journal_ref|comment_pages",
+   "n0": 832,
+   "n1": 40,
+   "p": 0.000126582698786942,
+   "significant": false
+  },
+  {
+   "bh": true,
+   "effect": 0.10018140795715635,
+   "failures": [],
+   "key": "has_comment|abstract_words",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.00013849799148401944,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.2704804832149579,
+   "failures": [],
+   "key": "revised|abstract_words",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.0001468421622139707,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.09979005223267978,
+   "failures": [],
+   "key": "large_team|published_hour_utc",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.000149256765668352,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": 0.15076351135273436,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "cross_listed|comment_pages",
+   "n0": 236,
+   "n1": 636,
+   "p": 0.0006142582660350567,
+   "significant": false
+  },
+  {
+   "bh": true,
+   "effect": 0.22519425726947118,
+   "failures": [],
+   "key": "revised|category_count",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.0008648413937584025,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 2.904386849369411,
+   "failures": [],
+   "key": "has_comment|has_doi",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.0008976027996533891,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.2228115625852195,
+   "failures": [],
+   "key": "has_journal_ref|abstract_words",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.0009692539326071337,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 2.613679564951487,
+   "failures": [],
+   "key": "has_comment|has_journal_ref",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.0026364140812776393,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.07569649911568788,
+   "failures": [],
+   "key": "has_comment|author_count",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.003702145266790632,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.07361455748552526,
+   "failures": [],
+   "key": "large_team|title_words",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.00498120951628027,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": -0.18140749867032913,
+   "failures": [],
+   "key": "has_doi|abstract_words",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.006869149085450149,
+   "significant": true
+  },
+  {
+   "bh": true,
+   "effect": 0.1572243205213657,
+   "failures": [],
+   "key": "has_doi|title_words",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.01853095431042016,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": -0.06483402489626555,
+   "failures": [],
+   "key": "night_submission|author_count",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.030341427192222572,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": 1.8347894891922223,
+   "failures": [],
+   "key": "cross_listed|revised",
+   "n0": 687,
+   "n1": 1319,
+   "p": 0.03117198662279438,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": 0.1327882161911389,
+   "failures": [],
+   "key": "weekend|title_words",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.0321188163871412,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": -0.1295813036418464,
+   "failures": [],
+   "key": "weekend|published_hour_utc",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.037231323096830256,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": -0.05178642406958267,
+   "failures": [],
+   "key": "large_team|abstract_words",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.04936468962886497,
+   "significant": true
+  },
+  {
+   "bh": false,
+   "effect": 0.16531841652323576,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "weekend|comment_pages",
+   "n0": 830,
+   "n1": 42,
+   "p": 0.07028514891755491,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -1.7754653075004634,
+   "failures": [],
+   "key": "night_submission|has_doi",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.07699291721066942,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 3.430758524704245,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "weekend|revised",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.07879958267194365,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.11790973547859296,
+   "failures": [],
+   "key": "has_journal_ref|title_words",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.0792681614231452,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -3.9215686274509802,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "revised|has_journal_ref",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.09594569555054491,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -3.5233160621761654,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "has_journal_ref|revised",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.09594569555054504,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.10458281997939856,
+   "failures": [],
+   "key": "has_doi|published_hour_utc",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.11865746970489352,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.039060732569444756,
+   "failures": [],
+   "key": "cross_listed|published_hour_utc",
+   "n0": 687,
+   "n1": 1319,
+   "p": 0.15000616365491676,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.08723987262089905,
+   "failures": [],
+   "key": "has_doi|category_count",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.1706740209727066,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -1.1643124080894753,
+   "failures": [],
+   "key": "large_team|has_doi",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.18410967187206137,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.03542490280001309,
+   "failures": [],
+   "key": "night_submission|category_count",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.21602139839303872,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -2.174600930432968,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "has_doi|revised",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.30113101118469837,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -2.450980392156863,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "revised|has_doi",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.30113101118469837,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.030362063144596663,
+   "failures": [],
+   "key": "night_submission|abstract_words",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.3143617883440678,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.06168530133624217,
+   "failures": [],
+   "key": "has_journal_ref|category_count",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.33571665940553863,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.8035066925784053,
+   "failures": [],
+   "key": "cross_listed|has_doi",
+   "n0": 687,
+   "n1": 1319,
+   "p": 0.37406634515069087,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.06269349845201244,
+   "failures": [],
+   "key": "revised|title_words",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.37644261848522526,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.02371895253892009,
+   "failures": [],
+   "key": "cross_listed|title_words",
+   "n0": 687,
+   "n1": 1319,
+   "p": 0.38023887496805236,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -1.6399907214103453,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "weekend|has_journal_ref",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.42578981765702295,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.04670711753476953,
+   "failures": [],
+   "key": "has_journal_ref|published_hour_utc",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.48860117857634017,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.02066929133858264,
+   "failures": [],
+   "key": "night_submission|title_words",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.49117106139569744,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.06342379245605057,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "revised|comment_pages",
+   "n0": 837,
+   "n1": 35,
+   "p": 0.5243926532225996,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.026896964153797498,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "night_submission|comment_pages",
+   "n0": 655,
+   "n1": 217,
+   "p": 0.5520751935710824,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.033286940385061525,
+   "failures": [],
+   "key": "weekend|abstract_words",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.5930431984606452,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.4570489210469785,
+   "failures": [],
+   "key": "large_team|has_journal_ref",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.5998136401947698,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.012991950280169862,
+   "failures": [],
+   "key": "has_comment|published_hour_utc",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.620699322720881,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.4365708660678716,
+   "failures": [],
+   "key": "cross_listed|has_journal_ref",
+   "n0": 687,
+   "n1": 1319,
+   "p": 0.6269677522323746,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.45359993901177287,
+   "failures": [],
+   "key": "night_submission|revised",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.6314773369062697,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.027347781217750278,
+   "failures": [],
+   "key": "revised|author_count",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.6988204427026714,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.02557680784741434,
+   "failures": [],
+   "key": "has_doi|author_count",
+   "n0": 1929,
+   "n1": 77,
+   "p": 0.7008560474155394,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.2880212896080925,
+   "failures": [],
+   "key": "has_comment|revised",
+   "n0": 808,
+   "n1": 1198,
+   "p": 0.7266259940598397,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.34442012175863945,
+   "failures": [],
+   "key": "night_submission|has_journal_ref",
+   "n0": 1524,
+   "n1": 482,
+   "p": 0.729935805645028,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.6344235676177222,
+   "failures": [
+    "c2 fewer than 10 events or non-events in a group"
+   ],
+   "key": "weekend|has_doi",
+   "n0": 1916,
+   "n1": 90,
+   "p": 0.759480757997146,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.21171203427244253,
+   "failures": [],
+   "key": "large_team|revised",
+   "n0": 1209,
+   "n1": 797,
+   "p": 0.7976401841111325,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": -0.013567656164633068,
+   "failures": [],
+   "key": "revised|published_hour_utc",
+   "n0": 1938,
+   "n1": 68,
+   "p": 0.8487747698370753,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.005999454595036813,
+   "failures": [],
+   "key": "has_journal_ref|author_count",
+   "n0": 1930,
+   "n1": 76,
+   "p": 0.928646166264704,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": 0.0022946438945044,
+   "failures": [
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "large_team|comment_pages",
+   "n0": 570,
+   "n1": 302,
+   "p": 0.9554773712640914,
+   "significant": false
+  },
+  {
+   "bh": false,
+   "effect": null,
+   "failures": [
+    "c1 group smaller than 30",
+    "c4 outcome missing for more than half the corpus"
+   ],
+   "key": "has_comment|comment_pages",
+   "n0": 0,
+   "n1": 872,
+   "p": null,
+   "significant": false
+  }
+ ],
+ "vector_repeats_previous": false
+}
