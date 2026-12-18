@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-17 (s305)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-18 (s306)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -15,6 +15,8 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 **304, state 2** (P190, P191 **failed**, P192 held): the AM22 supplement's text cites **116** estimates (**90** clauses) behind the 12; Data S1 refused (403). From an observed record **5**; an observation among the lines behind **6** thresholds, in **5** only the floor (AMOC, boreal at 1.4; **overstated**, 305). The 2022 ranges narrower than the estimates **9**, coincide **2**, wider **1** (reefs): the Finding, **corrected at 305**. Studio's 1.4°C: two attributions, one source unlisted.
 
 **305, check 105** (blind readers, κ **0.93**; P193 held, P194, P195 **failed**). On estimates of each element's **defined change** alone the 2022 range is narrower **2**, wider **3**, none **3** (**corrects 304's 9**, which counted retreats, thaws, warning signs). Observed lines see a sign **11**, a "no" **2**, the change **0**; set a number **2** (reefs, Greenland). Calls **38**: range **24**, state **14**, early warning **1** (Subpolar Gyre, 14th century). Estimates **118**; readers **131** (splits by horizon, a rule left open).
+
+**306, reading 106 + paper — PRESENTED, the sixteenth paper** (`presentations/cycle-021/paper.md`; **6 of 12** held). The report states the present warming in **8** passages, credited **5** ways, **3** for the 1.4°C (corrects our 12-05 answer to the Studio). WAIS's interglacial line: its three works date a sector's loss or a modelled collapse, none a collapse from a record; WAIS stays wider. **Thresholds are placements on models and the past; crossings are read off ranges, not detected.** Lit.: Armstrong McKay & Constantino 2026 (ERL 21, 171004); Ritchie et al. 2026 (ERL 21, 043001); Pearce-Kelly et al. 2025 (ESD 16, 275), passages in `literature106.json`.
 
 ### Cycle 020 (11-28) — step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
@@ -36,15 +38,15 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 017 (11-19) — step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
 
-**283–287, studies 85–86, check 87, readings 88–89 — PRESENTED, the twelfth paper** (`presentations/cycle-017/paper.md`, work `artifacts/cycle-017/what-the-house-did-unasked/`; **7 of 12** held). 17 Git-decidable instructions: **8,073** items, **156** broken, all limits (**11.3 %**); prohibitions **0 of 6,654**; seen rules get struck. Decision log (κ **0.55**): **88** deeds; seer, of 55: architect **24**, machines **19**, outside **0**. Mendings in the architect's name **75 of 77**; Git joins **60** to their deed (corrects 286). **The record outlives the models, not who acted.** Lit.: Horikawa `arXiv:2610.36229`.
+**283–287 — PRESENTED, the twelfth paper** (`presentations/cycle-017/paper.md`; **7 of 12**). 8,073 items, **156** broken, all limits; prohibitions **0 of 6,654**. Seer of 55 deeds: architect **24**, machines **19**, outside **0**. **The record outlives the models, not who acted.**
 
 ### Cycle 016 (11-16) — step 4: *what do frontier safety evaluations test for and establish about control, who set passing, which results can outsiders check?*
 
-**278–282, studies 80–84 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`; **7 of 12** held). *International AI Safety Report 2026*: **48** tests; rerunnable **28** (check 84 **corrects 82**); holding the cited result **12**, runnable today **2**. Control tests **16**: outsiders check *can*, makers hold *would*. Pass marks **4**, maker-set, **none on conduct**. Lit.: STREAM `arXiv:2508.09853`.
+**278–282 — PRESENTED, the eleventh paper** (`presentations/cycle-016/paper.md`; **7 of 12**). **48** tests; rerunnable **28**, runnable today **2**. Outsiders check *can*, makers hold *would*; pass marks **none on conduct**.
 
 ### Cycle 015 (11-15) — step 3: *what does the public record of AI incidents show about where control fails, who wrote each entry, and which failures has a public body acted on?*
 
-**273–277, studies 75–78, checks 77 and 79 — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`, work `artifacts/cycle-015/what-harm-is-on-record/`; **4 of 12** held). AIID **1,803** incidents; first report press **92.1 %**, public body **2.1 %**, maker **1.3 %**. Public act in **60 of 176** tagged responses (**corrects 76**), **30 concluded, 30 opened** (**corrects 77**). Maker first reports of 2026: **9**, two makers reporting their own models acting against instructions.
+**273–277 — PRESENTED, the tenth paper** (`presentations/cycle-015/paper.md`; **4 of 12**). AIID **1,803**; first report press **92.1 %**, public body **2.1 %**. Public act in **60 of 176** tagged responses.
 
 ### Cycle 014 (11-12) — step 2: *where between chip and running model has a public body stopped, delayed or conditioned AI compute, and whose public?*
 
