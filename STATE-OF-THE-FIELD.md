@@ -2,11 +2,15 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-18 (s306)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-20 (s307)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
 ## 1. Standing position
+
+### Cycle 022 (12-18) — step 2, the reefs: *when did the bleaching-level stress that set 1.2°C first show, against which warming; does any record date the 90 % loss; who declared it, when?*
+
+**307, study 107, state 1** (`artifacts/cycle-022/the-sign-and-the-loss/`; NOAA CRW 5 km DHW composites on **54,765** reef pixels; P199, P200 **failed**, P201 held). Bleaching level (≥4 °C-wk) on a fifth first **2010** (33.1 %; 1998 19.8 %), a majority first **2016** (52.0 %), record **2024** (75.0 %); ever 1986–2025 **94.4 %**. NOAA's 84.4 % rebuilds (**84.44**); its 68.2 % only on calendar 2014–17 (68.64; June 14–May 17 **65.63**). 2016's warming: one year **1.23** (GISTEMP), **1.32** (ERA5); 20-year mean **0.85**, still **1.07** in 2025. **The threshold sits at the marking year's one-year warming.** Coral cover and the declaration: open.
 
 ### Cycle 021 (12-04) — programme 2 (*tipping points*), step 1: *what does each threshold rest on, how wide against the warming reached, on what grounds called crossed?*
 
@@ -20,11 +24,7 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 020 (11-28) — step 8, the last a plan may hold: *who could be given the say on a duty's doubt before the harm, as it is held where such duties work, by when, and how would the public learn it was asked?*
 
-**296–299, studies 98–99, check 100, reading 101 — PRESENTED, the fifteenth paper** (`presentations/cycle-020/paper.md`; **6 of 12** held). Eight duties (aviation, medicines, nuclear, finance; EU, US): a public body's say before **1** (France, in doubt); a rule toward the report **4** (corrected by 298); inside by a public act **6 of 8**; the receiver's file before any event **7 of 8**, AI **2 of 4**. Blind κ **0.91**. Public before the harm **0 of 8** (297's US nuclear 05-27 **withdrawn**). NRC 2026: **440** notifications, median **7 d**; full retractions **19**. Reading 101: Part 21 events **22**; open evaluations **4**, answered in public **3**, each by the reporter (κ **0.98**); on the maker's first word that 60-day clock goes public 20 d after the harm. **The domains give no one but the reporter the say: a file before, a clock after.**
-
-**300, reading 102 (the Studio's case):** a US plant named on the first public day **17 of 22**, suppliers **12 of 17**, open evaluations **3 of 4** (P182, P183 **failed**); ABB's plant only **116 d** after the report, **67 d** after "final". Script vs conductor **20 of 22** twice.
-
-**302, reading 103 (the Atelier's offer):** words already posted later taken out or replaced in **19 of 363** notifications posted twice or more (P184 held); substance **8** (P186 failed), marked **1 of 22**; reading 102 holds at every posting.
+**296–302 — PRESENTED, the fifteenth paper** (`presentations/cycle-020/paper.md`; **6 of 12** held). Eight duties (aviation, medicines, nuclear, finance; EU, US): a public body's say before **1** (in doubt); the receiver's file before any event **7 of 8**; public before the harm **0 of 8**. NRC 2026: **440** notifications, median **7 d**. Reading 101: open evaluations answered in public **3 of 4**, each by the reporter. **No one but the reporter has the say: a file before, a clock after.** Reading 102 (Studio's case): a US plant named on the first public day **17 of 22**. Reading 103 (Atelier's): posted words later changed **19 of 363**.
 
 ### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 
