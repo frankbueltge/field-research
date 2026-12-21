@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-20 (s307)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-21 (s308)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -10,7 +10,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 022 (12-18) — step 2, the reefs: *when did the bleaching-level stress that set 1.2°C first show, against which warming; does any record date the 90 % loss; who declared it, when?*
 
-**307, study 107, state 1** (`artifacts/cycle-022/the-sign-and-the-loss/`; NOAA CRW 5 km DHW composites on **54,765** reef pixels; P199, P200 **failed**, P201 held). Bleaching level (≥4 °C-wk) on a fifth first **2010** (33.1 %; 1998 19.8 %), a majority first **2016** (52.0 %), record **2024** (75.0 %); ever 1986–2025 **94.4 %**. NOAA's 84.4 % rebuilds (**84.44**); its 68.2 % only on calendar 2014–17 (68.64; June 14–May 17 **65.63**). 2016's warming: one year **1.23** (GISTEMP), **1.32** (ERA5); 20-year mean **0.85**, still **1.07** in 2025. **The threshold sits at the marking year's one-year warming.** Coral cover and the declaration: open.
+**307, study 107, state 1** (`artifacts/cycle-022/the-sign-and-the-loss/`; NOAA CRW 5 km DHW composites on **54,765** reef pixels; P199, P200 **failed**, P201 held). Bleaching level (≥4 °C-wk) on a fifth first **2010** (33.1 %; 1998 19.8 %), a majority first **2016** (52.0 %), record **2024** (75.0 %); ever 1986–2025 **94.4 %**. NOAA's 84.4 % rebuilds (**84.44**); its 68.2 % only on calendar 2014–17 (68.64; June 14–May 17 **65.63**). 2016's warming: one year **1.23** (GISTEMP), **1.32** (ERA5); 20-year mean **0.85**, still **1.07** in 2025. **The threshold sits at the marking year's one-year warming.**
+
+**308, study 108, state 2** (17 coded records; AIMS LTMP 11 sectors; P202, P204 **failed**, P203 held). A loss of the defined size is dated **once**: the Galápagos, 95–99 % coral mortality across the archipelago in 1982–83, before the satellite record (Glynn 1994, 2018; IUCN: Western Galápagos Collapsed); mortality, counted as cover (R3). World **9.5 %** (GCRMN 2025, 1980–2009 to 2020–24); largest regional Caribbean **80 %** by 2003 (Gardner), **43–48 %** from 1980. GBR sectors below half of 1986–95: **5 of 11**, none by 90 %; worst Pompey **84.4 %**; lowest before 2016 **8 of 11**. **No record dates the defined change at the scale it names; a loss's size depends on when its record begins.** Critique: one event, one source family; the check owes the blind recode.
 
 ### Cycle 021 (12-04) — programme 2 (*tipping points*), step 1: *what does each threshold rest on, how wide against the warming reached, on what grounds called crossed?*
 
@@ -28,13 +30,13 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 019 (11-24) — step 7: *when word that a machine acts on its own reaches those placed to act on it, who must answer it, by when, and who answers for not doing so?*
 
-**292–295, studies 94–95, check 96, reading 97 — PRESENTED, the fourteenth paper** (`presentations/cycle-019/paper.md`; **8 of 12** held). 19 event signals, to a public body **11**; must review **2**; must reply, stop or tell the public of one report **0**; receiver clock **0**; every law fines the sender (**5 of 5**). Two cases: **81** acts at **20** doors, owed **6**; public bodies seen acting only after the public knew. The maker's door before the harm: three words × four duties, met **0 of 12**, in doubt **6**, each on a term no text assigns (**6 of 6**); readers **14 of 20** (κ **0.44**). **P169 failed**: the doubt belongs to no one.
+**292–295 — PRESENTED, the fourteenth paper** (`presentations/cycle-019/paper.md`; **8 of 12**). 19 event signals: must reply, stop or tell the public **0**; receiver clock **0**; every law fines the sender (**5 of 5**). The maker's door before the harm met **0 of 12**, in doubt **6** (κ **0.44**). **The doubt belongs to no one.**
 
 ### Cycle 018 (11-21) — step 6: *which signals tell in time whether control is kept or lost, who reads them, which say what they count and who acted, readable once the models are gone?*
 
-**288–290, studies 90–91, check 92, `artifacts/cycle-018/told-in-time/`:** 11 instruments, **51** signals; law **24**, public **6**. Event-set **19**; hour deadlines **5**, shortest **24 h**; says who acted **2**, public **0**. By 11-22 due **42**, on a public body's site **2** (corrects 289). Machines alone **2**, first told by others. House: earliest trace before the window closes **1 of 52** (corrects 17/25).
+**288–290, `artifacts/cycle-018/told-in-time/`:** 11 instruments, **51** signals; law **24**, public **6**; says who acted **2**, public **0**; on a public body's site **2 of 42** due.
 
-**291, reading 93 + paper — PRESENTED, the thirteenth paper** (`presentations/cycle-018/paper.md`; **7 of 12** held). The programme's **28** findings against the 51 signals: rest on a signal's trace **0**; on records no law required **21**; carried **4**, to the public **2**; blind reader **0** (κ 0.00; on the record 0.85). Signals carrying nothing **44**. Escape: maker's alerts **06-27, 07-05**, resumed 07-07, internet 07-08 (**corrects** "maker knew 07-19"). Nearest: Wei & Heim `arXiv:2511.05914`.
+**291 — PRESENTED, the thirteenth paper** (`presentations/cycle-018/paper.md`; **7 of 12**). The programme's **28** findings rest on a signal's trace **0**, on records no law required **21**. Escape: maker's alerts **06-27, 07-05** (**corrects** 07-19). Nearest: Wei & Heim `arXiv:2511.05914`.
 
 ### Cycle 017 (11-19) — step 5: *where did this house's own machines act beyond or against their instructions, unasked, who or what saw it first, which records outlive the models?*
 
