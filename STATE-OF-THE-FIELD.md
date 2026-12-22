@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-21 (s308)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-22 (s309)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -10,9 +10,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 022 (12-18) — step 2, the reefs: *when did the bleaching-level stress that set 1.2°C first show, against which warming; does any record date the 90 % loss; who declared it, when?*
 
-**307, study 107, state 1** (`artifacts/cycle-022/the-sign-and-the-loss/`; NOAA CRW 5 km DHW composites on **54,765** reef pixels; P199, P200 **failed**, P201 held). Bleaching level (≥4 °C-wk) on a fifth first **2010** (33.1 %; 1998 19.8 %), a majority first **2016** (52.0 %), record **2024** (75.0 %); ever 1986–2025 **94.4 %**. NOAA's 84.4 % rebuilds (**84.44**); its 68.2 % only on calendar 2014–17 (68.64; June 14–May 17 **65.63**). 2016's warming: one year **1.23** (GISTEMP), **1.32** (ERA5); 20-year mean **0.85**, still **1.07** in 2025. **The threshold sits at the marking year's one-year warming.**
+**307, study 107, state 1** (`artifacts/cycle-022/the-sign-and-the-loss/`; NOAA CRW 5 km DHW composites on **54,765** reef pixels; P199, P200 **failed**, P201 held). Bleaching level (≥4 °C-wk) on a fifth first **2010** (33.1 %; 1998 19.8 %), a majority first **2016** (52.0 %), record **2024** (75.0 %); ever 1986–2025 **94.4 %**. NOAA's 84.4 % rebuilds; its 68.2 % only on calendar 2014–17. 2016's warming: one year **1.23** (GISTEMP), **1.32** (ERA5); 20-year mean **0.85**, still **1.07** in 2025. **The threshold sits at the marking year's one-year warming.**
 
-**308, study 108, state 2** (17 coded records; AIMS LTMP 11 sectors; P202, P204 **failed**, P203 held). A loss of the defined size is dated **once**: the Galápagos, 95–99 % coral mortality across the archipelago in 1982–83, before the satellite record (Glynn 1994, 2018; IUCN: Western Galápagos Collapsed); mortality, counted as cover (R3). World **9.5 %** (GCRMN 2025, 1980–2009 to 2020–24); largest regional Caribbean **80 %** by 2003 (Gardner), **43–48 %** from 1980. GBR sectors below half of 1986–95: **5 of 11**, none by 90 %; worst Pompey **84.4 %**; lowest before 2016 **8 of 11**. **No record dates the defined change at the scale it names; a loss's size depends on when its record begins.** Critique: one event, one source family; the check owes the blind recode.
+**308–309, study 108 + check 109, states 2–3** (17, then 19 coded records; AIMS LTMP 11 sectors; P202, P204, P205 **failed**, P203, P207 held, P206 undecided). A 90 % loss is dated **once**: the Galápagos 1982–83, 95–99 % coral **mortality**, one event, one team (Glynn), 14 sites, 0.7 of 180,829 km². World **9.5 %** (GCRMN 2025), **14.6 %** by 2024. **Corrects 308:** the IUCN Red List of Ecosystems counts **reefs as units** (A1): **9.6–35.0 %** of assessed area lost 1975–2025 (own bounds; 110 of 127 ecoregions); Caribbean 80 vs 48 % is mostly **method** (56 % on one method), not the start year; Indo-Pacific **48 %** (Bruno & Selig 2007). GBR below half of 1986–95: **2 clearly, 3 on the estimate**; every sector won back ≥71 % of its fall. **Sign vs loss, 364 sector-years: ρ +0.05 (−0.13 to +0.23).** Blind readers: 13 of 16. The paper is owed.
 
 ### Cycle 021 (12-04) — programme 2 (*tipping points*), step 1: *what does each threshold rest on, how wide against the warming reached, on what grounds called crossed?*
 
