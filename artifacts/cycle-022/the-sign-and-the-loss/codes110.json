@@ -370,6 +370,20 @@
    "year": 2000,
    "share": 27,
    "definition_read": false,
+   "corrected_2026_12_23": {
+    "by": "the Atelier (ho-2026-12-22-atelier-3), checked at the source in session 311",
+    "destroyed_before_1998": 11,
+    "destroyed_in_1998_temporary": 16,
+    "comparable_with_2004_and_2008": 11,
+    "source": "https://icriforum.org/wp-content/uploads/2019/12/gcrmn2000.pdf",
+    "sha256": "ca603731ca5a4397c735a5c5bd5d32268540d0f90dad560a4bc853b6b89ee174",
+    "quotes": [
+     "Already the world has lost 11% of coral reefs and a further 16% are not fully functional.",
+     "The losses in 1998 should be regarded as temporary, as many of these reefs should recover",
+     "The number of reefs in the destroyed column has increased from 11% in 2000 (report of 2004)"
+    ],
+    "rule_for_destroyed": "none stated in the table of 2000"
+   },
    "quotes": [
     {
      "doc": "WRI00",
