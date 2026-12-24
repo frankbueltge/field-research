@@ -1,8 +1,8 @@
 {
  "reader": "C",
  "routes": [
-  "Parallel web search: AMOC collapse year / tipping time",
-  "Tavily search: RAPID extrapolation; forecasting questions; national assessments; transport-trend collapse",
+  "Web search: AMOC collapse year / tipping time",
+  "Web search: RAPID extrapolation; forecasting questions; national assessments; transport-trend collapse",
   "arXiv search: AMOC AND collapse/tipping AND year terms",
   "OpenAlex API: keyword searches and citers of Ditlevsen 2023",
   "Zenodo API (RAPID+collapse); Semantic Scholar (rate-limited, nothing)",

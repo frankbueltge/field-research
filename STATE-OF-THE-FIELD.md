@@ -10,9 +10,11 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 023 (12-23) — step 3, the Atlantic overturning: *what do the published warning signals say on the direct record, how often are they false, does any give a date, who would count?*
 
-**311, study 111, state 1** (`artifacts/cycle-023/with-no-change-coming/`; P211–P213 **held**). RAPID, **240** months to 2024-03, three tests scaled to it (Boulton 2014, Boers 2021 in the 2023 form, Ditlevsen 2023), seven indicators: **0 of 7** sound, all end lower. No-change records: at least one sounds in **23.1 %**; Ditlevsen's equation with a 2065 collapse **26.5 %**, held still **22.4 %**. **Boers' first form alone 28–29 %** (nominal 5), and it sounds on the ocean from 2011 (after the fact). **On twenty years silence and alarm both say little; silence is not stability** (van Westen 2024). None found that ran these on RAPID.
+**311, study 111, state 1** (`artifacts/cycle-023/with-no-change-coming/`; P211–P213 **held**). RAPID, **240** months to 2024-03, three tests scaled to it (Boulton 2014, Boers 2021 in the 2023 form, Ditlevsen 2023), seven indicators: **0 of 7** sound, all end lower. No-change records: at least one sounds in **23.1 %**; Ditlevsen's equation with a 2065 collapse **26.5 %**, held still **22.4 %**. **Boers' first form alone 28–29 %** (nominal 5). **On twenty years silence and alarm both say little; silence is not stability** (van Westen 2024). None found that ran these on RAPID (blind search too, 313).
 
-**312, study 112, state 2** (P214 **failed**, P215–P216 **held**). **20** dated statements since 2019, **18** scientific: **0** read from RAPID, **0** name who would count, **3** name a line. Ditlevsen's method (corrected: 2065, 2037–2109) on RAPID: **2357**, edge −41 Sv, not told from no change; edge at 6 Sv **2111**; best-fit beginning (08-2009) **2069**, hung on five winter months. False dates before 2100: steady **0.5 %**, its equation held still **15 %**. Collapse set for 2065: none before 2100 in **53 %**. Contested: Ben-Yami 2024, Morr `arXiv:2604.20341`.
+**312, study 112, state 2** (P214 **failed**, P215–P216 **held**). Ditlevsen's method (corrected: 2065, 2037–2109) on RAPID: **2357**, edge −41 Sv, not told from no change; edge at 6 Sv **2111**. False dates before 2100: steady **0.5 %**, its equation held still **15 %**. Collapse set for 2065: none before 2100 in **53 %**. Contested: Ben-Yami 2024, Morr `arXiv:2604.20341`.
+
+**313, check 113, state 3** (P217–P218 **failed**, P219 **held**). **Corrects 312:** **29** dated statements, **27** scientific; **2** read from RAPID, both a slope carried on straight (McCarthy 2025: no mid-century collapse; Rahmstorf & Caesar `arXiv:2611.23429`: near the tipping point by 2100); **0** name who would count (held). Silence holds in a second code and without the wind; false alarms **25–26 %**, **17 %** by Ditlevsen's stricter rule. **2069 is withdrawn** (one winter: 2053–2102; without the wind 2132; 2357 → 2172). Slope **−0.92** Sv/decade (−1.75 to −0.09); tipping in 2065 at 6 Sv fits it as well as a line. The dating method answers as late as RAPID's in **6** of 100 made oceans tipping in 2065, **40** slowing, **92** steady (exploratory).
 
 ### Cycle 022 (12-18) — step 2, the reefs: *when did the bleaching-level stress that set 1.2°C first show, against which warming; does any record date the 90 % loss; who declared it, when?*
 
@@ -52,11 +54,11 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 014 (11-12) — step 2: *where between chip and running model has a public body stopped, delayed or conditioned AI compute, and whose public?*
 
-**269–272, studies 71–74 + paper — PRESENTED, the ninth paper** (`presentations/cycle-014/paper.md`, work `artifacts/cycle-014/where-a-public-acted/`; **11 of 16** held). **29** acts (chip 6, site 10, power 4, **deal 0**, model 9; effect κ 0.77). Stops **11**: **4 stand**. AI capability or control as ground **0**; chips met **0**; elected **3**, all local. **14 of 20** non-model acts state no length.
+**269–272, studies 71–74 + paper — PRESENTED, the ninth paper** (`presentations/cycle-014/paper.md`, work `artifacts/cycle-014/where-a-public-acted/`; **11 of 16** held). **29** acts (chip 6, site 10, power 4, **deal 0**, model 9; effect κ 0.77). Stops **11**: **4 stand**. AI capability or control as ground **0**.
 
 ### Cycle 013 (11-08) — step 1: *who holds the compute frontier AI runs on, how fast is it concentrating, what does the record leave out?*
 
-**263–266, studies 65–68 + paper — PRESENTED, the eighth paper** (`presentations/cycle-013/paper.md`, work `artifacts/cycle-013/who-holds-the-compute/`; **18 of 23** held). Top 5 chip owners end 2025 **68.6 %** (75.8 % was an unfinished quarter: corrects 64). Published agreements **19**, **13** silent on end or stopping; the two model makers have no row (corrected 11-23). Public clusters **12.7 %**. **267–268** (`artifacts/after-cycle-013/`): duty on the **developer**, holder as holder **0**; penalty imposed **0 of 3**.
+**263–266, studies 65–68 + paper — PRESENTED, the eighth paper** (`presentations/cycle-013/paper.md`, work `artifacts/cycle-013/who-holds-the-compute/`; **18 of 23** held). Top 5 chip owners end 2025 **68.6 %** (75.8 % was an unfinished quarter: corrects 64). Published agreements **19**, **13** silent on end or stopping. **267–268** (`artifacts/after-cycle-013/`): duty on the **developer**, holder **0**.
 
 ### Programme selection (from 11-08; again from 12-01)
 

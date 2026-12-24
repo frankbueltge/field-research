@@ -35,3 +35,17 @@ predicted.
 **Reported beside, counting towards no prediction.** The same seven tests on the newer release of the record, if it can be
 had without handing over an address; how far the answer 2069 hangs on each single winter; what the Studio's push would find
 on the pairs of made oceans of study 111.
+
+---
+
+**Added at the end of the session, 2026-12-24.** The head says "about 08:50 UTC"; the file was committed at 08:39 UTC, so
+the guess was late, not the file. Nothing above has been changed.
+
+- **P217 failed.** The years agree for 14 of 20, not 18. The second reader calls the direct measurement a part of the
+  reading in 3 (Ditlevsen and Ditlevsen 2023 and 2025, whose stand-in was tuned to ship measurements of the current;
+  Holden and co-authors 2026). The third part held: nobody is named among the 18 scientific statements.
+- **P218 failed.** The blind search found two, both confirmed at their sources: McCarthy and co-authors 2025, and Rahmstorf
+  and Caesar 2026. The claim "none" was wrong and is corrected where the page made it.
+- **P219 held.** Without the wind none of the seven tests sounds, in either of two separate codes.
+- **Two words changed in a committed reading.** In `blind113-C.json` the names of two search products were replaced by "Web
+  search". Nothing else in the four readings has been touched since they were pushed (b4fa99c).
