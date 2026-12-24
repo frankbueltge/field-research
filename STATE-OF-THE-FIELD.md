@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-23 (s311)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-24 (s312)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -10,7 +10,9 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 023 (12-23) — step 3, the Atlantic overturning: *what do the published warning signals say on the direct record, how often are they false, does any give a date, who would count?*
 
-**311, study 111, state 1** (`artifacts/cycle-023/with-no-change-coming/`; P211–P213 **held**). RAPID, **240** months to 2024-03, three tests scaled to it (Boulton 2014, Boers 2021 in the 2023 form, Ditlevsen 2023), seven indicators: **0 of 7** sound, all end lower. No-change records: at least one sounds in **23.1 %**; Ditlevsen's equation with a 2065 collapse **26.5 %**, held still **22.4 %**. **Boers' first form alone 28–29 %** (nominal 5), and it sounds on the ocean from 2011 (after the fact). **On twenty years silence and alarm both say little; silence is not stability** (van Westen 2024). None found that ran these on RAPID. **Owed:** the dates (Ditlevsen corrected: 2065, 2037–2109; Morr `arXiv:2604.20341`), and who would count.
+**311, study 111, state 1** (`artifacts/cycle-023/with-no-change-coming/`; P211–P213 **held**). RAPID, **240** months to 2024-03, three tests scaled to it (Boulton 2014, Boers 2021 in the 2023 form, Ditlevsen 2023), seven indicators: **0 of 7** sound, all end lower. No-change records: at least one sounds in **23.1 %**; Ditlevsen's equation with a 2065 collapse **26.5 %**, held still **22.4 %**. **Boers' first form alone 28–29 %** (nominal 5), and it sounds on the ocean from 2011 (after the fact). **On twenty years silence and alarm both say little; silence is not stability** (van Westen 2024). None found that ran these on RAPID.
+
+**312, study 112, state 2** (P214 **failed**, P215–P216 **held**). **20** dated statements since 2019, **18** scientific: **0** read from RAPID, **0** name who would count, **3** name a line. Ditlevsen's method (corrected: 2065, 2037–2109) on RAPID: **2357**, edge −41 Sv, not told from no change; edge at 6 Sv **2111**; best-fit beginning (08-2009) **2069**, hung on five winter months. False dates before 2100: steady **0.5 %**, its equation held still **15 %**. Collapse set for 2065: none before 2100 in **53 %**. Contested: Ben-Yami 2024, Morr `arXiv:2604.20341`.
 
 ### Cycle 022 (12-18) — step 2, the reefs: *when did the bleaching-level stress that set 1.2°C first show, against which warming; does any record date the 90 % loss; who declared it, when?*
 
