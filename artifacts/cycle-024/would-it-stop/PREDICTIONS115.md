@@ -76,3 +76,22 @@ sign that sounds for ice that would calm down with the climate is not a sign of 
 thing thermometers in frozen ground can show grows louder or quieter as the change it stands for comes near. In Alaska the
 colder boreholes also lie further north, where the air warms faster; the Alps have no such gradient, which is why both are
 asked.
+
+---
+
+*Added 2026-12-24, after the results. Nothing above has been changed.*
+
+**The clock.** The header says about 16:15 UTC; the commit that pushed this file (77a3421) is dated 15:33 UTC. The commit is right.
+
+**Verdicts** (`results115.json`).
+
+- **P223 held.** Slope of the yearly balance, Gt a year per year, 95 % interval: long West Antarctica −4.0 (−5.8 to −2.3), long
+  Greenland −5.9 (−9.0 to −2.8); weighed West Antarctica −0.9 (−6.6 to +4.9), weighed Greenland +2.8 (−4.5 to +10.1).
+- **P224 held.** 98.4 % for West Antarctica, 92.3 % for Greenland. A weak test: once the long records had sounded, ice fitted to them
+  was nearly bound to sound. At the weak end of the fitted sensitivity's 95 % interval the shares are 51 % and 28 %, the second below the bar.
+- **P225 held.** Alaska +0.93 (0.73 to 0.99, 15 boreholes), Swiss Alps +0.65 (0.21 to 0.91, 20 boreholes). With the 2026 edition of the
+  Swiss data, found afterwards: +0.63.
+
+**Not predicted, computed after the results were seen:** the years a record needs after a stop of the warming; the weak end of the
+sensitivity; how often twenty-four weighed years would sound had the loss gone on growing; the Schilthorn boreholes; the ages of the records.
+**Fixed above and not carried out:** a test for warming that speeds up in the boreholes; only the curvature of each series is in the results.
