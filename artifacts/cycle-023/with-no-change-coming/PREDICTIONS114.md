@@ -59,3 +59,17 @@ Studio's oceans, which follow the 2023 equation with its own numbers (`reference
 
 **Why these.** P220 can take a sentence out of the answer of this work. P221 and P222 ask what the paper has to say about
 "in time": a test that sounds for every flow that answers more slowly warns of the slowing, not of an end.
+
+---
+
+**Added at the end of the session, 2026-12-24.** Nothing above has been changed.
+
+- **P220 held.** 13.9 of 100 repaired tipping oceans get an answer as late as the Atlantic's, or none. Check 113 had 6.5
+  from oceans with too long a memory. The sentence stays in the answer of the work, at half its strength and corrected.
+- **P221 held.** Weakening alone sounds between 1.9 points below and 1.4 points above the steady oceans, at all five
+  readings.
+- **P222 held, and was a weak test.** 80.0 against 56.0 of 100, a ratio of 1.43. Only 30 of the 2,000 tipping oceans were
+  still running in March 2054, and once more than half of the slowing ones sound, nothing can sound twice as often. The
+  readings of 2034 and 2044 are the ones to look at; no prediction covers them.
+- **The first run was stopped and begun again.** It would have broken off at 2064, where no tipping ocean is left to
+  read. A guard for that case was added; seeds, settings and the counts already seen are the same.
