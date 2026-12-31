@@ -44,7 +44,7 @@ def by_month():
         for how in ("means", "lines"):
             s = [q["sound"] for q in m[how]]; n = sum(map(sum, s)); calm = made[k]["calm"][how]
             assert sum(calm["readings"]) == made["made"]
-            out[name][how] = {"sound": s, "readings": n, "months_with_any": sum(any(q) for q in s), "chance_of_as_many": round(sum(calm["readings"][n:]) / made["made"] * 100, 1), "chance_in_one_month": calm["any_in_one_month"]}
+            out[name][how] = {"sound": s, "readings": n, "months_with_any": sum(any(q) for q in s), "no_alarm_line": [sum(v is None for v in q["value"]) for q in m[how]], "chance_of_as_many": round(sum(calm["readings"][n:]) / made["made"] * 100, 1), "chance_in_one_month": calm["any_in_one_month"]}
         go = made[k]["letting go"]["means"]
         out[name].update({"letting_go_in_one_month": go["any_in_one_month"], "letting_go_whole_record": go["whole_record_any"]})
     return out
@@ -92,10 +92,32 @@ f = {k: v for k, v in full.items() if k != "texts"}
 opened = f["counts"]["opened"]
 arctic, south = m["arctic"]["means"]["sound"], m["antarctic"]["means"]["sound"]
 P231 = not any(arctic[8]) and any(any(south[k]) for k in (11, 0, 1))
-out = {"check": 117, "checked": "2026-12-31", "census": c, "full_texts": f, "months": m, "again": seas_again(), "ground": w, "second": second,
+def table():
+    """What the page had said, how it was checked, what came out: every figure from the files above."""
+    q, h, w0, w5, ym = second["sheets"], c["how_long"], w["+0.00"]["sure"], w["-0.05"]["sure"], second["yearly means near 10 m"]
+    waits, runs = [q[k]["years to wait"]["100"] for k in ("west", "greenland")], again["antarctic 2015"]["means"]
+    alone = {t: all(v[t]["sounds"] for k, v in runs.items() if k != "second code") for t in list(runs["117"])}                          # sounds in every run of the first code
+    assert sum(alone.values()) == 3 and sum(v["sounds"] for v in runs["second code"].values()) == 2
+    assert not any(v["sounds"] for run in again["arctic 2025"]["means"].values() for v in run.values())
+    assert set(ym["rose to 0 or above"]) == {"MUR_0499", "SCH_5198", "SCH_5200", "SCH_5318", "TSA_0117"}
+    return [
+        ["Read from the 1970s on, both ice sheets lose ice faster and faster; weighed since 2002, neither does.", "a second program on the same files", "held", f"The same verdict on all four records. The years to wait come out as {waits[0]} and {waits[1]} again."],
+        ["Ice that only follows the warming sounds the same alarm in 98 and 92 of 100 records; at the weak end in 51 and 28.", "a second program, newly made records", "held", f"{q['west']['follows, alarm']} and {q['greenland']['follows, alarm']}; {q['west']['follows weakly, alarm']} and {q['greenland']['follows weakly, alarm']}."],
+        ["A year before the Antarctic sea ice fell, three of seven tests had sounded.", "five other draws of 100,000 copies; a second program", "in part", "Two sound in every run. The third hangs on how strictly its rule is read. So two or three."],
+        ["In the Arctic all seven are silent at the end of 2025.", "the same", "held", f"In every run. But {100 - round(m['arctic']['letting_go_whole_record'])} of 100 made seas about to let go are as silent."],
+        ["18 of 259 sentences say for how long, 10 for whom.", "every sentence read again by two fresh readers, by one rule", "corrected", f"{h['n']} and {c['by_whose_time']['n']} of {c['counted']}. Few before, few now."],
+        ["All these sentences call the ice irreversible.", "the same, with the Atelier's codes", "corrected", f"{c['asks_or_denies']['n']} only ask whether it is, or deny it."],
+        ["No sentence on Greenland alone gives a span.", "the same", "corrected", f"{['None does', 'One does', 'Two do'][c['by_element']['G']['how_long']]}: “several millennia” of rising seas, and “millennia” until the ice is back."],
+        ["Mostly nobody says for how long.", "the full texts of sixty, drawn at random", "held", f"{f['counts']['opened']} could be opened. One of them says for how long, one by whose time."],
+        ["The Schilthorn is the only crossing in a measured record.", f"yearly means near ten metres in all {ym['holes']} such holes of the Swiss network", "corrected", "Tsaté rose above freezing in 2025. At Muragl one thermometer did in 2011, for a few months and without its neighbours; we take that for a fault."],
+        ["Nobody knows whether such ground would freeze again.", f"every winter in the {w['+0.00']['holes']} holes with frozen ground", "in part", f"At 0 °C, after a single open winter in {w0['single']['closed_again']} of {w0['single']['n']} cases, after two or more in {w0['two_or_more']['closed_again'] or 'none'} of {w0['two_or_more']['n']}. At −0.05 °C after two or more in {w5['two_or_more']['closed_again']} of {w5['two_or_more']['n']}. With the warming stopped: nobody knows."],
+        ["The quotations.", "looked up again in their sources, by a script", "held", "All on this page stand word for word. One link was dead and is mended. Our list of sources had named the wrong place for one passage and holds one, not used here, that we could not find again."]]
+
+
+out = {"check": 117, "checked": "2026-12-31", "census": c, "full_texts": f, "months": m, "again": seas_again(), "ground": w, "second": second, "table": table(),
        "verdicts": {"P229": c["P229"]["verdict"], "P230": "held" if len(f["say_for_how_long"]) * 2 < opened else "failed", "P231": "held" if P231 else "failed"}}
 (HERE / "results117.json").write_text(json.dumps({**out, "census": {k: v for k, v in c.items() if k != "rows"}}, ensure_ascii=False, indent=1) + "\n")
-page = {k: out[k] for k in ("census", "full_texts", "months", "ground", "verdicts")} | {"air": {k: {"colder": v["world's air in the best ten years, colder than in 2016 to 2025 by"]} for k, v in second["sheets"].items()}}
+page = {k: out[k] for k in ("census", "full_texts", "months", "ground", "verdicts", "table")} | {"air": {k: {"colder": v["world's air in the best ten years, colder than in 2016 to 2025 by"]} for k, v in second["sheets"].items()}}
 (HERE / "data117.js").write_text("window.DATA117=" + json.dumps(page, ensure_ascii=False, separators=(",", ":")) + ";\n")
 print(out["verdicts"], len(c["rows"]), {k: {a: b for a, b in v.items() if a not in ("rows",)} for k, v in w.items()})
 print({n: {h: {k: v for k, v in m[n][h].items() if k not in ("sound",)} for h in ("means", "lines")} | {k: m[n][k] for k in ("letting_go_in_one_month", "letting_go_whole_record")} for n in ("arctic", "antarctic")})

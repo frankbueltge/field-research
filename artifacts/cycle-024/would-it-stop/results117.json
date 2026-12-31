@@ -370,6 +370,20 @@
     ],
     "readings": 9,
     "months_with_any": 5,
+    "no_alarm_line": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     2,
+     0
+    ],
     "chance_of_as_many": 5.9,
     "chance_in_one_month": [
      18.7,
@@ -499,6 +513,20 @@
     ],
     "readings": 9,
     "months_with_any": 5,
+    "no_alarm_line": [
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0
+    ],
     "chance_of_as_many": 8.9,
     "chance_in_one_month": [
      22.2,
@@ -646,6 +674,20 @@
     ],
     "readings": 16,
     "months_with_any": 7,
+    "no_alarm_line": [
+     2,
+     0,
+     0,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
     "chance_of_as_many": 0.4,
     "chance_in_one_month": [
      21.5,
@@ -775,6 +817,20 @@
     ],
     "readings": 16,
     "months_with_any": 7,
+    "no_alarm_line": [
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     0,
+     0,
+     0,
+     0,
+     2
+    ],
     "chance_of_as_many": 0.4,
     "chance_in_one_month": [
      21.7,
@@ -3105,6 +3161,74 @@
    }
   }
  },
+ "table": [
+  [
+   "Read from the 1970s on, both ice sheets lose ice faster and faster; weighed since 2002, neither does.",
+   "a second program on the same files",
+   "held",
+   "The same verdict on all four records. The years to wait come out as 57 and 84 again."
+  ],
+  [
+   "Ice that only follows the warming sounds the same alarm in 98 and 92 of 100 records; at the weak end in 51 and 28.",
+   "a second program, newly made records",
+   "held",
+   "98.5 and 92.1; 51.7 and 27.7."
+  ],
+  [
+   "A year before the Antarctic sea ice fell, three of seven tests had sounded.",
+   "five other draws of 100,000 copies; a second program",
+   "in part",
+   "Two sound in every run. The third hangs on how strictly its rule is read. So two or three."
+  ],
+  [
+   "In the Arctic all seven are silent at the end of 2025.",
+   "the same",
+   "held",
+   "In every run. But 18 of 100 made seas about to let go are as silent."
+  ],
+  [
+   "18 of 259 sentences say for how long, 10 for whom.",
+   "every sentence read again by two fresh readers, by one rule",
+   "corrected",
+   "23 and 6 of 295. Few before, few now."
+  ],
+  [
+   "All these sentences call the ice irreversible.",
+   "the same, with the Atelier's codes",
+   "corrected",
+   "24 only ask whether it is, or deny it."
+  ],
+  [
+   "No sentence on Greenland alone gives a span.",
+   "the same",
+   "corrected",
+   "Two do: “several millennia” of rising seas, and “millennia” until the ice is back."
+  ],
+  [
+   "Mostly nobody says for how long.",
+   "the full texts of sixty, drawn at random",
+   "held",
+   "22 could be opened. One of them says for how long, one by whose time."
+  ],
+  [
+   "The Schilthorn is the only crossing in a measured record.",
+   "yearly means near ten metres in all 32 such holes of the Swiss network",
+   "corrected",
+   "Tsaté rose above freezing in 2025. At Muragl one thermometer did in 2011, for a few months and without its neighbours; we take that for a fault."
+  ],
+  [
+   "Nobody knows whether such ground would freeze again.",
+   "every winter in the 26 holes with frozen ground",
+   "in part",
+   "At 0 °C, after a single open winter in 4 of 4 cases, after two or more in none of 5. At −0.05 °C after two or more in 2 of 9. With the warming stopped: nobody knows."
+  ],
+  [
+   "The quotations.",
+   "looked up again in their sources, by a script",
+   "held",
+   "All on this page stand word for word. One link was dead and is mended. Our list of sources had named the wrong place for one passage and holds one, not used here, that we could not find again."
+  ]
+ ],
  "verdicts": {
   "P229": "failed",
   "P230": "held",

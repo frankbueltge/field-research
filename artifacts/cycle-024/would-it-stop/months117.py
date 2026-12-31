@@ -48,7 +48,7 @@ def read():
     with ProcessPoolExecutor(WORKERS) as pool:
         for (n, end, how, m), q in pool.map(job_read, jobs):
             out.setdefault(f"{n} {end}", {}).setdefault(how, []).append(q)
-    (OUT / "months.json").write_text(json.dumps(out, separators=(",", ":"), default=lambda v: None if v != v else float(v)) + "\n")
+    (OUT / "months.json").write_text(json.dumps(out, separators=(",", ":"), default=float).replace("NaN", "null") + "\n")   # null: the method of 2023 has no alarm line where neighbouring values of the first window do not go together; it counts as silent
     for k, v in out.items():
         if isinstance(v, dict):
             for how in LEVELS:
