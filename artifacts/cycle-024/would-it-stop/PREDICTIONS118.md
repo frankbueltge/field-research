@@ -52,6 +52,10 @@ faulty stretches it found. The Atelier's two further readings of the sentences (
 - **P233 held.** 37.6 of 100 in West Antarctica, 21.9 in Greenland. The second is close to the line; the second program gives 38.9 and 23.4.
 - **P234 held.** 123 years in West Antarctica, 135 in Greenland. Over seven runs of two programs 118 to 132 and 135 to 152.
 
+**After the critique, not predicted.** "The best case" above is the best case of the speed-up test. The convened reader of the paper showed that a test which compares the shapes
+of the two courses tells sooner. Worked out by `shape118.py` and by a second program (`second_shape118.py`), for a doubling every hundred years: with thirty-year ice about 77 years in
+West Antarctica and 108 in Greenland, if τ is known; if it is not, about 96 and 173. So P234 held as it was fixed, and as a general sentence it is wrong for West Antarctica.
+
 **With τ = 0** the new draws gave 57 and 82 years, not 57 and 84. The search takes the first year at which 80 of 100 is reached, and with 2,000 records
 that moves by two or three years. The page keeps 57 and 84.
 

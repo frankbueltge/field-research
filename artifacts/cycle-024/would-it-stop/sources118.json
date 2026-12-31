@@ -222,6 +222,28 @@
    "passages": [
     "increased subpolar sea surface temperatures (SSTs) north of the sea‐ice edge, are the dominant drivers of Antarctic sea‐ice decline"
    ]
+  },
+  "box2022": {
+   "work": "Box, J. E., Hubbard, A., Bahr, D. B., Colgan, W. T., Fettweis, X., Mankoff, K. D., Wehrlé, A., Noël, B., van den Broeke, M. R., Wouters, B., Bjørk, A. A., Fausto, R. S. (2022). Greenland ice sheet climate disequilibrium and committed sea-level rise. Nature Climate Change 12, 808–813",
+   "doi": "10.1038/s41558-022-01441-2",
+   "read": "abstract only",
+   "file": "abstracts2.json",
+   "passages": [
+    "commits at least 274 ± 68 mm SLR"
+   ],
+   "bytes": 3755,
+   "sha256": "909d59827fa71ef7c23b8aebdd960482a4bd3c2b45ec5c33548d1b409c30ee46"
+  },
+  "price2011": {
+   "work": "Price, S. F., Payne, A. J., Howat, I. M., Smith, B. E. (2011). Committed sea-level rise for the next century from Greenland ice sheet dynamics during the past decade. Proceedings of the National Academy of Sciences 108, 8978–8983",
+   "doi": "10.1073/pnas.1017313108",
+   "read": "abstract only",
+   "file": "abstracts2.json",
+   "passages": [
+    "the majority of sea-level rise from Greenland dynamics during the past decade is yet to come"
+   ],
+   "bytes": 3755,
+   "sha256": "909d59827fa71ef7c23b8aebdd960482a4bd3c2b45ec5c33548d1b409c30ee46"
   }
  },
  "data": {

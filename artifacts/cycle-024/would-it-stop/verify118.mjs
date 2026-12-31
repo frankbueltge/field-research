@@ -8,7 +8,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 
 const here = path.dirname(fileURLToPath(import.meta.url)), read = (f) => JSON.parse(readFileSync(path.join(here, f), "utf8"));
-const LATE = read("data118/late.json"), WARM = read("data118/warming.json").years, SECOND = read("data118/second.json"), CH = read("data118/chance.json"), TSA = read("data118/tsate.json"), KIND = read("data118/kinds.json"), GROUND = read("data118/ground.json"), OLDG = read("data117/ground.json"), R115 = read("results115.json"), R = read("results118.json"), AGAIN = read("data117/again.json");
+const LATE = read("data118/late.json"), WARM = read("data118/warming.json").years, SECOND = read("data118/second.json"), CH = read("data118/chance.json"), TSA = read("data118/tsate.json"), KIND = read("data118/kinds.json"), SHAPE = read("data118/shape.json").sheets, SHAPE2 = read("data118/shape_second.json"), GROUND = read("data118/ground.json"), OLDG = read("data117/ground.json"), R115 = read("results115.json"), R = read("results118.json"), AGAIN = read("data117/again.json");
 const PAGE = process.env.PAGE ? path.resolve(process.env.PAGE) : path.join(here, "index.html"), base = pathToFileURL(PAGE).href, shot = process.argv.indexOf("--shot");
 const r0 = (v) => String(Math.round(v)), SHEETS = ["west", "greenland"], TAUS = ["0", "10", "30", "100", "300"], NAME = { west: "West Antarctica", greenland: "Greenland" };
 let checks = 0, failed = 0;
@@ -31,6 +31,11 @@ for (const s of SHEETS) for (const tau of TAUS) {
   if (b.best_case[tau]) eq(`second program, years ${s} ${tau}: ${a.best_case[tau]?.years} and ${b.best_case[tau].first?.total}`, CLOSE(a.best_case[tau].years, b.best_case[tau].first.total, tau === "100" ? 50 : 10), true);      // the page says: a few years apart, decades apart at a hundred
 }
 const RUNS = (s, tau) => [C(s, 2026, 100).best_case[tau].years, SECOND.sheets[s].best_case[tau].first.total, ...Object.values(SECOND.more_seeds).map((q) => q[s].years[tau]), SECOND.with_the_other_formula_for_the_autocorrelation[s].years[tau]], ends = (s, tau) => [Math.min(...RUNS(s, tau)), Math.max(...RUNS(s, tau))];
+// the better test: the middle of our five runs, and the second program within the spread the page names
+const PACES = ["50", "100", "200"], better = (s, tau, d) => (tau === "unknown" ? SHAPE[s].does_not_know[d] : SHAPE[s].knows[tau][d])[1], theirs = (s, tau, d) => [SHAPE2, ...Object.values(SHAPE2.more_seeds)].map((q) => (tau === "unknown" ? q[s].does_not_know[d] : q[s].knows[tau][d]));
+const APART = Math.max(...SHEETS.flatMap((s) => [...TAUS, "unknown"].flatMap((tau) => PACES.flatMap((d) => [...theirs(s, tau, d), ...(tau === "unknown" ? SHAPE[s].does_not_know[d] : SHAPE[s].knows[tau][d])].map((v) => Math.abs(v - better(s, tau, d)))))));
+eq("the better test, spread of all runs", APART, R.better_test.furthest_from_the_middle); eq("the better test, two programs", APART <= 10, true);
+const span = (v) => `${Math.min(...v)} to ${Math.max(...v)}`, known = (s, d = "100") => TAUS.map((tau) => better(s, tau, d)), big = (v) => Math.round(-v).toLocaleString("en-US");
 const held = { P232: SHEETS.every((s) => TAUS.slice(1).every((t) => LATE.sheets[s].fits["0"].loglik - LATE.sheets[s].fits[t].loglik < 1.92)), P233: SHEETS.every((s) => C(s, 2026, 100).late["10"].false_at_told >= 20), P234: SHEETS.every((s) => !C(s, 2026, 100).best_case["30"] || C(s, 2026, 100).best_case["30"].years > 100) };
 for (const k in held) eq(k, R.verdicts[k], held[k] ? "held" : "failed");
 
@@ -56,9 +61,8 @@ async function look(browser, width) {
         await set("s-stop", i); const c = C(s, stops[i], d), says = await t("s-says"), k = `${tau} ${s} ${d} ${stops[i]}`, v = +c.late[tau].false_at_told.toFixed(2);
         const at = await page.$eval("#s-says", (e) => [+e.dataset.blue, +e.dataset.told]); eq(n("drawn loss " + k), CLOSE(at[0], loss(s, tau, stops[i], Math.min(at[1], 2150)), .11), true);
         if (tau === "0") { eq(n("at once " + k), says.includes("could be told only in"), true); continue; }
-        eq(n("false " + k), says.includes(`read ${c.told} years after the stop, the alarm is false for ${v > 99 ? "more than 99" : r0(v)} of 100`), true);
-        const b = c.best_case && c.best_case[tau];
-        eq(n("best " + k), says.includes(!c.best_case ? "we worked out for a stop in 2026" : b ? `leave out the first ${b.begin_after} years, read the next ${b.read}, and know in ${stops[i] + b.years}, after ${b.years} years` : "could tell them apart within 600 years"), true);
+        eq(n("false " + k), says.includes(`read ${c.told} years after the stop, ${v > 99 ? "more than 99" : r0(v)} of 100 such ice sheets set off a false alarm`), true);
+        eq(n("best " + k), says.includes(!c.best_case ? "we worked out for a stop in 2026" : `would tell after about ${better(s, tau, d)} years if one knew how slow the ice is, and after about ${better(s, "unknown", d)} if not`), true);
       }
     }
   }
@@ -66,23 +70,25 @@ async function look(browser, width) {
 
   // the bars
   for (const d of [50, 200, 100]) {
-    await page.click(`#wt-pace [data-k="${d}"]`); const got = await page.$$eval("#wait g[data-s]", (e) => e.map((x) => [x.dataset.s, x.dataset.tau, x.dataset.years].join()).sort().join("|"));
-    eq(n("bars " + d), got, SHEETS.flatMap((s) => TAUS.map((tau) => [s, tau, tau === "0" ? C(s, 2026, d).told : C(s, 2026, d).best_case[tau]?.years ?? "never"].join())).sort().join("|"));
+    await page.click(`#wt-pace [data-k="${d}"]`); const got = await page.$$eval("#wait g[data-s]", (e) => e.map((x) => [x.dataset.s, x.dataset.tau, x.dataset.simple, x.dataset.better].join()).sort().join("|"));
+    eq(n("bars " + d), got, SHEETS.flatMap((s) => [...TAUS, "unknown"].map((tau) => [s, tau, tau === "unknown" ? "never sure" : tau === "0" ? C(s, 2026, d).told : C(s, 2026, d).best_case[tau]?.years ?? "over 600", better(s, tau, d)].join())).sort().join("|"));
   }
-  eq(n("pale ends"), await page.$$eval("#wait g[data-ends]", (e) => e.map((x) => [x.dataset.s, x.dataset.tau, x.dataset.ends].join()).sort().join("|")), SHEETS.flatMap((s) => ["10", "30", "100"].map((tau) => [s, tau, ...ends(s, tau)].join())).sort().join("|"));
+  eq(n("figure inside its frame"), await page.evaluate(() => { const box = document.querySelector("#wait").getBoundingClientRect(); return [...document.querySelectorAll("#wait text")].every((e) => { const b = e.getBoundingClientRect(); return b.left >= box.left - 1 && b.right <= box.right + 1; }); }), true);
   eq(n("a second program within two points"), SHEETS.every((s) => ["10", "30"].every((k) => CLOSE(C(s, 2026, 100).late[k].false_at_told, SECOND.sheets[s].at_fixed[k], 2))), true);
-  const W = C("west", 2026, 100), G = C("greenland", 2026, 100), ten = SHEETS.flatMap((s) => LATE.sheets[s].cases.map((c) => c.late["10"].false_at_told)), better = SHEETS.flatMap((s) => TAUS.slice(1).map((k) => -LATE.sheets[s].fits[k].worse_than_at_once));
+  const W = C("west", 2026, 100), G = C("greenland", 2026, 100), ten = SHEETS.flatMap((s) => LATE.sheets[s].cases.map((c) => c.late["10"].false_at_told)), finer = SHEETS.flatMap((s) => TAUS.slice(1).map((k) => -LATE.sheets[s].fits[k].worse_than_at_once));
   const SE = "standard_errors_above_where_2_are_needed", K = "first years keep their slope", B = "slope taken off the first years", S = "stricter", A = CH["antarctic 2015"], N = CH["arctic 2025"];
-  const p = { "lt-w10": r0(W.late["10"].false_at_told), "lt-g10": r0(G.late["10"].false_at_told), "lt-w10b": r0(W.late["10"].false_at_told), "lt-g10b": r0(G.late["10"].false_at_told), "lt-w30": ends("west", "30").join(" to "), "lt-g30": ends("greenland", "30").join(" to "), "lt-w30s": W.best_case["30"].begin_after, "lt-g30s": G.best_case["30"].begin_after, "lt-w30n": W.best_case["30"].read, "lt-g30n": G.best_case["30"].read,
-    "lt-lo": r0(Math.min(...ten)), "lt-hi": r0(Math.max(...ten)), "lt-worse": `${Math.min(...better).toFixed(1)} to ${Math.max(...better).toFixed(1)}`, "a-nw": 57, "a-ng": 84,
+  const p = { "lt-w10": r0(W.late["10"].false_at_told), "lt-g10": r0(G.late["10"].false_at_told), "lt-w10b": r0(W.late["10"].false_at_told), "lt-g10b": r0(G.late["10"].false_at_told), "sh-w": better("west", "unknown", "100"), "sh-g": better("greenland", "unknown", "100"), "sh-wk": span(known("west")), "sh-gk": span(known("greenland")), "sh-sw": span(known("west").map((v) => better("west", "unknown", "100") - v)), "sh-sg": span(known("greenland").map((v) => better("greenland", "unknown", "100") - v)),
+    "sh-sw5": span(known("west", "50").map((v) => better("west", "unknown", "50") - v)), "sh-sg5": span(known("greenland", "50").map((v) => better("greenland", "unknown", "50") - v)), "sh-ww": span([...known("west"), better("west", "unknown", "100")]), "sh-wg": span([...known("greenland"), better("greenland", "unknown", "100")]), "sh-now": r0(-W.late["30"].loss_at_the_stop), "sh-end10": big(W.late["10"].loss_in_the_end), "sh-end30": big(W.late["30"].loss_in_the_end), "sh-end100": big(W.late["100"].loss_in_the_end), "sh-end300": big(W.late["300"].loss_in_the_end), "sh-second": `within ${APART} years of ours`,
+    "lt-lo": r0(Math.min(...ten)), "lt-hi": r0(Math.max(...ten)), "lt-worse": `${Math.min(...finer).toFixed(1)} to ${Math.max(...finer).toFixed(1)}`, "a-nw": 57, "a-ng": 84,
     "sc-se": A.means[S][SE][0].toFixed(2), "sc-se2": A.means[S][SE][0].toFixed(2), "sc-arc": N.means[B][SE][0].toFixed(2), "sc-arc2": N.means[B][SE][0].toFixed(2), "sc-ar4": N.lines[B][SE][0].toFixed(2), "sc-ar5": N.lines[B][SE][0].toFixed(2), "sc-any": r0(A.means[K].any), "sc-three": r0(A.means[K].as_many_or_more), "sc-anys": r0(A.means[S].any), "sc-two": r0(A.means[S].as_many_or_more), "sc-anyn": r0(N.means[K].any), "sc-anyb": r0(N.means[B].any),
     "kd-move": KIND.both_readers.movement, "kd-change": KIND.both_readers.change, "kd-loss": KIND.both_readers.loss, "kd-follows": KIND.both_readers.follows };
   for (const k in p) eq(n(k), await t(k), p[k]);
 
   // claims in words
   eq(n("nearly always, from thirty years on"), [W, G].every((c) => ["30", "100", "300"].every((k) => c.late[k].false_at_told > 95)), true);
-  eq(n("three hundred years: six hundred are not enough"), W.best_case["300"] === null && G.best_case["300"] === null && LATE.longest === 600, true);
-  eq(n("the new draws for ice that answers at once"), body.includes(`our new draws gave ${W.best_case["0"].years} and ${G.best_case["0"].years} years; the bars keep the 57 and 84`), true);
+  eq(n("very slow ice is told apart sooner, and loses more than the runaway"), SHEETS.every((s) => ["100", "300"].every((k) => better(s, k, "100") < better(s, "unknown", "100"))) && better("west", "300", "100") < better("west", "30", "100") && W.late["100"].loss_told < -214 * 2 ** .57, true);
+  eq(n("the simple test's spread as the page says it"), SHEETS.every((s) => ["10", "30"].every((k) => ends(s, k)[1] - ends(s, k)[0] <= 20) && ends(s, "100")[1] - ends(s, "100")[0] <= 55), true);
+  eq(n("the new draws for ice that answers at once"), body.includes(`new draws gave the simple test ${W.best_case["0"].years} and ${G.best_case["0"].years} years; the bars keep the 57 and 84`), true);
   eq(n("2,000 made records"), LATE.made, 2000); eq(n("two and a half standard errors by our first reading"), AGAIN["antarctic 2015"].means["117"]["DD23 variance"].in_standard_errors.toFixed(2), "2.53"); eq(n("said so"), body.includes("they stand 2.53 above"), true);
   eq(n("three tests, two by the stricter reading"), A.means[K].on_the_record + "/" + A.means[S].on_the_record, "3/2"); eq(n("two in the Arctic with each month's own trend taken off as well"), N.lines[K].on_the_record + "/" + N.lines[S].on_the_record + "/" + N.lines[B].on_the_record, "1/1/2"); eq(n("none in the Arctic, one by the third reading"), N.means[K].on_the_record + "/" + N.means[S].on_the_record + "/" + N.means[B].on_the_record, "0/0/1");
   const two = TSA.two_lowest_thermometers_apart, thaw = TSA.the_network_on_the_thaw_depth;

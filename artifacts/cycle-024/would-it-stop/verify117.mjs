@@ -68,7 +68,7 @@ async function look(browser, width) {
   const runs = Object.entries(AGAIN["antarctic 2015"].means), snd = (q) => Object.values(q).filter((v) => v.sounds).length;
   eq(n("three tests with every draw, two with the second program"), runs.map(([k, q]) => (k === "second code" ? "s" : "") + snd(q)).sort().join(), [...Array(runs.length - 1).fill("3"), "s2"].join()); { const v = runs.find(([k]) => k === "second code")[1]["DD23 var"].errors_above_both; eq(n("missed by half, not by two hundredths: corrected in state 4"), v > .95 && v < 1 && body.includes("It misses by half."), true); }
   eq(n("Tsaté in 2025, the Schilthorn before"), JSON.stringify(SECOND["yearly means near 10 m"]["rose to 0 or above"].TSA_0117) + JSON.stringify(SECOND["yearly means near 10 m"]["rose to 0 or above"].SCH_5198), "[2025][2023]");
-  eq(n("57 and 84 years, both programs"), SECOND.sheets.west["years to wait"]["100"] + "/" + SECOND.sheets.greenland["years to wait"]["100"] + "/" + body.includes("57 years without a gap in West Antarctica and 84 in Greenland"), "57/84/true");
+  eq(n("57 and 84 years, both programs"), SECOND.sheets.west["years to wait"]["100"] + "/" + SECOND.sheets.greenland["years to wait"]["100"] + "/" + body.includes("The years to wait come out as 57 and 84 again"), "57/84/true");
 
   // the sentences on the page
   const COUNT = { years: long.length, whom: whom.length, on: p["k-on"], back: p["k-back"], no: p["k-no"], hit: hit.length, takes: rows.filter((r) => r.takes).length, word: none, all: ids.size };

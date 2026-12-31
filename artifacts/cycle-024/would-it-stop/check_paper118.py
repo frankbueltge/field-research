@@ -22,17 +22,21 @@ case = lambda s, stop, d: next(c for c in LATE["sheets"][s]["cases"] if c["stop"
 C = {s: case(s, 2026, 100) for s in SHEETS}
 
 
-def years(s, tau):
-    if tau == "300":                                                            # searched by our program only
-        return [None if not C[s]["best_case"][tau] else C[s]["best_case"][tau]["years"]]
-    runs = [C[s]["best_case"][tau] and C[s]["best_case"][tau]["years"], *(q[s]["years"][tau] for q in SECOND["more_seeds"].values()), SECOND["with_the_other_formula_for_the_autocorrelation"][s]["years"][tau]]
-    first = SECOND["sheets"][s]["best_case"].get(tau)
-    return runs + [first and first["first"]["total"]]
+def simple(s, tau):
+    """Years until the simple test tells, tau known: ours and in brackets the range over both programs."""
+    q, r = C[s]["best_case"][tau], R4["best_case_over_all_runs_of_both_programs"][s].get(tau)
+    if tau == "0":
+        return f"{C[s]['told']} ({r[0]} to {max(r[1], C[s]['told'])})"
+    return f"{q['years']} ({r[0]} to {r[1]})" if q else "over 600"
 
 
-def ends(s, tau):
-    v = years(s, tau)
-    return "over 600" if None in v else f"{min(v)} to {max(v)}"
+BEST, LOSS = R4["better_test"]["years"], R4["losses"]
+better = lambda v: f"{v[1]} ({v[0]} to {v[2]})"
+known = {s: [BEST[s]["knows"][t]["100"][1] for t in TAUS] for s in SHEETS}
+free = {d: {s: BEST[s]["unknown"][d][1] for s in SHEETS} for d in ("50", "100", "200")}
+saved = {d: {s: [BEST[s]["unknown"][d][1] - BEST[s]["knows"][t][d][1] for t in TAUS] for s in SHEETS} for d in ("50", "100", "200")}
+span = lambda v: f"{min(v)} to {max(v)}"
+big = lambda v: f"{round(-v):,}"
 
 
 table = lambda *cells: "| " + " | ".join(cells) + " |"
@@ -40,7 +44,7 @@ rec, made, fits, G, CEN = R1["records"], R1["made_records"], R1["accounts"], R1[
 slope = lambda r: f"{signed(r['slope'])} ({signed(r['slope_lo'])} to {signed(r['slope_hi'])})"
 told = {s: {c["doubling"]: c["years"] for c in R1["stop"][s]["cases"] if c["stop"] == 2026} for s in SHEETS}
 false10 = [c["late"]["10"]["false_at_told"] for s in SHEETS for c in LATE["sheets"][s]["cases"] if c["late"]["10"].get("false_at_told") is not None]
-better = [-LATE["sheets"][s]["fits"][t]["worse_than_at_once"] for s in SHEETS for t in TAUS[1:]]
+finer = [-LATE["sheets"][s]["fits"][t]["worse_than_at_once"] for s in SHEETS for t in TAUS[1:]]
 W, GR = R2["putting_back"]["west"], R2["putting_back"]["greenland"]
 win = R4["winters"]
 SCH = R1["schilthorn"]["SCH_5198"]
@@ -65,14 +69,20 @@ def sea_rows():
 want = [(paper, t) for t in [
     *[table(n, slope(rec[k]), "yes" if rec[k]["speed_up_sounds"] else "no") for n, k in (("West Antarctica, 1979–2023", "long west"), ("Greenland, 1972–2023", "long greenland"), ("West Antarctica, weighed 2003–2026", "weighed west"), ("Greenland, weighed 2003–2026", "weighed greenland"))],
     f"in each of the last {rec['long west']['run_at_end']} years of the long record, Greenland in each of the last {rec['long greenland']['run_at_end']}",
-    *[table(w, f1(made["long west"][w]["speed_up"]), f1(made["long greenland"][w]["speed_up"] + 1e-9)) for w in ("in balance", "losing steadily", "following the warming", "feeding on itself")],
+    *[table(w, f1(made["long west"][w]["speed_up"]), f1(made["long greenland"][w]["speed_up"])) for w in ("in balance", "losing steadily", "following the warming", "feeding on itself")],
     f"still sounds in {f0(R1['afterwards']['weak_end']['west']['speed_up'])} and {f0(R1['afterwards']['weak_end']['greenland']['speed_up'])} of 100", f"differ by {abs(fits['long west']['difference']):.2f} log-likelihood units in each sheet, in opposite directions",
     f"would be {told['west'][100]} years in West Antarctica and {told['greenland'][100]} in Greenland. With a doubling every 25 years it is {told['west'][25]} and {told['greenland'][25]}, with one every 400 years {told['west'][400]} and {told['greenland'][400]}",
-    f"by {f1(min(better))} to {f1(max(better))} units better",
-    *[table(WORDS[t], *(f1(C[s]["late"][t]["false_at_told"]) for s in SHEETS), *(ends(s, t) for s in SHEETS)) for t in TAUS],
-    f"the second program gives {f1(SECOND['sheets']['west']['at_fixed']['10'])} and {f1(SECOND['sheets']['greenland']['at_fixed']['10'])} for ten years, {f1(SECOND['sheets']['west']['at_fixed']['30'])} and {f1(SECOND['sheets']['greenland']['at_fixed']['30'] + 1e-9)} for thirty",
-    f"false in {f0(min(false10))} to {f0(max(false10))} of 100 over all {sum(len(LATE['sheets'][s]['cases']) for s in SHEETS)} combinations",
-    "(by our program {} and {} years in West Antarctica, {} and {} in Greenland)".format(*(case(s, 2026, d)["best_case"]["30"]["years"] for s in SHEETS for d in (50, 100))),
+    f"by {f1(min(finer))} to {f1(max(finer))} units better",
+    *[table(WORDS[t], *(f"{big(LOSS[s][t][0])}, {big(LOSS[s][t][1])}" for s in SHEETS), *(f1(C[s]["late"][t]["false_at_told"]) for s in SHEETS)) for t in TAUS],
+    *[table(WORDS[t] + ", τ known", *(simple(s, t) for s in SHEETS), *(better(BEST[s]["knows"][t]["100"]) for s in SHEETS)) for t in TAUS], table("τ not known", "no alarm to trust", "no alarm to trust", *(better(BEST[s]["unknown"]["100"]) for s in SHEETS)),
+    f"by {span([free['100']['west'] - v for v in known['west']])} years in West Antarctica and by {span([free['100']['greenland'] - v for v in known['greenland']])} in Greenland",
+    f"needs {free['50']['west']} years in West Antarctica and {free['50']['greenland']} in Greenland if the loss doubles every fifty years, {free['200']['west']} and {free['200']['greenland']} if every two hundred",
+    f"doubles every fifty it is {span(saved['50']['west'])} and {span(saved['50']['greenland'])} years", f"in Greenland {span(saved['100']['greenland'])} years if the runaway doubles in a hundred, but only {span(saved['50']['greenland'])} if it doubles in fifty",
+    f"about every {f0(R1['stop']['west']['fitted_doubling'])} (West Antarctica) and {f0(R1['stop']['greenland']['fitted_doubling'])} years (Greenland)",
+    f"about {free['100']['west']} years in West Antarctica and {free['100']['greenland']} in Greenland, or {span(known['west'])} and {span(known['greenland'])} if one knew", f"and {BEST['west']['knows']['0']['50'][1]} to {BEST['greenland']['knows']['0']['50'][1]} years with a doubling in fifty",
+    f"the wait is {BEST['west']['knows']['30']['100'][1]} years in West Antarctica and {BEST['greenland']['knows']['30']['100'][1]} in Greenland",
+    f"(Second program: {f1(SECOND['sheets']['west']['at_fixed']['10'])} and {f1(SECOND['sheets']['greenland']['at_fixed']['10'])} for ten years, {f1(SECOND['sheets']['west']['at_fixed']['30'])} and {f1(SECOND['sheets']['greenland']['at_fixed']['30'] + 1e-9)} for thirty.)",
+    f"for {f0(min(false10))} to {f0(max(false10))} of 100 harmless records over all {sum(len(LATE['sheets'][s]['cases']) for s in SHEETS)} combinations",
     f"rank correlation +{G['alaska']['rho']:.2f} in Alaska ({len([b for b in G['alaska']['boreholes'] if b['counts']])} holes) and +{G['alps']['rho']:.2f} in the Swiss Alps ({len([b for b in G['alps']['boreholes'] if b['counts']])})",
     f"warmed by {f1(SCH['before'])} °C a decade until {SCH['near_zero_from']} and by {f1(SCH['after'])} since, and its yearly mean has stood above 0 °C since {SCH['first_above']}",
     f"Of {win['+0.00']['sure']['two_or_more']['n']} spells of two or more such winters none has ended. With the line at −0.02 °C, {win['-0.02']['sure']['two_or_more']['closed_again']} of {win['-0.02']['sure']['two_or_more']['n']} have",
@@ -84,18 +94,21 @@ want = [(paper, t) for t in [
     f"West Antarctica still lost {f0(-W['best_ten'])} Gt a year (error {f0(W['best_ten_error'])}), and Greenland gained {f0(GR['best_ten'])} (error {f0(GR['best_ten_error'])})",
     f"stands {AN['means']['stricter']['standard_errors_above_where_2_are_needed'][0]:.2f} standard errors above the first years, where 2 are needed",
     f"(from −{abs(TSATE['at_10_m']['2022']['mean']):.2f} °C in 2022 to +{TSATE['at_10_m']['2025']['mean']:.2f} °C in 2025)", f"stand {TSATE['two_lowest_thermometers_apart']['2025']['mean']:.2f} °C apart in 2025", f"{held} of {len(verdicts)} held",
-    f"false in {f0(C['west']['late']['10']['false_at_told'])} % and {f0(C['greenland']['late']['10']['false_at_told'])} % of cases", f"apart takes {ends('west', '30')} and {ends('greenland', '30')} years"]]
+f"{f0(C['west']['late']['10']['false_at_told'])} % and {f0(C['greenland']['late']['10']['false_at_told'])} % of harmless ice sheets raise a false alarm by then"]]
 want += [(summary, t) for t in [
-    f"in {f0(made['long west']['following the warming']['speed_up'])} of 100 records in West Antarctica and in {f0(made['long greenland']['following the warming']['speed_up'] - 0.01)} in Greenland", f"need {told['west'][100]} years in West Antarctica and {told['greenland'][100]} in Greenland",
-    f"false in {f0(C['west']['late']['10']['false_at_told'])} of 100 cases in West Antarctica and in {f0(C['greenland']['late']['10']['false_at_told'])} in Greenland", f"takes {ends('west', '30')} years in the one and {ends('greenland', '30')} in the other",
-    f"Of {CEN['counted']} sentences that say it of this ice or ground, {sentences[0]} say for how long and {sentences[1]} by whose time", f"{held} of our {len(verdicts)} predictions held"]]
+    f"in {f0(made['long west']['following the warming']['speed_up'])} of 100 records in West Antarctica and in {f0(made['long greenland']['following the warming']['speed_up'])} in Greenland",
+    f"at the weak end of what the record allows, in {f0(R1['afterwards']['weak_end']['west']['speed_up'])} and {f0(R1['afterwards']['weak_end']['greenland']['speed_up'])}", f"after {told['west'][100]} years in West Antarctica and {told['greenland'][100]} in Greenland",
+    f"{f0(C['west']['late']['10']['false_at_told'])} of 100 harmless ice sheets in West Antarctica raise a false alarm by then, and {f0(C['greenland']['late']['10']['false_at_told'])} in Greenland",
+    f"about {free['100']['west']} years in West Antarctica and {free['100']['greenland']} in Greenland", f"{span(known['west'])} and {span(known['greenland'])} years", f"knowing saves less, {span(saved['50']['west'] + saved['50']['greenland'])} years", f"({free['50']['west']} and {free['50']['greenland']} if every fifty, {free['200']['west']} and {free['200']['greenland']} if every two hundred)",
+    f"would save between {span([v for d in saved.values() for q in d.values() for v in q]).replace(' to ', ' and ')} years of that", f"Of {CEN['counted']} sentences that say it of this ice or ground, {sentences[0]} say for how long and {sentences[1]} by whose time",
+    f"{held} of our {len(verdicts)} predictions held"]]
 bad = [t for text, t in want if t not in text]
 rows = re.findall(r"^\| (P\d+) \| .*? \| \*\*(\w+)", raw, re.M)
 sound = {k: {q[h][r]["on_the_record"] for h in ("means", "lines") for r in RULES} for k, q in (("antarctic", AN), ("arctic", AR))}
 cited = {d["work"].split(",")[0] for d in read("sources118.json")["documents"].values()}
 more = {"the verdicts in the table": rows == list(verdicts.items()), "two or three in the Antarctic": sound["antarctic"] == {2, 3}, "none, one or two in the Arctic": sound["arctic"] == {0, 1, 2},
         "every single open winter at 0 °C was followed by a closed one": win["+0.00"]["sure"]["single"]["closed_again"] == win["+0.00"]["sure"]["single"]["n"] == int(re.search(r"each of (\d+) single winters", paper).group(1)) and not win["+0.00"]["sure"]["two_or_more"]["closed_again"],
-        "the late accounts fit no worse": min(better) > 0, "every work read for the paper is cited in it": all(raw.count(c.split()[0]) >= 2 for c in cited), "no gap left": "{{" not in raw + brief,
+        "the late accounts fit no worse": min(finer) > 0, "every work read for the paper is cited in it": all(raw.count(c.split()[0]) >= 2 for c in cited), "no gap left": "{{" not in raw + brief,
         "one line for the programme": sum(x.startswith("For the programme: ") for x in brief.split("\n")) == 1, "the last line is the next step": brief.strip().split("\n")[-1].startswith("Next step: ")}
 bad += [k for k, ok in more.items() if not ok]
 print(len(want) + len(more), "checks of the paper and the summary,", len(bad), "failed", *bad, sep="\n" if bad else " ")

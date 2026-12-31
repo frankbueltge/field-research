@@ -18,13 +18,14 @@ A tipping element has been crossed, by one common definition, when its change go
 warming has not stopped, so no measured record can show it. We ask what the records of the West Antarctic and Greenland
 ice sheets and of permafrost do show, how often the same sign appears where nothing is crossed, and for how many years,
 and by whose time, scientific texts mean "irreversible". Both ice sheets lose ice, and on the long records (1979 and 1972
-to 2023) the loss speeds up. On made records of ice that only follows the warming the same speed-up is found in 98 %
-(West Antarctica) and 92 % (Greenland). Ice whose loss feeds on itself fits the records equally well. If the warming
-stopped with 2026 and a runaway loss doubled every hundred years, a yearly record would tell the two apart after 57 and
-84 years, but only if harmless ice answered at once. If it takes ten years to answer, the alarm read after that wait is
-false in 38 % and 22 % of cases. If it takes thirty, telling them apart takes 118 to 132 and 135 to 152 years, even for a
-reader who knows how late the ice is; if it takes three hundred, more than six hundred. The measured records do not say
-which it is. In one sure place, the Schilthorn in the Swiss Alps, frozen ground has risen above 0 °C ten metres down.
+to 2023) the loss speeds up; on the records weighed from orbit since 2002 it does not. On made records of ice that only
+follows the warming the same speed-up is found in 98 % (West Antarctica) and 92 % (Greenland), at the weak end of the fitted
+response in 51 % and 28 %. Ice whose loss feeds on itself fits the records equally well. Suppose the warming stopped with
+2026 and a runaway loss doubled every hundred years. The simple test, whether the loss goes on growing, would tell the two
+apart after 57 and 84 years, but only if harmless ice answered at once. If it takes ten years to answer, 38 % and 22 % of
+harmless ice sheets raise a false alarm by then; if it takes thirty, nearly all do. A better test compares the whole course of
+the loss with both accounts. It needs about 96 years in West Antarctica and 173 in Greenland, or 42 to 77 and 71 to 112 if one
+knew how slow harmless ice is. The measured records do not say how slow it is. In one sure place, the Schilthorn in the Swiss Alps, frozen ground has risen above 0 °C ten metres down.
 Seven published warning tests, tried on sea ice, give two or three alarms before the Antarctic fall of 2016 and none, one or
 two in the Arctic today, depending on choices the methods leave open. Of 295 sentences that speak of this ice or ground
 as irreversible, 23 say for how long and 6 by whose time.
@@ -49,7 +50,7 @@ asks how long one would have to watch.
 pace of ice loss from the Antarctic and Greenland ice sheets has accelerated" (Otosaka et al. 2026). That a speed-up needs
 a long record is also known. In 2013 gravity data needed "a period of 10 years or more of observations" for Antarctica and
 about 20 for Greenland to find an acceleration to within 10 Gt a year per year (Wouters et al. 2013, abstract). That is the
-wait for a speed-up. Ours is the wait for its meaning.
+time until a speed-up shows. We ask for the time until it can be told what the speed-up means.
 
 **The threshold, in models.** A first threshold in West Antarctica may lie "as low as 1–2 °C above pre-industrial levels",
 while in some basins ice loss "unfolds gradually with warming" (Winkelmann et al. 2026). In a coupled ocean and ice model
@@ -69,6 +70,11 @@ potentially on the order of tens of thousands of years", and allows that the ice
 age (Bradley et al. 2026). Forty years of measured change are therefore "difficult to interpret" (Chandler et al. 2025,
 abstract). For glaciers that rest on a ridge, passing and lasting rest look alike: it is "nearly
 impossible to distinguish which of these two future behaviors will occur from current observations" (Robel et al. 2022).
+
+**Loss still owed.** That ice goes on losing after the climate has settled has a name, committed loss. Greenland's imbalance
+with the climate of 2000 to 2019 "commits at least 274 ± 68 mm" of sea level (Box et al. 2022, abstract), and of what its
+glaciers set going in one decade most "is yet to come" (Price et al. 2011, abstract). Our late ice is a drawing of
+this in one number.
 
 **Warning tests.** Statistical early warning finds the onset of the instability "robustly" in simulations of Pine Island
 Glacier (Rosier et al. 2021). On observations the signs are ambiguous, because "alternative explanations can lead to
@@ -106,10 +112,21 @@ sign sounds for the runaway in at least 80 of 100 made records (2,000 a setting)
 
 **Late ice (reading 118).** Balance = a + b·L. L runs after T and closes each year the share 1 − exp(−1/τ) of the
 distance; it starts at rest in the climate of 1880 to 1909. The *answer time* τ is 0, 10, 30, 100 or 300 years. Such ice
-crosses nothing: after the stop L settles at T. One number stands for all that makes ice slow. Two questions follow. How
-often is the alarm false when read after 57 and 84 years? And when could the two be told apart, in the best case? A reader
-who knows τ leaves out *W* years and reads the next *n*; the runaway must sound in at least 80 of 100, the late ice in at
-most 10; we report the smallest *W + n* up to 600.
+crosses nothing: after the stop L settles at T, and its loss stops growing. The loss itself goes on. One number stands for all that
+makes ice slow.
+
+*The simple test on late ice.* How many harmless records sound when read after 57 and 84 years? And when could this test tell the
+two apart if the reader knew τ? Such a reader leaves out *W* years and reads the next *n*; the runaway must sound in at least 80
+of 100, the late ice in at most 10; we report the smallest *W + n* up to 600.
+
+*A better test.* The speed-up test hears growth of any kind. But the loss of late ice grows less and less, a runaway loss more and
+more. The second test fits both accounts to the whole record, from 1979 or 1972 to *n* years after the stop, by generalised
+least squares with the memory of the swings known: late ice with a and b free; the runaway with its level, its pace to 2026 and
+its doubling time afterwards free. The reading is how much better the runaway fits. The alarm line is set so that at most 10 of
+100 harmless records pass. We ask for the first year from which at least 80 of 100 runaway records pass, up to 300. One reader
+knows τ. The other does not: τ is then a third free number, and the line holds for each of our five answer times. The numbers come
+from five runs of 2,000 made records of each kind. This test was thought of after the critique of this paper, and nothing was
+predicted about it.
 
 **Warning tests.** The seven tests of step 3 (Boulton et al. 2014; Boers 2021; Ditlevsen and Ditlevsen 2023), read at the
 end of every year from 1998 on, with the seasons levelled out by each calendar month's mean or by its own trend, against
@@ -124,8 +141,9 @@ full text was asked for.
 
 **Second programs.** State 1 was recomputed by a second program in check 117. The late ice was programmed a second time by
 a reader who was given the definitions and the records, and neither our program nor any result; it was run with five seeds
-and once more with another usual formula for the autocorrelation. Where years are given as a range, it covers all of these
-runs and ours.
+and once more with another usual formula for the autocorrelation. The better test was programmed a second time in the same way,
+by another reader. A range of years covers all runs of both programs. It shows what chance and the program do to the number. It
+is no statement about how sure we are of the ice.
 
 ## 3. Results
 
@@ -149,7 +167,7 @@ evidence: had the loss grown at the long record's pace, 24 weighed years would h
 |---|---|---|
 | in balance | 6.2 | 7.4 |
 | losing steadily | 6.6 | 7.4 |
-| following the warming | 98.4 | 92.4 |
+| following the warming | 98.4 | 92.3 |
 | feeding on itself | 96.8 | 77.9 |
 
 At the weak end of the 95 % interval of b the following ice still sounds in 51 and 28 of 100. The two accounts differ by
@@ -164,26 +182,43 @@ silent for as long.
 
 ### 3.4 If harmless ice is late
 
-All eight late accounts fit the records as well as the one that answers at once, by 0.4 to 0.8 units better. So the
-records do not say how late the ice answers.
+All eight late accounts fit the records as well as the one that answers at once, by 0.4 to 0.8 units better. That is nearly
+built in: the warming of these decades is close to a straight line, and a delayed line is a line. It means that the records
+cannot say how late the ice answers.
 
-| harmless ice answers | false alarms of 100, read after 57 years, West Antarctica | read after 84 years, Greenland | years to tell, best case, West Antarctica | Greenland |
+| harmless ice answers | loss at the stop and in the end, Gt a year, West Antarctica | Greenland | harmless records of 100 with a false alarm, simple test after 57 years, West Antarctica | after 84 years, Greenland |
 |---|---|---|---|---|
-| at once | 5.8 | 6.7 | 55 to 57 | 82 to 84 |
-| in 10 years | 37.6 | 21.9 | 67 to 72 | 91 to 96 |
-| in 30 years | 99.7 | 96.8 | 118 to 132 | 135 to 152 |
-| in 100 years | 100.0 | 100.0 | 314 to 348 | 357 to 409 |
-| in 300 years | 100.0 | 100.0 | over 600 | over 600 |
+| at once | 215, 215 | 304, 304 | 5.8 | 6.7 |
+| in 10 years | 212, 286 | 313, 425 | 37.6 | 21.9 |
+| in 30 years | 212, 432 | 311, 641 | 99.7 | 96.8 |
+| in 100 years | 212, 948 | 309, 1,399 | 100.0 | 100.0 |
+| in 300 years | 213, 2,435 | 309, 3,596 | 100.0 | 100.0 |
 
-*The warming stops with 2026, the runaway doubles every hundred years. False alarms from our program (2,000 made records;
-chance moves a share near 30 by about two points); the second program gives 38.9 and 23.4 for ten years, 99.7 and 96.3 for
-thirty. Years: the range over seven runs of the two programs. For three hundred years only ours was searched.*
+Late ice is harmless only in the sense that it crosses nothing. Its loss goes on growing after the stop until it has caught up,
+and the later it is, the more is still to come. The simple test takes this growth for a runaway. With ten years it does so for 10 to
+39 of 100 harmless records over all 96 combinations of stop, pace and sheet. (Second program: 38.9 and 23.4 for ten years, 99.7
+and 96.3 for thirty.)
 
-With an answer time of ten years the alarm is false in 10 to 39 of 100 over all 96 combinations of stop, pace and sheet.
-For thirty years the best case hardly depends on whether the runaway doubles in 50 or in 100 years (by our program 119 and
-123 years in West Antarctica, 134 and 135 in Greenland): the wait is then set by the harmless ice and not by the dangerous
-one. And it is a best case. It needs a reader who knows τ. One who does not cannot say from when on an alarm may be
-believed.
+| years after the stop until a test can tell | simple test, τ known, West Antarctica | Greenland | better test, West Antarctica | Greenland |
+|---|---|---|---|---|
+| at once, τ known | 57 (55 to 57) | 84 (82 to 84) | 45 (44 to 46) | 71 (70 to 72) |
+| in 10 years, τ known | 72 (67 to 72) | 92 (91 to 96) | 66 (65 to 67) | 91 (89 to 91) |
+| in 30 years, τ known | 123 (118 to 132) | 135 (135 to 152) | 77 (73 to 81) | 108 (108 to 110) |
+| in 100 years, τ known | 341 (314 to 348) | 357 (357 to 409) | 55 (51 to 58) | 112 (109 to 114) |
+| in 300 years, τ known | over 600 | over 600 | 42 (40 to 44) | 104 (101 to 107) |
+| τ not known | no alarm to trust | no alarm to trust | 96 (93 to 98) | 173 (169 to 177) |
+
+*The warming stops with 2026, the runaway doubles every hundred years. In brackets the range over all runs of two programs. For
+three hundred years the simple test was searched by ours only.*
+
+Three things follow. The simple test is the wrong one as soon as ice is slow. The better test tells sooner, and for very late ice
+sooner still, because such ice soon loses more than the runaway. This owes something to how the runaway is made. Until 2026 its
+loss doubles about every 17 (West Antarctica) and 20 years (Greenland), and from then on, by our choice, only every fifty to two
+hundred. So the short waits for ice of a hundred or three hundred years recognise a runaway that has suddenly slowed, not one that
+speeds up. And knowing how late harmless ice is shortens the wait, by 19 to 54
+years in West Antarctica and by 61 to 102 in Greenland for a runaway that doubles every hundred years. For one that
+doubles every fifty it is 9 to 55 and 4 to 56 years, so sometimes next to nothing. The pace matters to the wait itself as well: a reader who does not know τ needs
+81 years in West Antarctica and 96 in Greenland if the loss doubles every fifty years, 116 and 229 if every two hundred.
 
 ### 3.5 Frozen ground
 
@@ -249,15 +284,16 @@ would show it has not been run. One mountain shows ground that has thawed at dep
 the 1970s on, a speed-up. Ice that merely follows a rising temperature shows that too. The speed-up is real, and it is no
 evidence for a crossing, nor against one.
 
-**Not even the stop would decide it soon.** We had taken the end of the warming for the experiment that decides. It is, for
-ice that answers at once. For slow ice the test hears two things that sound alike: ice that has passed an edge, and ice that
-has not yet caught up. It has the opposite fault as well. A crossed threshold that loses at today's pace for centuries stays
-silent. So after a stop an alarm would not prove a crossing and silence would not rule it out, for longer than most people
-plan.
+**Not even the stop would decide it soon.** We had taken the end of the warming for the experiment that decides. With the simple
+test it does so only for ice that answers at once. Slow ice goes on losing more after the stop, and the test cannot tell this
+from a runaway. Comparing the shapes helps. Even so a reader who does not know how slow harmless ice is would wait about 96 years
+in West Antarctica and 173 in Greenland, longer than a lifetime of eighty years, if the runaway doubles in a hundred. With quick
+runaways and quick ice it can be much shorter (section 3.3, and 26 to 40 years with a doubling in fifty and ice that answers at once). And a crossed
+threshold that loses at today's pace for centuries would stay hidden from both tests.
 
-**What would help is not only a longer record.** With thirty-year ice the wait is set by how late the ice is, and that number
-is not in the mass balance. It may be found in models run for the purpose and in the ice's own past. Whoever wants to know in
-time should ask of harmless ice how slow it is, with the same care as of dangerous ice how near.
+**What would shorten the wait.** How slow harmless ice answers is not in the mass balance. A reader who knew it could save
+decades: in Greenland 61 to 102 years if the runaway doubles in a hundred, but only 4 to 56 if it doubles in fifty. It may be found in models run for the purpose and in the ice's own past. We have not
+tried either, and cannot say how soon it could be had. It would shorten the wait in most of our cases and end it in none.
 
 **What a sign means hangs on choices made before it is read.** In this step they were the first year read, the way of
 levelling the seasons, whose standard error counts, a line at 0 or at −0.02 °C. Fixing them beforehand keeps one honest. It
@@ -277,7 +313,9 @@ and we and it have counted each other's open winters.
 ## 5. What we got wrong
 
 1. *The wait without its condition.* States 1 to 3 gave 57 and 84 years in the answer, and only a note further down said that
-   real ice answers late. The condition is now part of the answer.
+   real ice answers late. The condition is now part of the answer. A first draft of this paper then took the simple test's waits
+   for thirty-year ice (118 to 152 years) for the best that can be done. The convened critic showed that a test of the shape does
+   better. Section 3.4 has been written anew.
 2. *Tsaté.* State 3 named it as a second place above freezing. The network's own table notes an unfrozen zone at 10 to 14 m in
    2022 and calls its thaw depths from 2023 on unreliable, probably because the sensors drift. In the daily readings the two
    lowest thermometers, ten centimetres apart, agree to about 0.01 °C until 2022 and stand 0.06 °C apart in 2025. The rise at
@@ -295,7 +333,7 @@ and we and it have counted each other's open winters.
 | id | prediction | verdict |
 |---|---|---|
 | P223 | The speed-up sounds on both long records and on neither weighed one. | **held** |
-| P224 | On ice that only follows the warming it sounds in at least 50 of 100, for both sheets. | **held** (98.4, 92.4) |
+| P224 | On ice that only follows the warming it sounds in at least 50 of 100, for both sheets. | **held** (98.4, 92.3) |
 | P225 | The nearer to thawing, the slower the warming: rank correlation at least +0.5 in Alaska and in the Alps. | **held** (+0.93, +0.65) |
 | P226 | On the Arctic sea-ice record to the end of 2025 at least one of the seven tests sounds. | **failed** (0) |
 | P227 | On the Antarctic record as it stood at the end of 2015 at least one sounds. | **held** (3) |
@@ -305,8 +343,10 @@ and we and it have counted each other's open winters.
 | P231 | On Arctic Septembers no test sounds; on an Antarctic December, January or February at least one does. | **held** |
 | P232 | Late ice fits as well as ice that answers at once, for all four answer times and both sheets. | **held** |
 | P233 | With ten years, the alarm at 57 and 84 years is false in at least 20 of 100. | **held** (37.6, 21.9) |
-| P234 | With thirty years, telling takes more than a hundred years in the best case. | **held** (123, 135) |
+| P234 | With thirty years, telling takes more than a hundred years in the best case. | **held** as fixed (123, 135) |
 
+P234 was fixed for the simple test. With the better one, thought of afterwards, the wait is 77 years in West Antarctica and
+108 in Greenland, so for West Antarctica the sentence is not true in general. P232 was nearly bound to hold (section 3.4).
 10 of 12 held, which says as much about the predictions as about the work. P224 was nearly bound to hold once the long records
 had sounded. P226 would have held with the seasons levelled the other way. Before P232 to P234 we had worked out on paper that
 an answer time of thirty years spoils the test, and said so in the file. P233 held for Greenland by two points, which is close
@@ -315,10 +355,18 @@ to what chance does; the second program gives 23.
 ## 7. Limits
 
 - The late ice is one number. Real sheets have fast and slow parts at once, and their loss need not rise in proportion to the
-  global temperature. Our answer times are chosen, not measured. The table says what follows if they are true.
-- The accounts are lines through 45 and 52 values. The swings after a stop may differ from those before.
-- The doubling time of the runaway is chosen. A slower one lengthens every wait.
-- The search for the best case takes the first of many windows that pass, so its years lean low.
+  global temperature. Our answer times are chosen, not measured. The tables say what follows if they are true.
+- The waits are friendly to the reader. The warming ends on a day; the swings stay as they were and their memory is known; the
+  runaway doubles at an even pace; harmless ice is of the one kind we made. None of this is sure in the world.
+- Ten false alarms in a hundred is the rate of one reading. Whoever reads every year and stops at the first alarm is fooled more
+  often. For the reader who does not know τ the rate holds for the five answer times we made, not for every other.
+- A still better test may exist. One that looks at where the ice is lost, and not only at how much, is likely to tell sooner. We
+  read one number a year for a whole ice sheet.
+- The accounts are lines through 45 and 52 values.
+- The runaway changes its pace on the day the warming stops, from a doubling in about twenty years to one in fifty to two hundred.
+  The two courses differ from the first year on for this reason too, and the shortest waits rest on it.
+- The doubling time of the runaway is chosen. For a reader who does not know how slow the ice is, a slower one lengthens the wait.
+- The search with the simple test takes the first of many windows that pass, so its years lean low.
 - The long records lean on models of snowfall. In Antarctica one method alone reaches back before 1992.
 - One fall of sea ice is one case, and nobody has shown that it was a tipping.
 - The census reads summaries. 25 of 47 full texts could not be opened, among them three reports that may well name years.
@@ -331,6 +379,7 @@ to what chance does; the second program gives 23.
 - Adhikari, M., Martin, D. F., Edwards, T. L., Payne, A. J., O'Neill, J. F., Irvine, P. J., Barnsley, J. (2026). Returning climate to present day may not reduce Antarctic mass loss. Journal of Geophysical Research: Earth Surface 131, e2024JF007855. doi:10.1029/2024jf007855 (abstract only)
 - Boers, N. (2021). Observation-based early-warning signals for a collapse of the Atlantic Meridional Overturning Circulation. Nature Climate Change 11, 680–688. doi:10.1038/s41558-021-01097-4
 - Boulton, C. A., Allison, L. C., Lenton, T. M. (2014). Early warning signals of Atlantic Meridional Overturning Circulation collapse in a fully coupled climate model. Nature Communications 5, 5752. doi:10.1038/ncomms6752
+- Box, J. E., Hubbard, A., Bahr, D. B., Colgan, W. T., Fettweis, X., Mankoff, K. D., Wehrlé, A., Noël, B., van den Broeke, M. R., Wouters, B., Bjørk, A. A., Fausto, R. S. (2022). Greenland ice sheet climate disequilibrium and committed sea-level rise. Nature Climate Change 12, 808–813. doi:10.1038/s41558-022-01441-2 (abstract only)
 - Bradley, A. T., Bett, D. T., Williams, C. R., Arthern, R. J., Holland, P. R., Byrne, J., Edwards, T. L., Adhikari, M. (2026). Detection and attribution of the role of anthropogenic climate change in industrial-era retreat of Pine Island Glacier. The Cryosphere 20, 3443–3465. doi:10.5194/tc-20-3443-2026 (read in part)
 - Chandler, D. M., Langebroek, P. M., Reese, R., Albrecht, T., Garbe, J., Winkelmann, R. (2025). Antarctic Ice Sheet tipping in the last 800,000 years warns of future ice loss. Communications Earth & Environment 6, 420. doi:10.1038/s43247-025-02366-2 (abstract only)
 - Christian, J. E., Robel, A. A., Proistosescu, C., Roe, G., Koutnik, M., Christianson, K. (2020). The contrasting response of outlet glaciers to interior and ocean forcing. The Cryosphere 14, 2515–2535. doi:10.5194/tc-14-2515-2020 (read in part)
@@ -341,6 +390,7 @@ to what chance does; the second program gives 23.
 - Kusahara, K., Tatebe, H. (2025). Causes of the abrupt and sustained 2016–2023 Antarctic sea-ice decline: a sea ice–ocean model perspective. Geophysical Research Letters 52, e2025GL115256. doi:10.1029/2025gl115256 (abstract only)
 - Mathiot, P., Jourdain, N. C., Urruty, B., Gillet-Chaulet, F., Gagliardini, O., Durand, G. (2026). Transition to a much warmer climate for the global ocean and Antarctic Ice Sheet coupled system, and its reversibility. The Cryosphere 20, 6241–6262. doi:10.5194/tc-20-6241-2026 (read in part)
 - Otosaka, I. N., et al. (2026). Mass balance of the Greenland and Antarctic ice sheets from the 1970s to 2023. Scientific Data 13, 1301. doi:10.1038/s41597-026-08088-0 (read in part)
+- Price, S. F., Payne, A. J., Howat, I. M., Smith, B. E. (2011). Committed sea-level rise for the next century from Greenland ice sheet dynamics during the past decade. Proceedings of the National Academy of Sciences 108, 8978–8983. doi:10.1073/pnas.1017313108 (abstract only)
 - Reese, R., Garbe, J., Hill, E. A., Urruty, B., Naughten, K. A., Gagliardini, O., Durand, G., Gillet-Chaulet, F., Gudmundsson, G. H., Chandler, D., Langebroek, P. M., Winkelmann, R. (2023). The stability of present-day Antarctic grounding lines – Part 2. The Cryosphere 17, 3761–3783. doi:10.5194/tc-17-3761-2023 (read in part)
 - Rietkerk, M., Skiba, V., Weinans, E., Hébert, R., Laepple, T. (2025). Ambiguity of early warning signals for climate tipping points. Nature Climate Change 15, 479–488. doi:10.1038/s41558-025-02328-8 (abstract only)
 - Robel, A. A., Pegler, S. S., Catania, G., Felikson, D., Simkins, L. M. (2022). Ambiguous stability of glaciers at bed peaks. Journal of Glaciology 68 (272), 1177–1184. doi:10.1017/jog.2022.31 (read in part)
