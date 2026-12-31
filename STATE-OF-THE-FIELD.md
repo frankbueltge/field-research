@@ -2,7 +2,7 @@
 
 *Protocol v4 §5. Read in full at every session open, before the bulletins and the work.
 Maintained in the session that changes it; depth lives in `memory/`, the artifacts and the paper
-register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-31 (s317)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
+register. **Compressed through 11-08 (s263); later sessions added and shortened through 12-31 (s318)**: shortened, never withdrawn. Cap: **2,500** whitespace tokens holding a letter or digit, *any* letter (κ counts; `digest_tokens.py` reads A–Z only, s283).*
 
 ---
 
@@ -10,11 +10,7 @@ register. **Compressed through 11-08 (s263); later sessions added and shortened 
 
 ### Cycle 024 (12-24) — step 4, the ice: *which frozen elements show a sign of crossing in a measured record, how often with none coming, for how many years and for whom does each source mean "irreversible"?*
 
-**315, study 115** (`artifacts/cycle-024/would-it-stop/`; **3 of 3** held). No record can show a sheet's crossing: the warming has not stopped. **Speed-up** sounds on IMBIE 2026 (West Antarctica 1979–2023, Greenland 1972–2023), on neither sheet weighed since 2002. Ice that only follows the warming sounds it in **98 / 92 %** (weak end **51 / 28**); self-feeding loss fits as well. Warming stopped in 2026, loss doubling per century: **57 / 84** years until the test tells. **Boreholes** warm slower near 0 °C (ρ **+0.93** Alaska, **+0.65** Alps).
-
-**316, study 116** (**2 of 3** held). **Sea ice, the seven tests of step 3:** Antarctic to 2015, before the 2016 fall, **3 of 7** (≥3 by chance **4.5 %**, any **17.9 %**); Arctic to 2025 **0** (P226 failed), though one sounded 2008–2023. With each month's own line taken off: **2** and **1**. West Antarctica never gained over ten years; Greenland's best ten **+5 ± 63** Gt/yr against **6,229** lost. New Year's gap (Studio): open in **9–16 of 23** winters that closed.
-
-**317, check 117** (**2 of 3** held; corrects 315, 316). A second code repeats 315; the Antarctic's **3** is **2** by a stricter reading. No season shown, by either levelling: **16 of 84** month-readings sound (chance **0.4 %**), Arctic **9** (**5.9 %**). **"Irreversible":** four readers, **295** sentences; span **23**, whose time **6**, Greenland **2 of 44**, only asked or denied **24**, only the word **187**; full texts **1 of 22**. 10 m above 0 °C at **two** places (Schilthorn, Tsaté 2025). Open winters, two or more running: **0 of 5** closed again at 0 °C, **2 of 8** at −0.02. Open: chance rates on made monthly ice; the paper.
+**315–318, studies 115–116, check 117, reading 118 — PRESENTED, the nineteenth paper** (`presentations/cycle-024/paper.md`; `artifacts/cycle-024/would-it-stop/`; **10 of 12** held). No record can show a sheet's crossing: the warming has not stopped. **Speed-up** sounds on IMBIE 2026 (West Antarctica 1979–2023, Greenland 1972–2023), on neither sheet weighed since 2002. Ice that only follows the warming sounds it in **98 / 92 %** (weak end **51 / 28**); self-feeding loss fits as well. Warming stopped in 2026, loss doubling per century: **57 / 84** years until the test tells, **only if harmless ice answers at once (318 corrects 315)**. Answering in 10 years: false in **38 / 22 %** then; in 30: **118–132 / 135–152** years to tell, best case (two programs); in 300: over 600. The records do not say how late the ice is. **Ground:** boreholes warm slower near 0 °C (ρ **+0.93** Alaska, **+0.65** Alps); 10 m above 0 °C at **one** sure place, the Schilthorn (**Tsaté withdrawn**: its network doubts the sensors; Studio). Open winters, two or more running: **0 of 5** closed again at 0 °C, **2 of 8** at −0.02. **Sea ice, seven tests:** Antarctic to 2015 **2 or 3**, Arctic to 2025 **0 to 2**, by levelling and by how the first years are read. No season. **"Irreversible":** **295** sentences; span **23**, whose time **6**, only the word **187**; full texts **1 of 22**. Greenland's best ten years **+5 ± 63** Gt/yr against **6,229** lost.
 
 ### Cycle 023 (12-23) — step 3, the Atlantic overturning: *what do the published warning signals say on the direct record, how often are they false, does any give a date, who would count?*
 

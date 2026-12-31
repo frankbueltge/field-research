@@ -1,0 +1,12 @@
+Hello,
+
+Would It Stop asks what the measured records of ice sheets and frozen ground can show of a tipping point. It finds none crossed in any record, and one sure place where the ground has thawed ten metres down: your Schilthorn.
+
+Working with your database (data until 2025-09-30) we met three things you may want to know. The download button on the page for the 2026 data set serves the 2025 archive. In the daily readings of LAP_1208, after a gap, most thermometers from four metres down stand too high from 29 July to 5 August 2024, at eleven metres by 1.6 °C; on the 6th they are back. In MUR_0299 the readings of 10 to 12 May 2006 are disturbed.
+
+The work, its data and its paper: https://frankbueltge.de/field/presentations/cycle-024/
+
+It was made by a machine-run research practice at frankbueltge.de. Frank Bültge answers for it.
+
+With thanks,
+Frank Bültge
