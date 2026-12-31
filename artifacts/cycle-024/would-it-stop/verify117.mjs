@@ -28,12 +28,12 @@ eq("nobody had taken a lost one", NEW.summary_lost_not_read.some((k) => k in OLD
 eq("quoted words of a span stand in the sentence or are said to stand elsewhere", rows.filter((r) => r.times && !r.span).length, 0);
 const since = rows.filter((r) => r.year >= 2025), none = rows.filter((r) => !r.times && !r.whom && !r.no && !r.runs_on && !r.not_back).length;
 const months = (k, how = "means") => MON[k][how].map((q) => sum(q.sound)), chance = (k, how = "means") => sum(MADE[k].calm[how].readings.slice(sum(months(k, how)))) / MADE.made * 100;
-const blind = (k) => MON[k].means.map((q) => q.value.filter((v) => v === null).length);
+const blind = (k, how = "means") => MON[k][how].map((q) => q.value.filter((v) => v === null).length);
 // open winters, run through again from the two readings of the ground
 const winters = Object.fromEntries(Object.keys(GROUND.as_fixed).map((line) => {
-  const a = GROUND.as_fixed[line].winters, b = GROUND.uppermost[line].winters, o = { single: [0, 0], more: [0, 0], cells: {}, long: [] };
+  const a = GROUND.as_fixed[line].winters, b = GROUND.uppermost[line].winters, o = { single: [0, 0], more: [0, 0], cells: {}, long: [], closed: [] };
   for (const h of Object.keys(a)) if (h in b) {
-    let run = 0; const end = (closed) => { if (run) { const q = run === 1 ? o.single : o.more; q[0]++; q[1] += closed; if (run > 1) o.long.push(h); } run = 0; }, cells = {};
+    let run = 0; const end = (closed) => { if (run) { const q = run === 1 ? o.single : o.more; q[0]++; q[1] += closed; if (run > 1) { o.long.push(h); if (closed) o.closed.push(h); } } run = 0; }, cells = {};
     for (const y of Object.keys(a[h].states).sort()) { const p = a[h].states[y], q = b[h].states[y]; if (p === null || q === null || q === undefined) continue; cells[y] = p && q ? "cell1" : p || q ? "half" : "cell0"; if (p && q) run++; else if (!p && !q) end(1); }
     end(0); if (Object.values(cells).includes("cell1")) o.cells[h] = cells;
   }
@@ -52,8 +52,9 @@ async function look(browser, width) {
   const p = { "k-n": ids.size, "k-n2": ids.size, "k-n3": ids.size, "k-years": long.length, "k-y": long.length, "k-y2": long.length, "k-whom": word(whom.length), "k-w": whom.length, "k-hit": hit.length, "k-hitlong": cap(word(hit.filter((k) => long.includes(k)).length)), "k-ytexts": new Set(long.map((k) => k.split(".")[0])).size, "k-after": cap(word(times("after"))), "k-ret": word(times("back")), "k-opn": word(times("open")),
     "k-in": rows.filter((r) => !r.was_counted).length, "k-green": rows.filter((r) => r.el === "G").length, "k-recent": since.filter((r) => long.includes(r.id)).length, "k-recentn": since.length, "k-no": rows.filter((r) => r.no).length, "k-on": rows.filter((r) => r.runs_on).length, "k-back": rows.filter((r) => r.not_back).length, "k-word": none,
     "k-tie": all.filter((k) => votes(k) === 2).length, "k-ktake": kappa(all.map((k) => C[k].on !== "-"), all.map((k) => D[k].on !== "-")), "k-kyears": pair((x) => SPAN.includes(x.span_of)), "k-kwhom": pair((x) => x.whom_is === "time"), "k-khit": pair((x) => x.whom_is === "hit"), "k-kon": pair((x) => x.runs_on), "k-kback": pair((x) => x.not_back), "k-aton": span2(at["goes on"]), "k-atback": span2(at["does not come back"]),
-    "k-only": status("summary is all there is"), "k-open": status("opened"), "k-open2": status("opened"), "k-shut": F.length - status("opened") - status("summary is all there is"), "k-deaf": r0(go), "k-airw": SECOND.sheets.west["world's air in the best ten years, colder than in 2016 to 2025 by"].toFixed(1), "k-airg": SECOND.sheets.greenland["world's air in the best ten years, colder than in 2016 to 2025 by"].toFixed(1),
-    "mo-s": sum(months("antarctic 2015")), "mo-blind": sum(blind("antarctic 2015")), "mo-blind2": word(sum(blind("arctic 2025"))), "mo-sm": word(months("antarctic 2015").filter(Boolean).length), "mo-sc": Math.ceil(chance("antarctic 2015")), "mo-a": word(sum(months("arctic 2025"))), "mo-ac": r0(chance("arctic 2025")), "mo-deaf": r0(100 - MADE["arctic 2025"]["letting go"].means.any_in_one_month[8]), "w-fixed": word(GROUND.as_fixed["+0.00"].spells.filter((s) => s.open.length > 1).length) };
+    "k-only": status("summary is all there is"), "k-open": status("opened"), "k-open2": status("opened"), "k-shut": F.length - status("opened") - status("summary is all there is"), "k-deaf": r0(go), "k-deaf2": r0(100 - MADE["antarctic 2015"]["letting go"].means.whole_record_any), "k-airw": SECOND.sheets.west["world's air in the best ten years, colder than in 2016 to 2025 by"].toFixed(1), "k-airg": SECOND.sheets.greenland["world's air in the best ten years, colder than in 2016 to 2025 by"].toFixed(1),
+    "mo-s": sum(months("antarctic 2015")), "mo-blind": sum(blind("antarctic 2015")), "mo-blind2": word(sum(blind("arctic 2025"))), "mo-sm": word(months("antarctic 2015").filter(Boolean).length), "mo-sc": Math.ceil(chance("antarctic 2015")), "mo-a": word(sum(months("arctic 2025"))), "mo-ac": r0(chance("arctic 2025")), "mo-deaf": r0(100 - MADE["arctic 2025"]["letting go"].means.any_in_one_month[8]), "w-fixed": word(GROUND.as_fixed["+0.00"].spells.filter((s) => s.open.length > 1).length), "w-upper": word(GROUND.uppermost["+0.00"].spells.filter((s) => s.open.length > 1).length), "w-upper1": word(GROUND.uppermost["+0.00"].spells.filter((s) => s.open.length > 1 && s.closed_again).length),
+    "mo-la": sum(months("arctic 2025", "lines")), "mo-ls": sum(months("antarctic 2015", "lines")), "mo-lac": r0(chance("arctic 2025", "lines")), "mo-lsc": Math.ceil(chance("antarctic 2015", "lines")) };
   for (const k in p) eq(n(k), await t(k), p[k]);
 
   // claims in words
@@ -78,9 +79,14 @@ async function look(browser, width) {
   for (const i of [0, 7, 8, 12, 21]) { await page.$eval("#back-h", (e, x) => { e.value = x; e.dispatchEvent(new Event("input")); }, i); const y = +(await t("back-v")).replace(/[^\d]/g, ""), m = await page.$eval("#spans-says", (e) => [+e.dataset.beyond, +e.dataset.n]); eq(n("texts beyond " + y), (await t("spans-says")).startsWith(`${m[0] || "None"} of the ${p["k-ytexts"]} texts that give a number`) && m[1] === p["k-ytexts"], true); }
   eq(n("bars by what they time"), (await page.$$eval("#spans rect[data-times]", (e) => ["after", "back", "open"].map((k) => e.filter((x) => x.dataset.times === k).length).join())), ["after", "back", "open"].map((k) => new Set(long.filter((x) => spanOf(x) === k).map((x) => x.split(".")[0])).size).join());
 
-  // month by month, and the winters at every line
-  for (const [k, m] of [["arctic", "arctic 2025"], ["antarctic", "antarctic 2015"]]) eq(n("months " + k), await page.$$eval(`#sea-months rect.cell1[data-k=${k}]`, (e) => Array.from({ length: 12 }, (_, i) => e.filter((x) => +x.dataset.m === i).length).join()), months(m).join());
-  eq(n("no alarm line"), await page.$$eval("#sea-months rect.cellx", (e) => e.length), sum(blind("arctic 2025")) + sum(blind("antarctic 2015")));
+  // month by month, both ways of levelling, and the winters at every line
+  for (const how of ["lines", "means"]) {
+    await page.click(`#sea-level [data-k=${how}]`);
+    for (const [k, m] of [["arctic", "arctic 2025"], ["antarctic", "antarctic 2015"]]) eq(n(`months ${k} ${how}`), await page.$$eval(`#sea-months rect.cell1[data-k=${k}]`, (e) => Array.from({ length: 12 }, (_, i) => e.filter((x) => +x.dataset.m === i).length).join()), months(m, how).join());
+    eq(n("no alarm line " + how), await page.$$eval("#sea-months rect.cellx", (e) => e.length), sum(blind("arctic 2025", how)) + sum(blind("antarctic 2015", how)));
+    eq(n("the line above the months " + how), ((await t("mo-says")).match(/\d+(?= of 84| in the Antarctic)/g) || []).join(), sum(months("arctic 2025", how)) + "," + sum(months("antarctic 2015", how)));
+    eq(n("September silent " + how), months("arctic 2025", how)[8], 0);
+  }
   for (const line of Object.keys(winters)) {
     await page.click(`#w-line [data-k="${line}"]`); const o = winters[line], g = await page.$eval("#w-says", (e) => e.dataset.single + "|" + e.dataset.more);
     eq(n("winters at " + line), g, `${o.single[1]}/${o.single[0]}|${o.more[1]}/${o.more[0]}`);
@@ -88,6 +94,11 @@ async function look(browser, width) {
   }
   eq(n("five longer spells at 0, none closed; the same five holes"), winters["+0.00"].more.join() + winters["+0.00"].long.sort().join(), "5,0MUR_0299,SCH_5198,SCH_5200,SCH_5318,TSA_0117");
   const c5 = winters["-0.05"].cells; eq(n("Lapires and Gentianes close again at -0.05"), c5.GEN_0102[2019] + c5.GEN_0102[2020] + c5.GEN_0102[2021] + c5.GEN_0102[2022] + "/" + c5.LAP_0198[2018] + c5.LAP_0198[2019] + c5.LAP_0198[2020] + "/" + winters["-0.05"].more[1], "cell1cell1cell1cell0/cell1cell1cell0/2");
+
+  const five = winters["+0.00"].long, at2 = winters["-0.02"]; eq(n("the five end at no line"), Object.values(winters).some((w) => w.closed.some((h) => five.includes(h))), false);
+  eq(n("Lapires and Gentianes close at -0.02"), at2.closed.sort().join() + [2014, 2015, 2016, 2017].map((y) => at2.cells.LAP_0198[y]).join() + [2020, 2021, 2022].map((y) => at2.cells.GEN_0102[y]).join(), "GEN_0102,LAP_0198cell1,cell1,cell1,cell0cell1,cell1,cell0");
+  eq(n("the one closing by the second rule alone"), GROUND.uppermost["+0.00"].spells.filter((s) => s.open.length > 1 && s.closed_again).map((s) => s.hole).join(), "MUR_0199");
+  const gone = [...NEW.sentence_only, ...NEW.summary_lost_not_read].filter((k) => ids.has(k)).length; eq(n("sentences not found again"), body.includes(`${word(gone)} could not be looked up again`), true);
 
   // the table of the check, and the predictions
   eq(n("rows of the check"), await page.$$eval("#ktable tbody tr", (e) => e.map((x) => x.dataset.verdict).join()), R.table.map((r) => r[2]).join());

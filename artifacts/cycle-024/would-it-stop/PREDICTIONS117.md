@@ -35,7 +35,8 @@ harder to believe that it heard the ice.
   years time, where 12 were needed. Seven time the loss that goes on, seven the ice that is not back.
 - **P230 held.** Of the 60 drawn texts 22 opened; 1 of them says for how long. Of 13 the summary is all there is, 11 have no open copy named, 14 refused or gave no full text.
 - **P231 held as worded.** Arctic Septembers to 2025: 0 of 7. Antarctic to 2015: December 2, January 0, February 3. Its heading is not borne out: 16 of the 84 Antarctic readings sound, in seven months from February to
-  December, and so many do so in 0.4 % of made records with nothing coming. The alarm has no season. In the Arctic 9 of 84 sound (5.9 %).
+  December, and so many do so in 0.4 % of made records with nothing coming. The alarm shows no season. In the Arctic 9 of 84 sound (5.9 %).
+  With each month's own line taken off instead of its mean the counts are the same, 16 (0.4 %) and 9 (8.9 %), September is silent, and December, January and February give 2, 0 and 2: the verdict does not turn on this choice.
 
 **Departures from the codebook.** (1) *The old ice.* The rule fixed for finding it stumbles over thermometers far down that read slightly too warm. A second rule was added after its results were seen, and a winter now counts as
 open, or closed, when both say so; the counts by the fixed rule alone stand beside it in `results117.json`. (2) *Two of the seven tests* have no alarm line where neighbouring values of the first window do not go together. That is so
@@ -43,4 +44,4 @@ in 20 of the 84 Antarctic readings and 4 of the Arctic ones; they count as silen
 All ten had been asked for one reading.
 
 **Reported beside.** The second code gives the same verdicts on every record of state 1. On the sea ice it finds two sounding tests in the Antarctic at the end of 2015, not three: by its stricter reading of the 2023 method the swings miss
-the line by two hundredths. Twenty-four of the 295 sentences only ask whether the ice is irreversible, or deny it. At 0 °C none of five longer spells of open winters has closed again, and at −0.05 °C two of nine have.
+the line by two hundredths. Twenty-four of the 295 sentences only ask whether the ice is irreversible, or deny it. At 0 °C none of five longer spells of open winters has closed again, at −0.02 °C two of eight have, and at −0.05 °C two of nine. By the second rule alone one of seven has at 0 °C, in a hole listed as without permafrost.

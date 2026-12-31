@@ -62,19 +62,24 @@
 
   // ---------- the seven tests, month by month ----------
   const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+  let how = "means";                                          // follows the buttons of the figure above
   function drawMonths() {
+    const per = (v) => (v < 1 ? "fewer than 1" : r0(v)), a = M.arctic[how], b = M.antarctic[how];
+    put("mo-says", `Levelled out by each month's ${how === "means" ? "mean" : "own trend"}: ${a.readings} of 84 readings sound in the Arctic, ${b.readings} in the Antarctic. With nothing coming, as many sound in ${per(a.chance_of_as_many)} and in ${per(b.chance_of_as_many)} of 100 cases.`);
     const thin = narrow(), W = thin ? 390 : 1000, L = thin ? 8 : 200, R = 8, step = (W - L - R) / 12, ROW = thin ? 13 : 14, H0 = 7 * ROW + 40, svg = $("sea-months"); svg.replaceChildren(); svg.setAttribute("viewBox", `0 0 ${W} ${2 * H0 + (thin ? 40 : 8)}`);
     ["arctic", "antarctic"].forEach((k, j) => {
       const q = M[k], y0 = j * (H0 + (thin ? 18 : 0)) + (thin ? 20 : 8);
       if (thin) el(svg, "text", { class: "strong", x: L, y: y0 - 5 }, `${cap(k)}, to the end of ${q.end}`);
       else { el(svg, "text", { class: "strong", x: L - 12, y: y0 + 3 * ROW, "text-anchor": "end" }, cap(k)); el(svg, "text", { x: L - 12, y: y0 + 3 * ROW + 16, "text-anchor": "end" }, `to the end of ${q.end}`); }
-      q.means.sound.forEach((s, m) => {
-        const k7 = sum(s), blind = q.means.no_alarm_line[m], x = L + m * step + 2;
-        for (let t = 0; t < 7; t++) { const on = t < k7, c = el(svg, "rect", { class: on ? "cell1" : t >= 7 - blind ? "cellx" : "cell0", x: x.toFixed(1), y: y0 + (6 - t) * ROW, width: (step - 4).toFixed(1), height: ROW - 2, "data-m": m, "data-k": k }); el(c, "title", {}, `${MONTHS[m]}, ${cap(k)}: ${word(k7)} of seven sound; at least one by chance in ${r0(q.means.chance_in_one_month[m])} of 100`); }
+      q[how].sound.forEach((s, m) => {
+        const k7 = sum(s), blind = q[how].no_alarm_line[m], x = L + m * step + 2;
+        for (let t = 0; t < 7; t++) { const on = t < k7, c = el(svg, "rect", { class: on ? "cell1" : t >= 7 - blind ? "cellx" : "cell0", x: x.toFixed(1), y: y0 + (6 - t) * ROW, width: (step - 4).toFixed(1), height: ROW - 2, "data-m": m, "data-k": k }); el(c, "title", {}, `${MONTHS[m]}, ${cap(k)}: ${word(k7)} of seven sound; at least one by chance in ${r0(q[how].chance_in_one_month[m])} of 100`); }
         el(svg, "text", { x: (x + step / 2 - 2).toFixed(1), y: y0 + 7 * ROW + 13, "text-anchor": "middle" }, thin ? MONTHS[m][0] : MONTHS[m]);
       });
     });
   }
+
+  $("sea-level").addEventListener("click", (e) => { const b = e.target.closest("[data-k]"); if (b) { how = b.dataset.k; drawMonths(); } });
 
   // ---------- winters that did not close the ground ----------
   const LINES = Object.keys(D.ground).sort((a, b) => a - b), Y0 = 1996, Y1 = 2025; let line = "+0.00";
@@ -101,8 +106,9 @@
     "k-n": C.counted, "k-n2": C.counted, "k-n3": C.counted, "k-years": n.years, "k-y": n.years, "k-y2": n.years, "k-whom": word(n.whom), "k-w": n.whom, "k-ytexts": C.how_long.texts, "k-else": ROWS.filter((r) => r.times && r.elsewhere).length, "k-recent": C.since_2025.how_long, "k-recentn": C.since_2025.n,
     "k-hit": n.hit, "k-hitlong": cap(word(ROWS.filter((r) => r.hit && r.times).length)), "k-in": C.came_in, "k-green": C.by_element.G.n, "k-no": n.no, "k-on": n.on, "k-back": n.back, "k-word": n.word, "k-only": word(F.counts["summary is all there is"]), "k-open": cap(word(F.counts.opened)), "k-open2": F.counts.opened, "k-shut": 60 - F.counts.opened - F.counts["summary is all there is"],
     "k-after": cap(word(C.how_long.times.after)), "k-ret": word(C.how_long.times.back), "k-opn": word(C.how_long.times.open), "k-tie": C.two_against_two.in + C.two_against_two.out, "k-ktake": f(cd["takes the sentence"].kappa, 2), "k-kyears": f(cd["for how long"].kappa, 2), "k-kwhom": f(cd["by whose time"].kappa, 2), "k-khit": f(cd["who is hit"].kappa, 2),
-    "k-kon": f(cd["goes on"].kappa, 2), "k-kback": f(cd["does not come back"].kappa, 2), "k-aton": both(at["goes on"]), "k-atback": both(at["does not come back"]), "k-airw": f(D.air.west.colder, 1), "k-airg": f(D.air.greenland.colder, 1), "k-deaf": r0(100 - N.letting_go_whole_record),
-    "mo-s": S.means.readings, "mo-blind": sum(S.means.no_alarm_line), "mo-blind2": word(sum(N.means.no_alarm_line)), "mo-sm": word(S.means.months_with_any), "mo-sc": Math.ceil(S.means.chance_of_as_many), "mo-a": word(N.means.readings), "mo-ac": r0(N.means.chance_of_as_many), "mo-deaf": r0(100 - N.letting_go_in_one_month[8]), "w-fixed": word(D.ground["+0.00"].as_fixed.two_or_more.n) };
+    "k-kon": f(cd["goes on"].kappa, 2), "k-kback": f(cd["does not come back"].kappa, 2), "k-aton": both(at["goes on"]), "k-atback": both(at["does not come back"]), "k-airw": f(D.air.west.colder, 1), "k-airg": f(D.air.greenland.colder, 1), "k-deaf": r0(100 - N.letting_go_whole_record), "k-deaf2": r0(100 - S.letting_go_whole_record),
+    "mo-s": S.means.readings, "mo-blind": sum(S.means.no_alarm_line), "mo-blind2": word(sum(N.means.no_alarm_line)), "mo-sm": word(S.means.months_with_any), "mo-sc": Math.ceil(S.means.chance_of_as_many), "mo-a": word(N.means.readings), "mo-ac": r0(N.means.chance_of_as_many), "mo-deaf": r0(100 - N.letting_go_in_one_month[8]), "w-fixed": word(D.ground["+0.00"].as_fixed.two_or_more.n), "w-upper": word(D.ground["+0.00"].uppermost.two_or_more.n), "w-upper1": word(D.ground["+0.00"].uppermost.two_or_more.closed_again),
+    "mo-la": N.lines.readings, "mo-ls": S.lines.readings, "mo-lac": r0(N.lines.chance_of_as_many), "mo-lsc": Math.ceil(S.lines.chance_of_as_many) };
   for (const k in text) put(k, text[k]);
 
   // ---------- what the check found ----------

@@ -12,6 +12,6 @@
 
 2 (2026-12-25, study 116): on the Antarctic record three of seven warning tests had sounded before the fall of 2016, on the Arctic none sounds at the end of 2025 (P226 failed, P227 held); with each month's own trend taken off it is two and one. Of 259 sentences that call this ice irreversible 18 say for how long and 10 for whom (P228 held). At the pace of its best ten years Greenland would need more than a thousand years to put back what it lost in 52; West Antarctica has had no ten years that gained. Critique by a convened reader, answered in the page.
 
-3 (2026-12-31, check 117): the main answers stand. Corrected: 23 of 295 sentences say for how long and 6 by whose time; two on Greenland do; 24 only ask or deny; the ground crossed 0 °C in two places, not one; three sounding tests are two by a stricter reading. No season in the alarm. P229 failed, P230 and P231 held.
+3 (2026-12-31, check 117): the main answers stand. Corrected: 23 of 295 sentences say for how long and 6 by whose time; two on Greenland do; 24 only ask or deny; the ground crossed 0 °C in two places, not one; three sounding tests are two by a stricter reading. The alarm shows no season. P229 failed, P230 and P231 held.
 
 **Planned.** State 4: the paper.
