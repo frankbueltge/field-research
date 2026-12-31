@@ -348,3 +348,12 @@ def late():
         out[name] = {"places": int(keep.sum()), "mean memory, five years to the end of": {str(y): round(float(np.nanmean(M[:, g.ends(F, y, 12 if y < 2026 else 11)])), 3) for y in range(2008, 2027)}}
         print(name, out[name], flush=True)
     return b.save("late", out)
+
+
+def last():
+    """The last months of the two satellites on the green: in how many of 100 places is there a reading at all?"""
+    out = {}
+    for name in ("terra", "aqua"):
+        q, F = np.load(b.DATA / f"green-{name}.npz")["nirv"], b.FIRST[name]
+        out[name] = {f"{y}-{m:02d}": round(100 * float((q[:, g.at(F, y, m)] != -32768).mean()), 1) for y, m in ((2026, 9), (2026, 10), (2026, 11), (2026, 12))}
+    return b.save("last", out)

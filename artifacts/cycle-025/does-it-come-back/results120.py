@@ -10,7 +10,7 @@ b64 = lambda a: base64.b64encode(a.tobytes()).decode()
 
 def build():
     C, T, Q = load("counts"), load("together"), load("quality")
-    names = ("start", "spells", "levels", "rain", "power", "back", "late", "strict", "alike", "back-other", "before", "again")
+    names = ("start", "spells", "levels", "rain", "power", "back", "late", "strict", "alike", "back-other", "before", "again", "last")
     R = {"study": 120, "date": "2026-12-31", "together": T, "quality": {k: {q: v for q, v in w.items()} for k, w in Q.items()},
          "counts": {k: {q: v for q, v in c.items() if q not in ("curve", "calm curves", "calm counts")} for k, c in C.items()}}
     for n in names:

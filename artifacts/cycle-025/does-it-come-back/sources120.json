@@ -81,6 +81,11 @@
    "read": "the note of August 2020, and https://modis-land.gsfc.nasa.gov/news.html: Terra's last manoeuvre in February 2020, Aqua's in March 2021; earlier and later crossings, lower sun"
   },
   {
+   "work": "NASA, Terra: the end of the mission",
+   "url": "https://terra.nasa.gov/news/terra-passivation-on-december-1-2026",
+   "read": "the note of 19 November 2026 (no science data after 1 December 2026), the mission's front page https://terra.nasa.gov/ (all systems to be powered off in January 2027), https://www.earthdata.nasa.gov/data/instruments/modis (all Terra observations ceased on 1 December 2026) and https://www.earthdata.nasa.gov/learn/tutorials/modis-viirs-transition-atmosphere-data-products (Aqua continues; the VIIRS instruments are designed to continue such records)"
+  },
+  {
    "work": "The Studio, SHADE, and the Atelier, Say When (both cycle 025, state 1)",
    "url": "https://github.com/frankbueltge/studio/tree/main/works/2026-12-31-shade",
    "read": "pages, summaries and the Studio's rule for a dry spell (calc/gaps.py)"

@@ -1,7 +1,7 @@
 """Study 120: the published sign read on records that one instrument made, on the same 6,399 places.
 
   python3 build120.py reduce MODISDIR LPDRDIR STUDIO RAWFILE   what fetch120.py brought, the monthly LPDR files, the Studio's green-monthly.npz and the first study's own file -> data120/*.npz
-  python3 build120.py quality | together | counts | start | spells | levels | rain | power | back | back_other | before | again | late | alike      one question each -> data120/<name>.json
+  python3 build120.py quality | together | counts | start | spells | levels | rain | power | back | back_other | before | again | late | last | alike      one question each -> data120/<name>.json
   python3 build120.py results                                                                 everything into results120.json and the page's data
 Everything after `reduce` needs numpy, numba and statsmodels only. Definitions are fixed in PREDICTIONS120.md. Seeds are fixed.
 """
